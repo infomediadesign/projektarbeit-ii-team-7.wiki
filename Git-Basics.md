@@ -127,7 +127,7 @@ git push
 
 # (you might need to do this on your very-first commit tho)
 
-git push --set-upstream origin/master
+git push --set-upstream origin master
 ```
 
 ## Viewing changes
@@ -171,7 +171,7 @@ git checkout -b super-amazing-feature
 When you push to a new branch you created for the first time, you may need to use `--set-upstream`, such as
 
 ```
-git push --set-upstream origin/super-amazing-feature
+git push --set-upstream origin super-amazing-feature
 ```
 
 ## Rolling back to a previous commit

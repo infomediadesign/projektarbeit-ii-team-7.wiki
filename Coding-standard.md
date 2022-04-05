@@ -389,6 +389,7 @@ int* ptr;
 if( a[ 0 ]==10&& ! a [ 1 ]){
   ...
 }
+```
 
 ## Variable const-ness
 

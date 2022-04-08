@@ -100,3 +100,6 @@ Deadlines, Zeitleiste, Milestones, Arbeitspakete kommen hier hin
     - Termin?
 
 *Protokoll
+
+
+![image](https://user-images.githubusercontent.com/61063944/162475689-d52d4304-7c2d-478e-b3d0-5e68917d80b4.png)

@@ -105,17 +105,41 @@ Deadlines, Zeitleiste, Milestones, Arbeitspakete kommen hier hin
 ![image](https://user-images.githubusercontent.com/61063944/162475689-d52d4304-7c2d-478e-b3d0-5e68917d80b4.png)
 
 # Projektskizze
+
+Umfang: max. 5.500 Zeichen (inkl. Leerzeichen)
+
+Inhalte
+Grundlegende Daten: Thema, Personen, Zeit 
+Angestrebte Ziele und Ergebnisse
+
+Bitte Moodboards, Skizzen etc. zur Visualisierung einfügen
+Bitte einen groben Überblick: Setting, Story, Regeln, Mechaniken, Dynamiken
+
+Angestrebte Teilziele oder zu bearbeitende zentrale Fragen 
+Notwendige Materialien, Medien, Vorkenntnisse etc.
+Einteilung der vorhandenen Zeit in grobe Arbeitspakete
+Einteilung der vorhandenen Zeit in individuelle Arbeitsphasen 
+Termine für Zwischenauswertungen
+Zu erwartende Schwierigkeiten
+
 Aufgabe: Erstellt eine Outline (Deadlines, Meilensteine) bis zum nächsten Meeting.
 
 ## Mechanics: 
 David, Dave, Marcel
 ***
 
+
 ## Narrative: 
 Marcel, Dave
 ***
+
 
 ## Programming: 
 Luna, Julie
 ***
 
+Darauf basierend: Deadlines, Prioritätsliste erstellen.
+
+1. Was wir MINIMAL haben wollen
+2. Was wäre wichtig und gut zu haben, aber was nicht ABSOLUT kritisch ist
+3. Was wäre geil, aber gar nicht wichtig 

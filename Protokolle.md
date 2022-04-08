@@ -115,21 +115,28 @@ Angestrebte Ziele und Ergebnisse
 Bitte Moodboards, Skizzen etc. zur Visualisierung einfügen
 Bitte einen groben Überblick: Setting, Story, Regeln, Mechaniken, Dynamiken
 
-Angestrebte Teilziele oder zu bearbeitende zentrale Fragen 
+Angestrebte Teilziele oder zu bearbeitende zentrale Fragen
+- (Termin to be dated) Deadlines, Meilensteine definieren
+- Pro Woche min. 1 Gemeinsames Meeting, wo Probleme usw. besprochen werden. (Freitag Abends)
+- Pro Woche min. 1 Meeting in den verschiedenen Gruppen (Programming, Narrative, Mechanics, usw.).
+
 Notwendige Materialien, Medien, Vorkenntnisse etc.
+- 
 Einteilung der vorhandenen Zeit in grobe Arbeitspakete
-Einteilung der vorhandenen Zeit in individuelle Arbeitsphasen 
+Einteilung der vorhandenen Zeit in individuelle Arbeitsphasen
 Termine für Zwischenauswertungen
 Zu erwartende Schwierigkeiten
+-A lot of guns.
 
 Aufgabe: Erstellt eine Outline (Deadlines, Meilensteine) bis zum nächsten Meeting.
+Dungeon-Crawler where replace your limbs with guns that you tear off of your enemies. Battle System like Dragon Quest where you can target different weapons, limbs and body parts of enemies and shoot them off.
 
-## Mechanics: 
+## Mechanics & Content Design: 
 David, Dave, Marcel
 ***
 
 
-## Narrative: 
+## Narrative & Art: 
 Marcel, Dave
 ***
 

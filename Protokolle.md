@@ -103,3 +103,19 @@ Deadlines, Zeitleiste, Milestones, Arbeitspakete kommen hier hin
 
 
 ![image](https://user-images.githubusercontent.com/61063944/162475689-d52d4304-7c2d-478e-b3d0-5e68917d80b4.png)
+
+# Projektskizze
+Aufgabe: Erstellt eine Outline (Deadlines, Meilensteine) bis zum nächsten Meeting.
+
+## Mechanics: 
+David, Dave, Marcel
+***
+
+## Narrative: 
+Marcel, Dave
+***
+
+## Programming: 
+Luna, Julie
+***
+

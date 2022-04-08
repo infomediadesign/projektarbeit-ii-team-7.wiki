@@ -12,25 +12,25 @@ Es wird ein Projekt gefordert: Gruppenspezifisches Redesign und objektorientiert
 
 Preliminär:
 
-Moodle Handbuch durchchecken
-
-Folien auschecken
-
-Les dich in Github Projekts ein
-
----
-
 Actual Work:
 
 Roguelike meets RPG meets Puzzle
-
 Es geht um die Kernmechaniken und Konzept dahinter.
-
 Vorlage: Dungeon Ascendance
 
 ## Projektvorgaben
 
-- Big Dropdown-List for every point
+- TL:DR from Presentation
+    - Keine exakten Klone
+    - Keine Engine
+    - 2D Pixel Art, Retro-Like
+    - Eigene Assets
+    - Tile based map
+    - rundenbasiertes Kampfsystem
+    - Doku in Github
+    - Alle Assets homemade
+
+- TMI Details from the Presentation
     - Jeder hat eine Rolle
     - Teamentscheidungen
     - Experten haben das letzte Wort (bspw. Luna bei Programming)
@@ -47,14 +47,7 @@ Vorlage: Dungeon Ascendance
     - CPP und Raylib, no Engine
     - 3rd Party Assets/Code bitte lizensieren/creditten
     
-- Keine exakten Klone
-- Keine Engine
-- 2D Pixel Art, Retro-Like
-- Eigene Assets
-- Tile based map
-- rundenbasiertes Kampfsystem
-- Doku in Github
-- Alle Assets homemade
+
 - Luna’s Wünsche
     - inventory system mit gewicht-basiertes kapazität
     - item rarity tiers (common, uncommon, rare, legendary, etc)
@@ -107,6 +100,7 @@ An mind. 2 Präsenzterminen: Individuelle Beobachtung d. Performance im Projekt.
 - Ideenfindung
     - Mini-Pitches vorstellen
     - Auswerten
+    - Projektskizze
 - Github (Team 7 Repository)
     - Projects
     - Wiki
@@ -116,7 +110,7 @@ An mind. 2 Präsenzterminen: Individuelle Beobachtung d. Performance im Projekt.
     - Aseprite
     - Tiled
     - convertToJson-Dingens
-    - 
 - Nächstes Meeting
+    - Termin?
 
 *Protokoll

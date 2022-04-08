@@ -1,25 +1,14 @@
 # Projektarbeit, Die Zweite
 
-# Übersicht
-
 ## Vorwort
 
 Interdisziplinäre Gebiete ⇒ Streit schlichten
 
+Roguelike meets RPG meets Puzzle. Es geht um die Kernmechaniken und Konzept dahinter.
+Vorlage: Dungeon Ascendance
 Es wird ein Projekt gefordert: Gruppenspezifisches Redesign und objektorientierte Umsetzung eines klassischen 2½D-Games
 
-# Aufgaben
-
-Preliminär:
-
-Actual Work:
-
-Roguelike meets RPG meets Puzzle
-Es geht um die Kernmechaniken und Konzept dahinter.
-Vorlage: Dungeon Ascendance
-
-## Projektvorgaben
-
+# Projektvorgaben
 - TL:DR from Presentation
     - Keine exakten Klone
     - Keine Engine
@@ -56,11 +45,7 @@ Vorlage: Dungeon Ascendance
     - skills und stats (skills = perks, stats = attributes)
     - basic character creator
 
-# Scheduling
-
-Deadlines, Zeitleiste, Milestones, Arbeitspakete kommen hier hin
-
-# Abgabe
+# Scheduling und Abgabe
 
 04.04.2022: Teamfindung
 
@@ -82,6 +67,7 @@ An mind. 2 Präsenzterminen: Individuelle Beobachtung d. Performance im Projekt.
 
 27.09.2022: Präsentation bzw. Werkschau
 
+Deadlines, Zeitleiste, Milestones, Arbeitspakete kommen hier hin
 
 # Meeting 08.04. 18:00
 

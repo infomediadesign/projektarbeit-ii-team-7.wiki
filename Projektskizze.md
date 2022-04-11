@@ -18,5 +18,5 @@ You traverse a "dungeon" and face fellow plastic adversaries. During battle, you
 
 
 ### Schwierigkeiten
-Content Design: Lots of guns means lots of work.
-Balancing: Lots of guns also means more work for balancing.
+* Content Design: Lots of guns means lots of work.
+* Balancing: Lots of guns also means more work for balancing.

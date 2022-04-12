@@ -12,9 +12,15 @@ Core Mechanics (ein bis zwei, vlt. 3)
 Battle Screen
 
 25.04. 10:00 Montag:
-Art-Style, Setting
 Prinzipieller Screen- und UI Aufbau
 Steuerung / Movement
+
+29.04. 10:00 Sonntag:
+Art-Style
+
+02.04. 11:15 Montag (Und nach der Vorlesung):
+Content Design
+
 Tutorial
 
 

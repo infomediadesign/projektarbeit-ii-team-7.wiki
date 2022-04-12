@@ -4,7 +4,11 @@
 ## Deadlines und Milestones
 
 Game Loop/ Game State
-* Core Mechanics
+> > * Battle Screen
+> > * Overworld Screen
+* Core Mechanics:
+> > * 
+> > * 
 * Steuerung / Movement
 * UI
 * Tutorial
@@ -30,3 +34,4 @@ Narrative/Art
 *Notiz für Freitag: Programme absprechen
 
 ## Nächstes Treffen
+

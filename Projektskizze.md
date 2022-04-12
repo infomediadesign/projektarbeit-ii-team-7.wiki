@@ -20,3 +20,20 @@ You traverse a "dungeon" and face fellow plastic adversaries. During battle, you
 ### Schwierigkeiten
 * Content Design: Lots of guns means lots of work.
 * Balancing: Lots of guns also means more work for balancing.
+
+### Artbible Specifications
+o Titel des Games
+o Vision-Mission-Statement des Game-Projekts (z.B. Ziele, Zielgruppe, Orientierung an einem ausgewählten Game, Genre o.ä.)
+o Kurzer Überblick über Story, Setting, Regeln und Mechaniken
+ Style-Vorgaben – bitte möglichst immer mit aussagekräftigen visuellen Beispielen aufzeigen, nicht nur Text und einer kurzen Begründung:
+o Farbwelt (Farbpalette inkl. RGB-Farbwerte und Einsatz der Farben)
+o Bild- und Formsprache (z.B. Vorgaben an Vorder-/Hintergrundgestaltung, Motivauswahl, Perspektiven, Ebenen o.ä.)
+o Typografie
+o UI-Vorgaben (z.B. Buttons, Menüs, Fenster und sonstige UI-Elemente)
+o Game-Logo
+o Technical-Art-Vorgaben (z.B. Vorgaben an Dateiformate, Aspect Ratios, Asset-Größen, Skalierung, Vorgaben an Tilesets & Atlanten)
+ Game Assets: Aussagekräftige Beispiele für Gegner, Player, sonstige Objekte., inkl. Animationsschritte, Einsatz (z.B. Waffen abfeuern usw.)
+und Interaktionsmöglichkeiten (z.B. An-/Abkoppeln, Kollision usw.)
+ Mind. eine aussagekräftige Game-Play-Ansicht eines ersten Screens/Level-Entwurfes
+ Gamestate-Screens (z.B. Hauptmenü, Game-Over, Highscore-Liste, Save-Game etc.)
+ Anlagen: Eine aussagekräftige Zusammenstellung der im Rahmen des Projekts/Kurses entwickelte Konzeptideen, Prototypen und Varianten (auch wenn sie verworfen wurden). Hiermit wird u.a. der Arbeitsprozess belegt 

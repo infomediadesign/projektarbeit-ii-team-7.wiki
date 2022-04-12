@@ -4,8 +4,7 @@
 ## Deadlines und Milestones
 
 19.04. 14:00 Dienstag: Game Loop/ Game State 
-  * Battle Screen
-  * Overworld Screen
+  * Battle Screen, Overworld Screen
 21.04. 14:00 Donnerstag: Core Mechanics (ein bis zwei, vlt. 3)
 
 25.04. Art-Style

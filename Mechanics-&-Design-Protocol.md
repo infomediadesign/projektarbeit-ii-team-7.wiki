@@ -3,10 +3,10 @@
 
 ## Deadlines und Milestones
 
-Game Loop/ Game State
+Game Loop/ Game State 
   * Battle Screen
   * Overworld Screen
-Core Mechanics:
+Core Mechanics (ein bis zwei, vlt. 3)
 
 * Steuerung / Movement
 * UI

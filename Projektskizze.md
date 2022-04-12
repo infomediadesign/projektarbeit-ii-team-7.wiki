@@ -32,8 +32,7 @@ o Typografie
 o UI-Vorgaben (z.B. Buttons, Menüs, Fenster und sonstige UI-Elemente)
 o Game-Logo
 o Technical-Art-Vorgaben (z.B. Vorgaben an Dateiformate, Aspect Ratios, Asset-Größen, Skalierung, Vorgaben an Tilesets & Atlanten)
- Game Assets: Aussagekräftige Beispiele für Gegner, Player, sonstige Objekte., inkl. Animationsschritte, Einsatz (z.B. Waffen abfeuern usw.)
-und Interaktionsmöglichkeiten (z.B. An-/Abkoppeln, Kollision usw.)
+ Game Assets: Aussagekräftige Beispiele für Gegner, Player, sonstige Objekte., inkl. Animationsschritte, Einsatz (z.B. Waffen abfeuern usw.) und Interaktionsmöglichkeiten (z.B. An-/Abkoppeln, Kollision usw.) 
  Mind. eine aussagekräftige Game-Play-Ansicht eines ersten Screens/Level-Entwurfes
  Gamestate-Screens (z.B. Hauptmenü, Game-Over, Highscore-Liste, Save-Game etc.)
  Anlagen: Eine aussagekräftige Zusammenstellung der im Rahmen des Projekts/Kurses entwickelte Konzeptideen, Prototypen und Varianten (auch wenn sie verworfen wurden). Hiermit wird u.a. der Arbeitsprozess belegt 

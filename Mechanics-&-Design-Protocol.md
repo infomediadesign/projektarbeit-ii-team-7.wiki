@@ -4,11 +4,10 @@
 ## Deadlines und Milestones
 
 Game Loop/ Game State
-> > * Battle Screen
-> > * Overworld Screen
-* Core Mechanics:
-> > * 
-> > * 
+  * Battle Screen
+  * Overworld Screen
+Core Mechanics:
+
 * Steuerung / Movement
 * UI
 * Tutorial

@@ -11,7 +11,7 @@
 Core Mechanics (ein bis zwei, vlt. 3)
 Battle Screen
 
-25.04. 10:00 Monstag:
+25.04. 10:00 Montag:
 Art-Style, Setting
 Prinzipieller Screen- und UI Aufbau
 Steuerung / Movement

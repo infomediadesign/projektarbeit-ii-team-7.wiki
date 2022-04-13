@@ -19,10 +19,10 @@ BESPRECHUNG
 
 ### Deadlines
 
-18.04., Montags: Miro -> Moodboards, Grober Stil und Narrative
-28.04., 11:15, Donnerstags: Style-Vorgaben absegnen und ggf. anpassen & Tech-Art-Stuff
-05.05., 14:00, Donnerstags: den Dokumentationsstuff regeln
-XX.XX.,  XX:XX, XXXXXtags: Game State Screens
+* 18.04., Montags: Miro -> Moodboards, Grober Stil und Narrative
+* 28.04., 11:15, Donnerstags: Style-Vorgaben absegnen und ggf. anpassen & Tech-Art-Stuff
+* 05.05., 14:00, Donnerstags: den Dokumentationsstuff regeln
+* XX.XX.,  XX:XX, XXXXXtags: Game State Screens
 
 Der Dokumentationsstuff:
 Vision Statement - Zielgruppe (Persona), Orientierung an ausgew. Game, Genre

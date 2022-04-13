@@ -72,6 +72,8 @@ Die Erde bricht auseinander, man möchte X opfern und so die Welt vom zerbrechen
 Marcel denkt sich Narrativen aus.
 
 ### Nächstes Meeting
+*Was macht David im Bezug auf die Art Bible?
+
 *Können wir Level/Enemy Editor haben plz (was muss da rein?)
 
 *später ansetzen: Rollenverteilung: 

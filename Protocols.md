@@ -148,3 +148,53 @@ Darauf basierend: Deadlines, Prioritätsliste erstellen.
 1. Was wir MINIMAL haben wollen
 2. Was wäre wichtig und gut zu haben, aber was nicht ABSOLUT kritisch ist
 3. Was wäre geil, aber gar nicht wichtig 
+
+# Meeting 15.04.
+
+## Agenda
+
+### Mechanics & Content Design
+
+### Accessibility
+
+* Farben (Kontrast, hell), Steuerung (Maus optional), großes GUI, Font
+
+* Triviale Features: Roboterspielzeug
+
+### Narrative
+
+### Programming
+
+### Rollenverteilung
+
+### Level/Enemy Editor?
+
+* Tiled, .json-Datei für Parameter, Cheatcode-Mode
+
+### Unbestimmte Arbeitspakete bestimmen
+
+* Done
+### Nächstes Gesamtmeeting
+
+Narrative
+Stil
+Level Design
+Core Mechanics
+
+1)	Termine untereinander absprechen
+Zunächst habe wir die in den Untergruppen vereinbarten Termine mit den anderen Mitgliedern besprochen und weitere Milestones definiert und andere editiert. 
+Generell möchte wir jetzt nach grober Fertigstellung unseres Zeitplans, eine Einschätzung von Fachbetreuern erhalten.
+
+2)	Inhalte der Termine besprechen
+Anschließend begannen wir damit, die Themen der einzelnen Termine zu diskutieren. Wir versuchten ebenfalls festzustellen, ob die Priorisierungen der Themen der einzelnen Untergruppen aufeinander abgestimmt sind. Uns war es wichtig, dass Programmierer nach dem Entwurf der Engine direkt in Mechanics und dem Game Loop übergehen können und keinerlei Leerlauf entsteht.
+Vor allem im Hinblick auf die Artist haben wir eine Reihenfolge für die einzelnen Art Elemente im Bezug auf Relevanz festgelegt, sodass wir angeben können, welche Placeholder früher ersetzt werden. 
+Die kompletten Inhalte werden dann nochmals näher bei den jeweiligen Meetings genauer besprochen, weshalb die grobe Zusammenfassung nicht in diesem Teil der Dokumentation zu finden ist. 
+Außerdem fiel der Punkt der Accessibility. Diesen möchten wir im Bereich des Game Designs besonders beleuchten, mit farblicher Gestaltung und optimierter Steuerung.
+
+3)	Rollenverteilung
+Daraufhin besprachen wir die Rollenverteilung. Jedes Mitglied der Gruppe wurde ein spezifischer Aufgabenbereich zugeteilt. Allerdings stellten wir fest, dass im Verlauf des Projektes auch viel Input durch die Rolle des Springers kommen wird, welcher von mehreren Mitgliedern an verschiedenen Stellen des Projektes auftritt. 
+Luna wird dabei gemeinsam mit Julie das Programming übernehmen. Dabei übernimmt Luna allerdings die Lead Rolle. Zudem wird sie unser Technical Artist. Dave übernimmt neben der Leitung des Projektes den Bereich Art und im späteren Verlauf des Projektes auch Sound Design. Marcel wird sich um die Narrative und Teile des Game Designs im Ganzen kümmern und gemeinsam mit David die Mechanics definieren und gestalten. Zudem hat David die Rolle des Content Designs bekommen, wobei er sich auf Level-Design, Waffen und Gegner-Balancing eingehen wird. Den Entwurf oder besser gesagt die Ideensammlung und Gestalten von Waffen und Gegnern werden von -x-x- übernommen. 
+4)	 Andere Themen
+
+Wir haben noch uns ein wenig über verschiedene Themen näher unterhalten. So diskutierten wir darüber, wie wir beim Balancing vorgehen wollen. Wir werden die Werte unserer Gegner und generell Gegnertypen durch das Editieren und Austauschen von json-Dateien. Darin werden dann Parameter angepasst. 
+

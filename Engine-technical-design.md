@@ -42,7 +42,7 @@ Path | Purpose
 `src/` | All C/C++ source code
 `src/engine/` | Engine code (C executable)
 `src/engine/input/` | Handling of I/O (keyboard, mouse, files, etc)
-`src/engine/render/` | Raylib wrappers for game object rendering
+`src/engine/render/` | Vulkan middleware and rendering pipelines for game object rendering
 `src/engine/logic/` | Bootstrap structure for logic processing
 `src/engine/state/` | Game state, logic state, render state
 `src/engine/main.c` | Entry point
@@ -138,7 +138,7 @@ Logic would also be responsible for all AI-related events, such as movement of N
 
 The render system is responsible for actually displaying things on the screen. The game itself should have the littlest amount of control over this system. It performs rendering and interpolation in-between ticks.
 
-Rendering is accomplished by reading the entity structure and drawing its associated asset in the right place on the map. The GPU should do a good enough job at occlusion so we don't even need to worry about drawing stuff we don't particularly care about.
+Rendering is accomplished by reading the renderables structure and drawing them in the right place on the map. The GPU should do a good enough job at occlusion so we don't even need to worry about drawing stuff we don't particularly care about. The game itself would normally only know the ID of the renderable, but still be able to adjust them before each render pass in a special function.
 
 Interpolation is a fun one. We use the acceleration vector to keep moving the entity based on current time without modifying the structure itself. There should be basic collission checks here, for which the game must be referenced.
 

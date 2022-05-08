@@ -134,7 +134,7 @@ The equipment-screen however is just an information output with no interaction.
 
 ![Equipment](https://user-images.githubusercontent.com/74707311/167312064-8faf34e8-fc98-4544-849b-d9eb88e45f32.jpg)
 
-#Art Style
+# Art Style
 Before discussing the art style in the following paragraph we are giving a short summary of our setting.
 
 Our game takes place in a fictional, imperial toy capital, late medieval style. All inhabitants of the world are toys.
@@ -143,7 +143,7 @@ The entire game's pixel art style is generally informed by Earthbound, Pokemon M
 
 While interactibles and characters are vibrantly coloured and of defined silhouette, the backgrounds are generally more pastel-colored and washed out. By just making sure there is enough contrast between fore- and background elements (boundaries) we can hopefully minimize readability issues for people with colour blindness.
 
-##Characters
+## Characters
 To clarify: The guidelines in the following paragraph also apply to weapon and item design.
 
 The focus of the enemy design is on clearly communicating to the player which body parts are attackable and which aren't. Therefore, enemies, friendlies and bosses alike may be drawn with "Spaghetti Limbs", or no limbs at all.
@@ -160,12 +160,12 @@ Animations are supposed to be bouncy and easily readable. For simplicity sake, t
 
 ![GUNBIRDanimationexample](https://user-images.githubusercontent.com/61063944/167319980-50dc7cbe-9277-4322-b826-aedaba1be3c2.png)
 
-##Environments
+## Environments
 Despite the large, detail-inviting resolution of 32x32px per tile, environments should be kept simple. Contrast is again of importance as we separate the different elements of a scene into certain value ranges, with unpassable sections of the level being of darker value.
 
 ![mockupofgamehud2](https://user-images.githubusercontent.com/61063944/167319909-7a63daca-631f-4f6f-a838-13065e4d403e.png)
 
-##GUI
+## GUI
 Graphical User Interface elements are separated, both stylistically and logically into two groups: Interactable and non-interactable.
 Interactable elements are designed to look like clickable, physical toy-esque buttons. (menu elements, button prompts, cursors)
 Non-interactable elements are designed to carry a lot of visual flare with clear, readable shapes. (Screen transitions, fight animations, emotes*)
@@ -174,7 +174,7 @@ The GUI needs to be navigatable with either a mouse or a controller (keyboard or
 
 *yet to be prioritized and implemented
 
-##Palette
+## Palette
 A modified version of the AAP Splendor128 [Origin] color palette is used. The colours were modified to be more saturated. As to how specifically the colours are used for characters or environments, refer to the corresponding chapter.
 
 Rubberhose -> Better Readibility of Characters

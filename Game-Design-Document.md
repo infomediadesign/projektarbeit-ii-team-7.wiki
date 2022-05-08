@@ -19,7 +19,7 @@ While playing the game the player can open the pause menu, which can be used to 
 ![PauseGame](https://user-images.githubusercontent.com/74707311/167311802-56e854e9-edc6-407f-8eae-dfa399e9b558.jpg)
 ![Settings](https://user-images.githubusercontent.com/74707311/167311824-8a48a36b-eb87-4494-9bd4-f7aac965c93f.jpg)
 
-###   Credits
+### Credits
 This option rolls the credits and displays a fancy animation.
 
 ![Credits](https://user-images.githubusercontent.com/74707311/167311832-4bcb23c7-f810-48ea-8657-eedb1599740f.jpg)

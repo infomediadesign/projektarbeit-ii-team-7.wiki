@@ -20,6 +20,7 @@ The first menu allows to player to either continue playing or start over.
 ![Dungeon](https://user-images.githubusercontent.com/74707311/167311952-a4bdccdd-e322-4201-92f4-5d50ed00cea5.jpg)
 ![Items](https://user-images.githubusercontent.com/74707311/167312045-f61c9b65-2273-402d-8d9e-05eb41bf8816.jpg)
 ![Equipment](https://user-images.githubusercontent.com/74707311/167312064-8faf34e8-fc98-4544-849b-d9eb88e45f32.jpg)
+![engage](https://user-images.githubusercontent.com/74707311/167312351-d866734c-d246-40c1-948f-955b26924521.gif)
 ![StartTurn](https://user-images.githubusercontent.com/74707311/167312082-ad2f8ce0-7027-4f2e-b49c-2e5e965c9bf6.jpg)
 ![Attack](https://user-images.githubusercontent.com/74707311/167312099-9b939f09-bf2c-4630-af5b-2106167bf40e.jpg)
 ![ChooseTarget](https://user-images.githubusercontent.com/74707311/167312121-06bb626d-4ad3-4b4e-939a-73c93b7798b0.jpg)

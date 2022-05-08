@@ -172,6 +172,7 @@ Interactable elements are designed to look like clickable, physical toy-esque bu
 
 
 Non-interactable elements are designed to carry a lot of visual flare with clear, readable shapes. (Screen transitions, fight animations, emotes*)
+
 ![engage mockup frame9](https://user-images.githubusercontent.com/61063944/167320108-a43f8bc3-af2e-45cd-906c-d7e3c52b84b0.png)
 
 The GUI needs to be navigatable with either a mouse or a controller (keyboard or conventional controller). A mouse cursor can navigate to wherever it needs to be, whereas the controller layout will work with a snap-on cursor that snaps to the different on-screen buttons for selection, instead. Because of this, menus need to be designed in a grid structure, which is more easily accessible to the snap-on style. (And also the standard in the games we mentioned as inspiration)

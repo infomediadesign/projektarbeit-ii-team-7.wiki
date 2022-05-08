@@ -23,4 +23,11 @@ The first menu allows to player to either continue playing or start over.
 ![StartTurn](https://user-images.githubusercontent.com/74707311/167312082-ad2f8ce0-7027-4f2e-b49c-2e5e965c9bf6.jpg)
 ![Attack](https://user-images.githubusercontent.com/74707311/167312099-9b939f09-bf2c-4630-af5b-2106167bf40e.jpg)
 ![ChooseTarget](https://user-images.githubusercontent.com/74707311/167312121-06bb626d-4ad3-4b4e-939a-73c93b7798b0.jpg)
+![Defend](https://user-images.githubusercontent.com/74707311/167312161-de37f2dd-82ae-41a2-b61c-970dec8f8b87.jpg)
+![ActionConfirmation](https://user-images.githubusercontent.com/74707311/167312202-915ccbb7-2977-4979-bcfe-6d0c135c2526.jpg)
+![UseItem](https://user-images.githubusercontent.com/74707311/167312221-7fd3bf07-eae1-419e-8ac5-7afc0e5b7986.jpg)
+![EnemyTurn](https://user-images.githubusercontent.com/74707311/167312246-58c812e1-2bbd-46a0-8f07-9b5cc11340eb.jpg)
+![LootScreen1](https://user-images.githubusercontent.com/74707311/167312262-efbe48b3-ebe4-40d7-8ff6-cab2960ceaaa.jpg)
+![LootScreen2](https://user-images.githubusercontent.com/74707311/167312273-3f5ac0f2-117d-448b-9fd3-0742637840e7.jpg)
+![GameOver](https://user-images.githubusercontent.com/74707311/167312292-a24bc9e6-a63a-4088-8966-65ee29ad15f8.jpg)
 

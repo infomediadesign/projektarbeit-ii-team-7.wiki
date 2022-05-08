@@ -134,8 +134,48 @@ The equipment-screen however is just an information output with no interaction.
 
 ![Equipment](https://user-images.githubusercontent.com/74707311/167312064-8faf34e8-fc98-4544-849b-d9eb88e45f32.jpg)
 
-# Art Style
+#Art Style
+Before discussing the art style in the following paragraph we are giving a short summary of our setting.
 
-Before discussing the Art Style in the following paragraph we are giving a short sum up of our setting.
-Our game takes place in a fictional toy imperial capital in a late medieval style. All inhabitants of said city are toys.
+Our game takes place in a fictional, imperial toy capital, late medieval style. All inhabitants of the world are toys.
+
+The entire game's pixel art style is generally informed by Earthbound, Pokemon Mystery Dungeon and Dragon Quest, while the overall leitmotiv of "toys come to life" is inspired by the biproduct toys you'd get in Happy Meals and random kids' magazines in the late 90s to early 2010s.
+
+While interactibles and characters are vibrantly coloured and of defined silhouette, the backgrounds are generally more pastel-colored and washed out. By just making sure there is enough contrast between fore- and background elements (boundaries) we can hopefully minimize readability issues for people with colour blindness.
+
+##Characters
+To clarify: The guidelines in the following paragraph also apply to weapon and item design.
+
+The focus of the enemy design is on clearly communicating to the player which body parts are attackable and which aren't. Therefore, enemies, friendlies and bosses alike may be drawn with "Spaghetti Limbs", or no limbs at all.
+
+Every character has a distinct, thick outline around them. On the overworld, the player character has a black outline to make them stand out from the background. In battle, enemies have thick, white outlines to underline their silhouette even more. Conversely, we try to use as little single pixel line art as possible within the boundaries of a characters silhouette.
+
+Both characters and other entities may only utilize four colours (less colours is also possible). Ideally, these colours are either complementary and are used to communicate the different landmarks on a character's body or of similar hue but different contrast.
+
+Example: "The Fastest Rat of Assemblia" [WIP] features three main features: The sombrero, the knoife and the tiki head shield. Only the latter two of those features are interactible. To hopefully communicate this better, the rat's sombrero and poncho share a colour scheme while the knoife and shield share a colour scheme. Its supposed to tell the player that these items are related (as in they're the "body parts" to be broken off)
+
+![upscaledratto](https://user-images.githubusercontent.com/61063944/167319895-95c705ef-2234-4fb6-8a54-02128827d43c.png)
+
+Animations are supposed to be bouncy and easily readable. For simplicity sake, the enemies stay in the same position throughout the entire fight and only slightly move by shifting around, swaying side to side or bouncing up and down.
+
+![GUNBIRDanimationexample](https://user-images.githubusercontent.com/61063944/167319980-50dc7cbe-9277-4322-b826-aedaba1be3c2.png)
+
+##Environments
+Despite the large, detail-inviting resolution of 32x32px per tile, environments should be kept simple. Contrast is again of importance as we separate the different elements of a scene into certain value ranges, with unpassable sections of the level being of darker value.
+
+![mockupofgamehud2](https://user-images.githubusercontent.com/61063944/167319909-7a63daca-631f-4f6f-a838-13065e4d403e.png)
+
+##GUI
+Graphical User Interface elements are separated, both stylistically and logically into two groups: Interactable and non-interactable.
+Interactable elements are designed to look like clickable, physical toy-esque buttons. (menu elements, button prompts, cursors)
+Non-interactable elements are designed to carry a lot of visual flare with clear, readable shapes. (Screen transitions, fight animations, emotes*)
+
+The GUI needs to be navigatable with either a mouse or a controller (keyboard or conventional controller). A mouse cursor can navigate to wherever it needs to be, whereas the controller layout will work with a snap-on cursor that snaps to the different on-screen buttons for selection, instead. Because of this, menus need to be designed in a grid structure, which is more easily accessible to the snap-on style. (And also the standard in the games we mentioned as inspiration)
+
+*yet to be prioritized and implemented
+
+##Palette
+A modified version of the AAP Splendor128 [Origin] color palette is used. The colours were modified to be more saturated. As to how specifically the colours are used for characters or environments, refer to the corresponding chapter.
+
+Rubberhose -> Better Readibility of Characters
 

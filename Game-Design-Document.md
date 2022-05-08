@@ -27,7 +27,7 @@ This option rolls the credits and displays a fancy animation.
 ## Overworld
 In the Overworld-Screen the player moves around in a no-fighting area. It can be seen as a save zone. There he can interact with NPCs, recieves small pieces of the story and can buy items such as armor and consumeables. How ever weapons cannot be baught in this area.
 
-![Overworld](https://user-images.githubusercontent.com/74707311/167311883-aa992dec-6332-400b-a1ce-725c89006153.jpg)
+![Dungeon](https://user-images.githubusercontent.com/74707311/167311952-a4bdccdd-e322-4201-92f4-5d50ed00cea5.jpg)
 
 This is what an interaction with a NPC might look like
 

@@ -1,12 +1,12 @@
 # Screens
 In this section we will list our used screens and give a small explanation to each one of them. We also want to display in those descriptions what interaction is possible on those screens.
 
- ## Main Menu
+## Main Menu
 After starting the game the player ends up in the main menu (what a surprise!). The main menu is split into 3 sub menus.
 
 ![HomeMenu](https://user-images.githubusercontent.com/74707311/167311603-9d6a8ca2-892b-4415-9542-c9d3cca74767.jpg)
 
-  ### Play
+### Play
 The first menu allows to player to either continue playing or start over.
 
 ![ContinueGame](https://user-images.githubusercontent.com/74707311/167311691-5645ac50-a3ac-40d9-8123-dd8f26863941.jpg)

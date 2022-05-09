@@ -140,6 +140,18 @@ The equipment-screen however is just an information output with no interaction.
 
 ![Equipment](https://user-images.githubusercontent.com/74707311/167312064-8faf34e8-fc98-4544-849b-d9eb88e45f32.jpg)
 
+# Controls
+The entire game can be played with a controller, mouse and keyboard or just a keyboard.
+
+## Movement
+The player character is controlled with eiter WASD or the arrow keys. Alternatively clicking can also be used. With the Controller ?!? Keine Ahnung von Controllern? 
+
+## Interaction with menus
+The player interacts with menus either by pressing hotkeys or by clicking on buttons. Hotkeys for menus are always displayed in the GUI. The appearance of clicked buttons changes to give the player visual feedback. In the settings the Player can select one of two cursors.
+
+# Accessibility
+The entire game is playable with one hand. 
+
 # Art Style
 Before discussing the art style in the following paragraph we are giving a short summary of our setting.
 

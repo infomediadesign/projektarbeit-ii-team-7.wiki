@@ -1,3 +1,9 @@
+# Core Mechanic
+Enter core mechanic stuff here
+
+# Steuerung
+
+
 # Screens
 In this section we will list our used screens and give a small explanation to each one of them. We also want to display in those descriptions what interaction is possible on those screens.
 

@@ -144,7 +144,7 @@ The equipment-screen however is just an information output with no interaction.
 The entire game can be played with a controller, mouse and keyboard or just a keyboard.
 
 ## Movement
-The player character is controlled with eiter WASD or the arrow keys. Alternatively clicking can also be used. With the Controller ?!? Keine Ahnung von Controllern? 
+The player character is controlled with eiter WASD or the arrow keys. Alternatively clicking can also be used. 
 
 ## Interaction with menus
 The player interacts with menus either by pressing hotkeys or by clicking on buttons. Hotkeys for menus are always displayed in the GUI. The appearance of clicked buttons changes to give the player visual feedback. In the settings the Player can select one of two cursors.

@@ -1,9 +1,6 @@
 # Core Mechanic
 Enter core mechanic stuff here
 
-# Steuerung
-
-
 # Screens
 In this section we will list our used screens and give a small explanation to each one of them. We also want to display in those descriptions what interaction is possible on those screens.
 
@@ -142,6 +139,9 @@ The equipment-screen however is just an information output with no interaction.
 
 # Controls
 The entire game can be played with a controller, mouse and keyboard or just a keyboard.
+
+![controllerLayout1](https://user-images.githubusercontent.com/61063944/167401184-6367beaa-bea3-4fe2-9034-a777713b97f5.png)
+![controllerLayout2](https://user-images.githubusercontent.com/61063944/167401187-0857604a-a8f9-4026-9059-8d7bf829a262.png)
 
 ## Movement
 The player character is controlled with eiter WASD or the arrow keys. Alternatively clicking can also be used. 

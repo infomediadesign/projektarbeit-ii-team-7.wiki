@@ -152,7 +152,8 @@ The player interacts with menus either by pressing hotkeys or by clicking on but
 ![My First Board - Frame 21](https://user-images.githubusercontent.com/100327335/167393784-5869357d-f4f5-4e85-98e2-a137456f7b9a.jpg)
 
 # Accessibility
-The entire game is playable with one hand. 
+The entire game is playable with one hand. The game uses contrast and clear shape language to communicate the action to the player. Its important that the visual style, the UX and the general gameplay are readable for people with color blindness.
+
 
 # Art Style
 Before discussing the art style in the following paragraph we are giving a short summary of our setting.

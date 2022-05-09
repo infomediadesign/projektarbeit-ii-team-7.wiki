@@ -143,6 +143,8 @@ The entire game can be played with a controller, mouse and keyboard or just a ke
 ![controllerLayout1](https://user-images.githubusercontent.com/61063944/167401184-6367beaa-bea3-4fe2-9034-a777713b97f5.png)
 ![controllerLayout2](https://user-images.githubusercontent.com/61063944/167401187-0857604a-a8f9-4026-9059-8d7bf829a262.png)
 
+When using the second control scheme, players will navigate menus by clicking on the on-screen buttons.
+
 ## Movement
 The player character is controlled with eiter WASD or the arrow keys. Alternatively clicking can also be used. 
 

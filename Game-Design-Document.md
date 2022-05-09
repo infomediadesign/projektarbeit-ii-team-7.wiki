@@ -149,6 +149,8 @@ The player character is controlled with eiter WASD or the arrow keys. Alternativ
 ## Interaction with menus
 The player interacts with menus either by pressing hotkeys or by clicking on buttons. Hotkeys for menus are always displayed in the GUI. The appearance of clicked buttons changes to give the player visual feedback. In the settings the Player can select one of two cursors.
 
+![My First Board - Frame 21](https://user-images.githubusercontent.com/100327335/167393784-5869357d-f4f5-4e85-98e2-a137456f7b9a.jpg)
+
 # Accessibility
 The entire game is playable with one hand. 
 

@@ -1,4 +1,4 @@
-# My menu
+# Game Design Document
 * [Home][home]
 * [Technical documentation][techdocs]
 * [User manual][usermanual]

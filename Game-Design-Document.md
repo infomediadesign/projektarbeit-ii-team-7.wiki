@@ -1,5 +1,28 @@
 # Core Mechanic
-Enter core mechanic stuff here
+Ziele vom Spiel
+* Create a unique RPG fighting system
+* Build a framework that lets future developers easily add/remove content
+* Make the game accessible for people with disabilities
+
+ Abstrakt vom Spiel
+Dungeon-Crawler where you replace your limbs with weaponry that you tear off your enemies. Battle System like Dragon Quest where you can target different weapons, limbs and body parts of enemies and shoot them off.
+
+ Beschreibung
+Prototype:
+* 1 Test Level, 
+* 1 Test Enemy (2 Weapons to test out the battle mechanics), 
+* 1 Test loadout for player (for weapon switch testing, first balance experiments) 
+Protoype is just gonna be the main dungeon level and battle screen. Later on, lets add menus, the hub etc.
+
+ Mechanics (wichtigste Aspekte f. minim. Implementierung in den Prototypen)
+Basic Overworld Screen
+ * Player Controller with basic movement (WASD, Interact)
+ * Player Controller with Point n Click movement (Mouse to Move)
+ * Tiled implementation*
+Basic Battle Screen
+ * Turn-based Event system
+ * Targetting System (Refer to Battle Screen Aufbau)
+ * Health Bars: Hidden HP Bars for enemy weapons
 
 # Screens
 In this section we will list our used screens and give a small explanation to each one of them. We also want to display in those descriptions what interaction is possible on those screens.

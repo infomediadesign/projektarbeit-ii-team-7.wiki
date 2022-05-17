@@ -26,9 +26,9 @@ Basic Overworld Screen
 
 Basic Battle Screen
 
- * Turn-based Event system
- * Targetting System (Refer to Battle Screen Aufbau)
- * Health Bars: Hidden HP Bars for enemy weapons
+* Turn-based Event system
+* Targetting System (Refer to Battle Screen Aufbau)
+* Health Bars: Hidden HP Bars for enemy weapons
 
 # Screens
 In this section we will list our used screens and give a small explanation to each one of them. We also want to display in those descriptions what interaction is possible on those screens.

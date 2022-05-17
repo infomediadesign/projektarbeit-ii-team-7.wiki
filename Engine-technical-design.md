@@ -210,3 +210,22 @@ The entity system is the most important system of the entire game. Entities are 
 Extending entities is done by the way of composition. Each further entity in the game would simply have a member variable of type "Entity", which it would be able to manipulate in any way it desires via event functions, which are called during key events in the gameplay (e.g. interaction, click, creation, destruction, etc). **We are not using polymorphism or class inheritance**, as it goes against the Data-Oriented Design paradigm, and introduces CPU inefficiencies.
 
 New entity types/classes would be registered within events called by the game, and would need to be explicitly added to each place in the code that's responsible for managing entities or their logic in any way. The tricky part would be to avoid usage of dynamic dispatch (virtual methods, or void object/function pointers), however it should be possible to achieve with clever composition and software design. An ideal implementation of this would simply update each entity type by itself in its own loop, while the base "Entity" objects are sent to the main "big" loop to update physics and drawables. Sure, this makes the code verbose and perhaps a bit clunky, however the goal of this exercise is to create the most efficient code we possibly can.
+
+### Entity updates and collisions
+
+The game class should have N (where N = <amount of entity classes>) lists of objects of each entity class. It would iterate over each one of them, and update their logic, as well as perform collision checks on those which require it. It would call methods back on these classes, and since we have an explicit list for each entity class, we can very straightforwardly define custom updating behavior for each one.
+
+Collision checks, in order to optimize the process, would only be performed on objects that can actively be affected by a collision, such as the player themselves (to limit their movement, etc). Passive objects with collision properties would not get their own updates, however they would be involved in collision checks on "active" colliders. This should hopefully limit the amount of physics updates to just a couple each loop, with the amount of collidable objects reduced to just a few each loop. A collission update loop would only check the entity against things it could potentially collide with, explicitly. As such, an update loop for a player would look something like the following (theoretical):
+
+```cpp
+for (Player ply : player_list) {
+  for (Wall w : wall_list) {
+    if (ply.collides_with(w))
+      ply.collided_with_wall();
+  }
+  // Repeat for every other class it could possibly collide with
+}
+```
+
+Yes, this is verbose, but this is purpose-built code. Deal with it~
+

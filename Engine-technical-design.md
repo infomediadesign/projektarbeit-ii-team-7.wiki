@@ -142,14 +142,26 @@ The render system is responsible for actually displaying things on the screen. T
 
 Rendering is accomplished by reading the renderables structure and drawing them in the right place on the map. The GPU should do a good enough job at occlusion so we don't even need to worry about drawing stuff we don't particularly care about. The game itself would normally only know the ID of the renderable, but still be able to adjust them before each render pass in a special function.
 
-Interpolation is a fun one. We use the acceleration vector to keep moving the entity based on current time without modifying the structure itself. There should be basic collission checks here, for which the game must be referenced.
+Interpolation is a fun one. We use the acceleration vector to keep moving the entity based on current time without modifying the structure itself. There should be basic collision checks here, for which the game must be referenced.
+
+## Text rendering
+
+Text is a special case of the renderable. It's basically a single square repeated multiple times, squeezed and repositioned as necessary, using UV offsets of a font texture. It should be possible to use indexed draw calls for this.
+
+Text rendering loop runs after all the normal renderables have been drawn, and has the same Z priority as the GUI elements. It's drawn after other UI elements have been drawn.
+
+Text renderables push UV offsets as push constants and redraw the same geometry over and over with different translation and scale.
+
+## GUI rendering
+
+GUI elements are drawn before the text elements, and use indexed draw calls as well. They use simple textures or colors, and since everything is designed for a specific unified resolution, no consideration regarding scaling must be done.
 
 ## Render loop
 
 - Clear background
 - Interpolate camera movement if necessary
 - Draw entities:
-   - First, calculate their interpolated position and collission
+   - First, calculate their interpolated position and collision
    - Then, draw the sprite based on that data
 - Draw overlays
 - Draw GUI
@@ -287,3 +299,46 @@ The game would create bindings between key and its state, and abstract commands.
 
 The engine would only provide extremely rudimentary building blocks of the GUI. The game is expected to manage the GUIs itself. A suggested implementation would use special entity classes specifically for GUI things, which would specifically react to click events or keyboard events whilst they are focused. They would also follow the position of the camera, having their own positions be camera-relative. They would also have the highest Z priority of all of the game objects.
 
+# Game Frontend
+
+The frontend are the higher-level features that rely on proper function of all the lower level systems. This section will attempt to describe what each element is supposed to be and give general hints as to the implementation.
+
+## Input and controls
+
+We simply create key bindings and then interpret commands. Movement implementation can be dead simple, as in movement commands (forward/back/left/right) simply set player velocity to a specific value. Commands would be separated into "adders" (positive sign) and "removers" (negative sign). Adders would set the velocity, removers would undo what the adders set, by resetting it to zero.
+
+For mouse-based movement, we simply create a normalized vector originating from the center of the window and pointing in the direction of the mouse, and set the velocity to that vector scaled by the movement speed.
+
+Additionally, for move fluid movement, setting acceleration instead of velocity could be considered, with friction force affecting the entity to decrease its speed.
+
+## Overworld
+
+The overworld is a tile-based map with NPCs, which give you quests or allow you to buy/sell things. This is also the only place where player is able to manage their inventory. Saving the game is only possible here.
+
+Overworld is a pre-defined map, not procedurally-generated.
+
+## Dungeon
+
+In the dungeon levels, saving the game is disabled, and the only way out of it and back to the overworld is by either suffering a gameover, or exiting it prematurely. Dungeons are special, as all changes to player inventory are only committed to the save state if and only if the player successfully clears the dungeon.
+
+Dungeons may have triggers for enemies, which in turn trigger the battle level.
+
+## Combat system (battle level)
+
+Battle level is a separate procedurally generated level based on the current game state. It's populated with the required enemies and upon successful completion returns the player back to the dungeon, with the encounter trigger disabled.
+
+It's styled after a battle menu, however it resides on its own level for organization purposes.
+
+## Inventory and items
+
+Inventory is a simple list of items that the player has. It may be accessed at any time via a button. Player may scroll through items and read their descriptions and stats. Player may only manage their inventory (throw away items, etc) in the overworld. Within the dungeon, these functions are restricted.
+
+Each item carries an ID and basic stats about itself. An item can have a category, and during battles items of certain types would be usable. Items of weapon types would be used in the battles as equipment.
+
+## Basic interactions
+
+If the player presses the interaction key and they are facing an interactable entity (such as NPC), it may trigger actions like dialogues.
+
+## Quests
+
+The save state will have a list of all quests and their progression, whether the quest is complete, how far, and other such information. One quest may be marked as the currently active quest.

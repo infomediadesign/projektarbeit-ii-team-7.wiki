@@ -225,7 +225,7 @@ New entity types/classes would be registered within events called by the game, a
 
 ### Entity updates and collisions
 
-The game class should have N (where N = <amount of entity classes>) lists of objects of each entity class. It would iterate over each one of them, and update their logic, as well as perform collision checks on those which require it. It would call methods back on these classes, and since we have an explicit list for each entity class, we can very straightforwardly define custom updating behavior for each one.
+The game class should have N (where N = [amount of entity classes]) lists of objects of each entity class. It would iterate over each one of them, and update their logic, as well as perform collision checks on those which require it. It would call methods back on these classes, and since we have an explicit list for each entity class, we can very straightforwardly define custom updating behavior for each one.
 
 Collision checks, in order to optimize the process, would only be performed on objects that can actively be affected by a collision, such as the player themselves (to limit their movement, etc). Passive objects with collision properties would not get their own updates, however they would be involved in collision checks on "active" colliders. This should hopefully limit the amount of physics updates to just a couple each loop, with the amount of collidable objects reduced to just a few each loop. A collission update loop would only check the entity against things it could potentially collide with, explicitly. As such, an update loop for a player would look something like the following (theoretical):
 

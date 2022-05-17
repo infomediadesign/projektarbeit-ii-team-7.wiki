@@ -220,12 +220,49 @@ Collision checks, in order to optimize the process, would only be performed on o
 ```cpp
 for (Player ply : player_list) {
   for (Wall w : wall_list) {
-    if (ply.collides_with(w))
-      ply.collided_with_wall();
+    if (ply.get_entity().collides_with(w.get_entity()))
+      ply.collided_with_wall(w);
   }
   // Repeat for every other class it could possibly collide with
 }
 ```
 
 Yes, this is verbose, but this is purpose-built code. Deal with it~
+
+## Levels and their logic
+
+The engine handles only parsing the Tiled data into an intermediate data structure, translating positions, and such. It's up to the game to actually react to this and create relevant entities.
+
+The game is supposed to iterate over the level structure and create entities. Each entity would have its class name as a string, as well as a list of properties to be set, and the game is expected to read this data and spawn an entity up to that specification. Triggers in level are achieved by spawning a trigger class, which would have an event name attached to it, and arguments of that event. Each tile may also have conditions attached to it, which controls its appearance, whether it should spawn or not, and such. The implementation would simply be a very rudimentary JSON node tree.
+
+The structure of the JSON node tree would be something rudimentary, such as:
+```json
+{
+  kind: "if",
+  op: "lte",
+  left: "enemies_required",
+  right: ":enemies_killed",
+  next: {
+    kind: "delete_self"
+  }
+}
+```
+
+Variables beginning with a colon `:` are global game state variables.
+
+## ID translation
+
+The entity class would have a function that translates string names of each member variable into the member variable themselves. These would be getters and setters. As such (very rough and inefficient pseudocode, do not copy):
+
+```cpp
+EntityVariable Entity::variable(std::string name) {
+ if (name == "foo")
+   return EntityVariable<type>(this->foo);
+}
+
+void Entity::set_variable(std::string key, std::string value) {
+  if (key == "foo")
+    this->foo = string_to_type(value);
+}
+```
 

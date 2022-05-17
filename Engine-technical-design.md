@@ -181,4 +181,32 @@ The game code is where most of the magic happens. Its responsibilities include:
 - Translating level ID strings into actual code structures
 - Managing savegame states
 - Reacting to user input
+- Managing GUI
 
+This document will focus on structuring the implementation of the game and its features, providing general specification and expectations of the code. First, the description of each "backend" system will be provided. Then, general specs and implementation hints for gameplay features ("frontend") would be provided.
+
+## Core concept
+
+The bare minimum implementation of the game code must include everything described in the art design document. That is, to reiterate:
+
+- Basic WASD + Mouse-only movement
+- Overworld
+- Dungeon
+- Basic combat system
+- Inventory system and items
+- Basic interactions
+- Quests system
+
+Each of these systems will be described in detail later in this document. These systems are considered "frontend" and rely on the "backend" to work correctly.
+
+# Game Backend
+
+The backend is responsible for lower level management of the game state, managing save states, and communicating with the engine systems.
+
+## Entities
+
+The entity system is the most important system of the entire game. Entities are the building blocks of each game level and will be plentiful everywhere. The base entity class performs all of the basic functions that may be required by other systems, such as managing renderables, rotation, physics checks, and such.
+
+Extending entities is done by the way of composition. Each further entity in the game would simply have a member variable of type "Entity", which it would be able to manipulate in any way it desires via event functions, which are called during key events in the gameplay (e.g. interaction, click, creation, destruction, etc). **We are not using polymorphism or class inheritance**, as it goes against the Data-Oriented Design paradigm, and introduces CPU inefficiencies.
+
+New entity types/classes would be registered within events called by the game, and would need to be explicitly added to each place in the code that's responsible for managing entities or their logic in any way. The tricky part would be to avoid usage of dynamic dispatch (virtual methods, or void object/function pointers), however it should be possible to achieve with clever composition and software design. An ideal implementation of this would simply update each entity type by itself in its own loop, while the base "Entity" objects are sent to the main "big" loop to update physics and drawables. Sure, this makes the code verbose and perhaps a bit clunky, however the goal of this exercise is to create the most efficient code we possibly can.

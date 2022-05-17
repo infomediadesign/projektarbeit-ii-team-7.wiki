@@ -238,12 +238,12 @@ The game is supposed to iterate over the level structure and create entities. Ea
 The structure of the JSON node tree would be something rudimentary, such as:
 ```json
 {
-  kind: "if",
-  op: "lte",
-  left: "enemies_required",
-  right: ":enemies_killed",
-  next: {
-    kind: "delete_self"
+  "kind": "if",
+  "op": "lte",
+  "left": "enemies_required",
+  "right": ":enemies_killed",
+  "next": {
+    "kind": "delete_self"
   }
 }
 ```
@@ -265,4 +265,25 @@ void Entity::set_variable(std::string key, std::string value) {
     this->foo = string_to_type(value);
 }
 ```
+
+## Savegames
+
+A savegame is nothing but a reproducible snapshot of the current game state. Saves may only be performed in the overworld. A savegame would contain the following:
+
+- Player's inventory, current equipment, health, and other variables that may be interesting
+- Quest progression stats
+- General world stats (enemies killed, quests done, etc)
+- Current quest and its progression stage
+- NPC interaction data (relationships, which dialogues were already seen, etc)
+- World interaction data (which parts of the world are unlocked, which changes have been made, etc)
+
+The save state would be read and restored whenever relevant entities are created in the game. It would also be consulted whenever something needs to be checked. Variables in the save state are akin to global game class variables.
+
+## Reacting to input
+
+The game would create bindings between key and its state, and abstract commands. Once the input system receives these commands, the game would react to them accordingly. On click events, position of the mouse cursor would be considered. On gamepad stick inputs, the axes would be considered.
+
+## GUI
+
+The engine would only provide extremely rudimentary building blocks of the GUI. The game is expected to manage the GUIs itself. A suggested implementation would use special entity classes specifically for GUI things, which would specifically react to click events or keyboard events whilst they are focused. They would also follow the position of the camera, having their own positions be camera-relative. They would also have the highest Z priority of all of the game objects.
 

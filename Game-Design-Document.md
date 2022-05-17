@@ -20,10 +20,12 @@ Protoype is just gonna be the main dungeon level and battle screen. Later on, le
  Mechanics (wichtigste Aspekte f. minim. Implementierung in den Prototypen)
 Basic Overworld Screen
 
- * Player Controller with basic movement (WASD, Interact)
- * Player Controller with Point n Click movement (Mouse to Move)
- * Tiled implementation*
+* Player Controller with basic movement (WASD, Interact)
+* Player Controller with Point n Click movement (Mouse to Move)
+* Tiled implementation
+
 Basic Battle Screen
+
  * Turn-based Event system
  * Targetting System (Refer to Battle Screen Aufbau)
  * Health Bars: Hidden HP Bars for enemy weapons

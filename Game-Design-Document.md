@@ -1,5 +1,7 @@
 # Core Mechanic
+
 Ziele vom Spiel
+
 * Create a unique RPG fighting system
 * Build a framework that lets future developers easily add/remove content
 * Make the game accessible for people with disabilities
@@ -9,6 +11,7 @@ Dungeon-Crawler where you replace your limbs with weaponry that you tear off you
 
  Beschreibung
 Prototype:
+
 * 1 Test Level, 
 * 1 Test Enemy (2 Weapons to test out the battle mechanics), 
 * 1 Test loadout for player (for weapon switch testing, first balance experiments) 
@@ -16,6 +19,7 @@ Protoype is just gonna be the main dungeon level and battle screen. Later on, le
 
  Mechanics (wichtigste Aspekte f. minim. Implementierung in den Prototypen)
 Basic Overworld Screen
+
  * Player Controller with basic movement (WASD, Interact)
  * Player Controller with Point n Click movement (Mouse to Move)
  * Tiled implementation*

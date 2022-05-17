@@ -1,7 +1,5 @@
 # Miniflow design document
 
-(wip)
-
 # Overview
 
 Miniflow is a minimal 2D game engine written in C and C++ to power our university project. In this document we'll go over the general architecture of the engine, the logical pipeline and basic concepts of the engine.
@@ -23,7 +21,7 @@ While the goals of the project are important, it's also important to understand 
 **Miniflow is not...**
 * ...designed for programmer comfort
 * ...designed to power any game other than the RPG project
-* ...designed to have any kind of level editor
+* ...designed to have any kind of level editor (reliance on Tiled)
 
 # Basic structure
 
@@ -117,6 +115,10 @@ In general, the course of action for the input loop is as follows:
    - Check entity array for things that no longer need to be loaded into memory
    - Unload things that can be unloaded
 
+## Sound system
+
+The sound system would run in the input loop, and play sounds that have been sent to it by the game logic.
+
 ## Logic system
 
 The logic system is responsible for actually making things move in the game. It flushes the input buffer and uses commands provided by it to determine player actions. Based on that data, it would perform actions such as using / attacking, or moving the player character.
@@ -170,4 +172,13 @@ The engine will also provide various utilities, wrappers for platform-specific c
 
 # Game
 
-(info about game structure and design here)
+The game code is where most of the magic happens. Its responsibilities include:
+
+- Creating and managing logical "entities"
+- Updating each entity, checking collisions and such
+- Managing which level is currently loaded
+- Interpreting and performing the level logic
+- Translating level ID strings into actual code structures
+- Managing savegame states
+- Reacting to user input
+

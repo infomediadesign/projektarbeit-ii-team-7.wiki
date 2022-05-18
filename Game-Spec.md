@@ -108,30 +108,50 @@ Upon clicking the attack button, the GUI should change to the attack GUI. The at
 
 # Items
 
-Items are defined with an item class, which should have attributes like the item type/category, item stats, price, sprite to use, description, and so on. Here's a (non-comprehensive) list of required fields:
+Items are defined using their own classes, which composites a base "Item" class as a class member. The base Item class would have information shared between all of the items, while specific item category classes would have information pertaining specifically to that item category. The basic item class would have the following:
 
 - name: string
 - description: string
-- type: enum ItemType
 - sprite: string
 - price: u32
 - protected: bool
 - sellable: bool
 - unique: bool
 - max_stack:  u32
-- damage: u32 // required by weapon type
-- ap_cost: u32 // required by weapon type
-- health: u32 // required by healing item type
-- [to be continued as more types are added]
 
-We will be using a single Item class for all item categories, as it's much simpler to organize than having separate classes for each item type. This also allows us to manipulate the item data in a consistent way regardless of item type, while being compliant with data-oriented design practices.
+Other item category classes would be defined like so:
 
 ```cpp
-enum ItemType {
-  UNKNOWN,
-  HEALING,
-  WEAPON,
-  QUEST
+class QuestItem {
+private:
+  Item base;
+
+public:
+  QuestItem() : Item() {
+    this->base.unique = true;
+    this->base.sellable = false;
+  }
+};
+
+class WeaponItem {
+private:
+  Item base;
+  u32 damage;
+  u32 ap_cost;
+};
+
+class HealingItem {
+private:
+  Item base;
+  u32 heath;
+};
+
+class BoosterItem {
+private:
+  Item base;
+  u32 damage_boost;
+  u32 ap_boost;
+  u32 health_boost;
 };
 ```
 

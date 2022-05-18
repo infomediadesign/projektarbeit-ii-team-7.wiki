@@ -64,6 +64,9 @@ All in all, we are not taking the easiest approach to solving the problem, but w
 - Items system, where items may have a different type and different properties. There may be quest items, weapons, upgrades or healing items. Each item type should have its own properties, for instance, a weapon item should have a sprite, damage and energy stats.
 - Inventory system, allowing player to see a list of all of their items. Player should be able to navigate up and down in the list, and a preview of the item they are viewing will be displayed to the side, along with item stats, description and sprite. They may equip the selected item into an equipment slot by pressing the interact key whilst hovering over the item.
 - Equipment system, where player has certain slots, where items may be equipped. Each slot accepts only items of a certain type. There may be multiple slots of the same type, perhaps depending on game progression.
+- GUI system, which should consist of a GUI controller holding information about GUI elements, and simple entities with special GUI-based renderables.
+- Save state, where global variables will be written, which are then serialized into a save file.
+- Level scripting system, which should be a simple JSON string with nodes, which may trigger certain pre-defined events in the engine.
 
 # Current status
 
@@ -73,3 +76,56 @@ The engine is already able to load assets and search for them in multiple folder
 
 The engine will be able to load sound assets and play sounds in an optimal way, where the game would simply tell it which sounds to play and for how long.
 
+# Overworld
+
+The overworld should be a persistent tile map. Upon loading, the system should iterate over each tile and run any "scripts" attached to them, which can potentially modify each tile depending on global variables. Certain tiles will need to be updated more often, and will be marked as such. These tiles will either be updated in the `update` event, or `update_lazy` event. Upon the initial iteration, the system should also adjust each tile's position, scale, and rotation.
+
+As player may walk behind certain tiles, it'll be imperative that renderables are Z sorted. Each renderable will hold a reference to the entity it belongs to, so even if sorted they are not just lost. The renderables should be ordered based on their Y coordinate. Things with smaller Y coordinate have lower priority. The Z axis could also be used for additonal Z sorting of things like text.
+
+Player may interact with objects by pressing the interact key (which should send `Cmd::USE`). Upon receiving this command, iterate over the list of entities, find those that collide with a rectangle in front of the player, and of those find the first which can be interacted with. Upon finding the interactable, execute the level scripting code associated with it (such as loading a dungeon level, triggering a dialogue, etc).
+
+# Dungeon worlds
+
+Largely similar to the overworld, except that saving the game should be blocked. Scripting of the entities and updates are the same as in overworld. Z sorting is the same as well.
+
+The largest differences in the dungeons relate to the battle system. Upon winning the battle, the player should be returned back to where they were in the dungeon, and the trigger they triggered should be disabled. If battle is lost, the player is teleported to the overworld and reset to the state they were in before they entered the dungeon.
+
+Fleeing the dungeon results in the player being reset to the state they were in before they entered the dungeon. Which involves syncing the save state (which is not allowed to be written during the dungeon) with the current game state, in the direction save->game.
+
+# Battle system
+
+Upon entering a trigger which triggers a battle encounter, the current world is unloaded and a special battle world is loaded (to mask the loading, we may use a fade-in fade-out system). The battle world is procedurally generated and is defined in the code. Upon entering, it reads the variables in the current game state, which should contain a list of enemies being fought, their stats and other data about the enemies. Based on that data, enemy entities are placed on the screen.
+
+If player has no weapon equipped, their inventory should be iterated and the first available weapon should be equipped. If player's inventory has no weapons, and no weapon is equipped, automatically equip a "finger gun" weapon, which is a weapon with infinite durability but very low damage. The "finger gun" is intended as a last resort fallback if the player has no other weapon.
+
+Then, all of the GUI elements are created, which are themselves just normal entities. Some of them may have flags that they are supposed to react to input. Depending on whether they are in focus or not, whenever the game receives directional commands (`Cmd::FORWARD` `Cmd::RIGHT` `Cmd::BACK` `Cmd::LEFT` `Cmd::CLICK`), the UI elements should react based on a list in the GUI controller. More detailed information about the GUI system will be provided in its own section.
+
+Upon successful initialization, the battle screen begins animating (if animations are present). The player may choose an action by selecting or clicking a button. Each action will be defined in the code. Available actions include: attack, defend, inventory, exit. One special action appears if player spent any action points, which is a button to execute all of the queued-up actions.
+
+Upon clicking the attack button, the GUI should change to the attack GUI. The attack GUI should present the enemy sprites to the player, with button "targets" on each of the available limbs of the enemy. Each "target" is simply a GUI button with a special sprite. The player should also have a button with their currently equipped weapon, which they can click in order to change it, by opening the inventory GUI and allowing the player to choose a new weapon item. Upon selecting or clicking a limb, the attack action is registered into the action buffer (with statistics based on the currently equipped weapon stats), action points are deducted, player returns to the main battle menu.
+
+[todo: write the rest of this]
+
+# Items
+
+Items are defined with an item class, which should have attributes like the item type/category, item stats, price, sprite to use, description, and so on. Here's a (non-comprehensive) list of required fields:
+
+- name: string
+- description: string
+- type: enum ItemType
+- sprite: string
+- price: u32
+- protected: bool
+- sellable: bool
+- unique: bool
+- max_stack:  u32
+- damage: u32 // required by weapon type
+- ap_cost: u32 // required by weapon type
+- health: u32 // required by healing item type
+- [to be continued as more types are added]
+
+We will be using a single Item class for all item categories, as it's much simpler to organize than having separate classes for each item type. This also allows us to manipulate the item data in a consistent way regardless of item type, while being compliant with data-oriented design practices.
+
+# Inventory
+
+Inventory would simply be a data structure holding a list of all items the player currently has, and have methods to manipulate data in that data structure. It would be responsible for sorting items, ensuring uniqueness and other constraints of the items, counting items of each type, and preparing data for display in the GUIs. It will also be responsible for translating item data strings into the data structures.

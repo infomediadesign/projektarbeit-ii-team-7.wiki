@@ -203,59 +203,14 @@ Loading a save state involves reading the binary file and deserializing it using
 
 # Level scripting
 
-Levels should have an ability to include rudimentary scripts with game objects. These scripts would be simple JSON strings that represent nodes. These nodes are interpreted by the interpreter and rudimentary actions are performed on the object and global game state.
+Levels should have an ability to include rudimentary scripts with game objects. These scripts will use simple Lua to enable level designers to create more complex level interactions than they would otherwise be able to. Here is an example of a Lua script that would be included with a trigger tile:
 
-**Warning:** All numbers are assumed to be of type `f64`. If target number is not `f64`, it'll be cast to `f64`.
-
-Actions that a node should be able to perform would include:
-
-- delete_self (deletes object it's associated with, branches to `next` node)
-- delete (deletes object as defined in the `body` field, branches to `next` node on success, `else` on failure)
-- set_self (sets current object key `left` to value of `right`, branches to `next` node)
-- set (sets key on object `left` as defined by `set_data` node on `right`, branches to `next` on success, `else` on failure)
-- set_data (*only usable as child to `set` node*. Describes key `left` and value `right`. Does not branch)
-- dialogue (triggers a dialogue screen that displays `body` text with data of `speaker` where `speaker` is a string ID of the speaker, and branches to `next`. If `dialogue_id` is set, uses that dialogue ID instead)
-- choice (presents player with two choices as defined by `choices` array, branches to `next` if first option is chosen, `else` if second option is chosen)
-- battle (triggers battle screen with enemy IDs defined by `enemies`, branches to `next` if battle is won, `else` if battle is lost)
-- level (changes current level to `body`)
-- if (checks variable `left` against variable `right` using operator `op`, branches to `next` if true, `else` if false)
-- add (adds number `right` to `left`, does not branch)
-- sub (subtracts number `right` from `left`, does not branch)
-- mul (multiplies number `left` by `right`, does not branch)
-- div (divides number `left` by `right`, does nothing if `right` is zero, does not branch)
-
-Valid `op`s for the `if` node:
-- eq (==)
-- neq (!=)
-- gt (>)
-- lt (<)
-- gte (>=)
-- lte (<=)
-
-Valid variables (parsed in this priority):
-- `string_variable_name` (attempts to find `string_object_name` in game object)
-- `:global_variable_name` (attempts to find a variable with name `global_variable_name` in the global game state)
-- `anything` (if variable is not found, interpreted literally)
-- `123` (or any other numeric literal, interpreted literally as itself)
-- `true/false` (interpreted literally as a boolean)
-
-Example:
-
-```json
-{
-  "kind": "if",
-  "op": "lt",
-  "left": "clicks_count",
-  "right": 5,
-  "next": {
-    "kind": "add",
-    "left": "clicks_count",
-    "right": 1
-  },
-  "else": {
-    "kind": "dialogue",
-    "body": "You have clicked this 5 times already, you should stop!",
-    "speaker": "john_doe"
-  }
-}
+```lua
+function ENT:interaction()
+  if self.clicks_count > 5 then
+    game.display_dialogue("You have clicked 5 times, you should stop!", "john_doe")
+  else
+    self.clicks_count = self.clicks_count + 1
+  end
+end
 ```

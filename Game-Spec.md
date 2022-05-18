@@ -127,7 +127,8 @@ private:
   Item base;
 
 public:
-  QuestItem() : Item() {
+  QuestItem() {
+    this->base = new Item();
     this->base.unique = true;
     this->base.sellable = false;
   }

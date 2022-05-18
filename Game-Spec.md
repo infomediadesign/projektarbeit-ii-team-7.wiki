@@ -228,7 +228,7 @@ Example:
   "right": 5,
   "next": {
     "kind": "add",
-    "left: "clicks_count",
+    "left": "clicks_count",
     "right": 1
   },
   "else": {

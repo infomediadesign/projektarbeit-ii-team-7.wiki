@@ -126,6 +126,115 @@ Items are defined with an item class, which should have attributes like the item
 
 We will be using a single Item class for all item categories, as it's much simpler to organize than having separate classes for each item type. This also allows us to manipulate the item data in a consistent way regardless of item type, while being compliant with data-oriented design practices.
 
+```cpp
+enum ItemType {
+  UNKNOWN,
+  HEALING,
+  WEAPON,
+  QUEST
+};
+```
+
 # Inventory
 
 Inventory would simply be a data structure holding a list of all items the player currently has, and have methods to manipulate data in that data structure. It would be responsible for sorting items, ensuring uniqueness and other constraints of the items, counting items of each type, and preparing data for display in the GUIs. It will also be responsible for translating item data strings into the data structures.
+
+Inventory would have its own GUI, which can be accessed by pressing the inventory key (`Cmd::INVENTORY`). The GUI should appear like a list of items the player currently has and the amount of it, formatted as `(Amount) Name`, for example `(10) Arm Repair Kit`.
+
+When inventory is open, player cannot move. Instead, movement keys are used to navigate the inventory menu. Alternatively, the player may use mouse and mousewheel to navigate the menu. Upon selection of an item, its sprite, name and description is displayed to the side of the list. If an item is a weapon or any other item which has statistics, these statistics will be displayed there as well.
+
+If player presses the interaction key on the item, or clicks it, a small menu would be displayed with buttons to interact with the items depending on during which stage of the game the inventory panel is opened.
+
+The inventory panel must be openable at any stage of the game except for main menu, paused state or game over state.
+
+# Equipment
+
+Equipment should be an extension of the inventory GUI, implemented as a separate tab. It should be presented as the player sprite with slots for attachments. Slots display the sprite of the item equipped there, and if selected with either keyboard or mouse, display the stats of the item.
+
+# GUI
+
+GUI will be implemented by using a GUI controller. There may be multiple GUI controllers existing at once, but only one may be focused at a time. A GUI controller is responsible for releasing focus to another controller once it's done being in focus.
+
+A controller holds a list of all UI items it's responsible for, it collects input, detects which UI element the input relates to, and changes UI elements based on that. The UI elements are simple renderables, the controller is what's really responsible for their logic. The GUI controller stops performing its logic if it's unfocused, instead performing a much slower update cycle.
+
+# Save states
+
+Save state is serializable (writable to disk) data structure, which holds important globals, statistics and information. It exists separate from the game state, and is only written with data that should be saved. It's not supposed to be modified at all during dungeon and battle phases. It's written to the disk only when player triggers a save game.
+
+The save state may only hold basic variable types, such as numbers. It may not hold pointers, or any data structures more complex than basic types. Here is a list of types that is allowed to be held in the save state:
+
+- All numeric types (`i8 i16 i32 i64 u8 u16 u32 u64 f32 f64`)
+- Booleans (`bool`)
+- Characters (`char`)
+- C strings, terminated by NULL (`\0`) (`char *`)
+- Arbitrary data structures defined by `SaveUserdata` structure
+
+```cpp
+struct SaveUserdata {
+  void *data;
+  u64 length;
+};
+```
+
+When adding variables to the save state, they must be added to the serializer as well. The order of serialization/deserialization matters here!
+
+Loading a save state involves reading the binary file and deserializing it using the process opposite of serialization. The loaded data is then written to the game state. It should always be written to the game state, and only written to the save state when we're able to save.
+
+# Level scripting
+
+Levels should have an ability to include rudimentary scripts with game objects. These scripts would be simple JSON strings that represent nodes. These nodes are interpreted by the interpreter and rudimentary actions are performed on the object and global game state.
+
+**Warning:** All numbers are assumed to be of type `f64`. If target number is not `f64`, it'll be cast to `f64`.
+
+Actions that a node should be able to perform would include:
+
+- delete_self (deletes object it's associated with, branches to `next` node)
+- delete (deletes object as defined in the `body` field, branches to `next` node on success, `else` on failure)
+- set_self (sets current object key `left` to value of `right`, branches to `next` node)
+- set (sets key on object `left` as defined by `set_data` node on `right`, branches to `next` on success, `else` on failure)
+- set_data (*only usable as child to `set` node*. Describes key `left` and value `right`. Does not branch)
+- dialogue (triggers a dialogue screen that displays `body` text with data of `speaker` where `speaker` is a string ID of the speaker, and branches to `next`. If `dialogue_id` is set, uses that dialogue ID instead)
+- choice (presents player with two choices as defined by `choices` array, branches to `next` if first option is chosen, `else` if second option is chosen)
+- battle (triggers battle screen with enemy IDs defined by `enemies`, branches to `next` if battle is won, `else` if battle is lost)
+- level (changes current level to `body`)
+- if (checks variable `left` against variable `right` using operator `op`, branches to `next` if true, `else` if false)
+- add (adds number `right` to `left`, does not branch)
+- sub (subtracts number `right` from `left`, does not branch)
+- mul (multiplies number `left` by `right`, does not branch)
+- div (divides number `left` by `right`, does nothing if `right` is zero, does not branch)
+
+Valid `op`s for the `if` node:
+- eq (==)
+- neq (!=)
+- gt (>)
+- lt (<)
+- gte (>=)
+- lte (<=)
+
+Valid variables (parsed in this priority):
+- `string_variable_name` (attempts to find `string_object_name` in game object)
+- `:global_variable_name` (attempts to find a variable with name `global_variable_name` in the global game state)
+- `anything` (if variable is not found, interpreted literally)
+- `123` (or any other numeric literal, interpreted literally as itself)
+- `true/false` (interpreted literally as a boolean)
+
+Example:
+
+```json
+{
+  "kind": "if",
+  "op": "lt",
+  "left": "clicks_count",
+  "right": 5,
+  "next": {
+    "kind": "add",
+    "left: "clicks_count",
+    "right": 1
+  },
+  "else": {
+    "kind": "dialogue",
+    "body": "You have clicked this 5 times already, you should stop!",
+    "speaker": "john_doe"
+  }
+}
+```

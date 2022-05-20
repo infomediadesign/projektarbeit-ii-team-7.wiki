@@ -34,28 +34,97 @@ Battle screen
 Now with that being said let's jump into detailed information.
 
 
+
+
+
+# Mechanics
+
+
+
+
+# Accessibility
+The entire game is playable with one hand. The game uses contrast and clear shape language to communicate the action to the player. Its important that the visual style, the UX and the general gameplay are readable for people with color blindness.
+
+
+
+
+# Art Style
+Before discussing the art style in the following paragraph we are giving a short summary of our setting.
+
+Our game takes place in a fictional, imperial toy capital, late medieval style. All inhabitants of the world are toys.
+
+The entire game's pixel art style is generally informed by Earthbound, Pokemon Mystery Dungeon and Dragon Quest, while the overall leitmotiv of "toys come to life" is inspired by the biproduct toys you'd get in Happy Meals and random kids' magazines in the late 90s to early 2010s.
+
+While interactibles and characters are vibrantly coloured and of defined silhouette, the backgrounds are generally more pastel-colored and washed out. By just making sure there is enough contrast between fore- and background elements (boundaries) we can hopefully minimize readability issues for people with colour blindness.
+
+## Characters
+To clarify: The guidelines in the following paragraph also apply to weapon and item design.
+
+The focus of the enemy design is on clearly communicating to the player which body parts are attackable and which aren't. Therefore, enemies, friendlies and bosses alike may be drawn with "Spaghetti Limbs", or no limbs at all.
+
+Every character has a distinct, thick outline around them. On the overworld, the player character has a black outline to make them stand out from the background. In battle, enemies have thick, white outlines to underline their silhouette even more. Conversely, we try to use as little single pixel line art as possible within the boundaries of a characters silhouette.
+
+Both characters and other entities may only utilize four colours (less colours is also possible). Ideally, these colours are either complementary and are used to communicate the different landmarks on a character's body or of similar hue but different contrast.
+
+Example: "The Fastest Rat of Assemblia" [WIP] features three main features: The sombrero, the knoife and the tiki head shield. Only the latter two of those features are interactible. To hopefully communicate this better, the rat's sombrero and poncho share a colour scheme while the knoife and shield share a colour scheme. Its supposed to tell the player that these items are related (as in they're the "body parts" to be broken off)
+
+![upscaledratto](https://user-images.githubusercontent.com/61063944/167319895-95c705ef-2234-4fb6-8a54-02128827d43c.png)
+
+Animations are supposed to be bouncy and easily readable. For simplicity sake, the enemies stay in the same position throughout the entire fight and only slightly move by shifting around, swaying side to side or bouncing up and down.
+
+![GUNBIRDanimationexample](https://user-images.githubusercontent.com/61063944/167319980-50dc7cbe-9277-4322-b826-aedaba1be3c2.png)
+
+## Environments
+Despite the large, detail-inviting resolution of 32x32px per tile, environments should be kept simple. Contrast is again of importance as we separate the different elements of a scene into certain value ranges, with unpassable sections of the level being of darker value.
+
+![mockupofgamehud2](https://user-images.githubusercontent.com/61063944/167319909-7a63daca-631f-4f6f-a838-13065e4d403e.png)
+
+## GUI
+Graphical User Interface elements are separated, both stylistically and logically into two groups: Interactable and non-interactable.
+
+Interactable elements are designed to look like clickable, physical toy-esque buttons. (menu elements, button prompts, cursors)
+
+
+Non-interactable elements are designed to carry a lot of visual flare with clear, readable shapes. (Screen transitions, fight animations, emotes*)
+
+![engage mockup frame9](https://user-images.githubusercontent.com/61063944/167320108-a43f8bc3-af2e-45cd-906c-d7e3c52b84b0.png)
+
+The GUI needs to be navigatable with either a mouse or a controller (keyboard or conventional controller). A mouse cursor can navigate to wherever it needs to be, whereas the controller layout will work with a snap-on cursor that snaps to the different on-screen buttons for selection, instead. Because of this, menus need to be designed in a grid structure, which is more easily accessible to the snap-on style. (And also the standard in the games we mentioned as inspiration)
+
+![buttons](https://user-images.githubusercontent.com/61063944/167320404-b4aba2b1-2bcd-443d-b3b7-e9b5979d8f82.png)
+
+*yet to be prioritized and implemented
+
+## Palette
+A modified version of the AAP Splendor128 [Origin] color palette is used. The colours were modified to be more saturated. As to how specifically the colours are used for characters or environments, refer to the corresponding chapter.
+
+Rubberhose -> Better Readibility of Characters
+
+
+
+
 # Screens
-In this section we will list our used screens and give a small explanation to each one of them. We also want to display in those descriptions what interaction is possible on those screens.
+In this section we will list our used screens and give a small explanation to each one of them.
 
 ## Main Menu
 After starting the game the player ends up in the main menu (what a surprise!). The main menu is split into 3 sub menus.
 
 ![HomeMenu](https://user-images.githubusercontent.com/74707311/167311603-9d6a8ca2-892b-4415-9542-c9d3cca74767.jpg)
 
-### Play
+Play
 The first menu allows to player to either continue playing or start over.
 
 ![ContinueGame](https://user-images.githubusercontent.com/74707311/167311691-5645ac50-a3ac-40d9-8123-dd8f26863941.jpg)
 ![NewGame](https://user-images.githubusercontent.com/74707311/167311767-a332533f-f7ca-4ffd-be89-aac555e61910.jpg)
 
-### Settings
+Settings
 In the settings menu the player can change the volume and graphics of the of the game.  Each of these option is selected from the tabs at the top of the screen.
 While playing the game the player can open the pause menu, which can be used to exit a dungeon or save the game in the hub.
 
 ![PauseGame](https://user-images.githubusercontent.com/74707311/167311802-56e854e9-edc6-407f-8eae-dfa399e9b558.jpg)
 ![Settings](https://user-images.githubusercontent.com/74707311/167311824-8a48a36b-eb87-4494-9bd4-f7aac965c93f.jpg)
 
-### Credits
+Credits
 This option rolls the credits and displays a fancy animation.
 
 ![Credits](https://user-images.githubusercontent.com/74707311/167311832-4bcb23c7-f810-48ea-8657-eedb1599740f.jpg)
@@ -186,59 +255,8 @@ The player interacts with menus either by pressing hotkeys or by clicking on but
 
 ![My First Board - Frame 21](https://user-images.githubusercontent.com/100327335/167393784-5869357d-f4f5-4e85-98e2-a137456f7b9a.jpg)
 
-# Accessibility
-The entire game is playable with one hand. The game uses contrast and clear shape language to communicate the action to the player. Its important that the visual style, the UX and the general gameplay are readable for people with color blindness.
 
 
-# Art Style
-Before discussing the art style in the following paragraph we are giving a short summary of our setting.
-
-Our game takes place in a fictional, imperial toy capital, late medieval style. All inhabitants of the world are toys.
-
-The entire game's pixel art style is generally informed by Earthbound, Pokemon Mystery Dungeon and Dragon Quest, while the overall leitmotiv of "toys come to life" is inspired by the biproduct toys you'd get in Happy Meals and random kids' magazines in the late 90s to early 2010s.
-
-While interactibles and characters are vibrantly coloured and of defined silhouette, the backgrounds are generally more pastel-colored and washed out. By just making sure there is enough contrast between fore- and background elements (boundaries) we can hopefully minimize readability issues for people with colour blindness.
-
-## Characters
-To clarify: The guidelines in the following paragraph also apply to weapon and item design.
-
-The focus of the enemy design is on clearly communicating to the player which body parts are attackable and which aren't. Therefore, enemies, friendlies and bosses alike may be drawn with "Spaghetti Limbs", or no limbs at all.
-
-Every character has a distinct, thick outline around them. On the overworld, the player character has a black outline to make them stand out from the background. In battle, enemies have thick, white outlines to underline their silhouette even more. Conversely, we try to use as little single pixel line art as possible within the boundaries of a characters silhouette.
-
-Both characters and other entities may only utilize four colours (less colours is also possible). Ideally, these colours are either complementary and are used to communicate the different landmarks on a character's body or of similar hue but different contrast.
-
-Example: "The Fastest Rat of Assemblia" [WIP] features three main features: The sombrero, the knoife and the tiki head shield. Only the latter two of those features are interactible. To hopefully communicate this better, the rat's sombrero and poncho share a colour scheme while the knoife and shield share a colour scheme. Its supposed to tell the player that these items are related (as in they're the "body parts" to be broken off)
-
-![upscaledratto](https://user-images.githubusercontent.com/61063944/167319895-95c705ef-2234-4fb6-8a54-02128827d43c.png)
-
-Animations are supposed to be bouncy and easily readable. For simplicity sake, the enemies stay in the same position throughout the entire fight and only slightly move by shifting around, swaying side to side or bouncing up and down.
-
-![GUNBIRDanimationexample](https://user-images.githubusercontent.com/61063944/167319980-50dc7cbe-9277-4322-b826-aedaba1be3c2.png)
-
-## Environments
-Despite the large, detail-inviting resolution of 32x32px per tile, environments should be kept simple. Contrast is again of importance as we separate the different elements of a scene into certain value ranges, with unpassable sections of the level being of darker value.
-
-![mockupofgamehud2](https://user-images.githubusercontent.com/61063944/167319909-7a63daca-631f-4f6f-a838-13065e4d403e.png)
-
-## GUI
-Graphical User Interface elements are separated, both stylistically and logically into two groups: Interactable and non-interactable.
-
-Interactable elements are designed to look like clickable, physical toy-esque buttons. (menu elements, button prompts, cursors)
 
 
-Non-interactable elements are designed to carry a lot of visual flare with clear, readable shapes. (Screen transitions, fight animations, emotes*)
-
-![engage mockup frame9](https://user-images.githubusercontent.com/61063944/167320108-a43f8bc3-af2e-45cd-906c-d7e3c52b84b0.png)
-
-The GUI needs to be navigatable with either a mouse or a controller (keyboard or conventional controller). A mouse cursor can navigate to wherever it needs to be, whereas the controller layout will work with a snap-on cursor that snaps to the different on-screen buttons for selection, instead. Because of this, menus need to be designed in a grid structure, which is more easily accessible to the snap-on style. (And also the standard in the games we mentioned as inspiration)
-
-![buttons](https://user-images.githubusercontent.com/61063944/167320404-b4aba2b1-2bcd-443d-b3b7-e9b5979d8f82.png)
-
-*yet to be prioritized and implemented
-
-## Palette
-A modified version of the AAP Splendor128 [Origin] color palette is used. The colours were modified to be more saturated. As to how specifically the colours are used for characters or environments, refer to the corresponding chapter.
-
-Rubberhose -> Better Readibility of Characters
 

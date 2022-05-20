@@ -1,34 +1,38 @@
-# Core Mechanic
+# Welcome to Assemblia (Game Design Document)
 
-Ziele vom Spiel
+Welcome to our Game Design Document of our little game called Assemblia. In here we will display all the features, know-abouts and background information about our game. But before we head inot the detail let's take a look at what kind of game we are dealing with
 
-* Create a unique RPG fighting system
-* Build a framework that lets future developers easily add/remove content
-* Make the game accessible for people with disabilities
+## Vision Statement
 
- Abstrakt vom Spiel
-Dungeon-Crawler where you replace your limbs with weaponry that you tear off your enemies. Battle System like Dragon Quest where you can target different weapons, limbs and body parts of enemies and shoot them off.
+Assemblia is a conflictual, turnbased 2D-roleplay dungeon crawler game à la Dragon Quest with the targeting- and lootingsystem from The Surge.
 
- Beschreibung
-Prototype:
+Our goal was it to create a unique RPG fighting system combined with an interesting story. A very important aspect of the game is to make it accesible for everyone. We also wanted to build a framework that lets future developers easily add/remove content to/from the existing game. 
 
-* 1 Test Level, 
-* 1 Test Enemy (2 Weapons to test out the battle mechanics), 
-* 1 Test loadout for player (for weapon switch testing, first balance experiments) 
+## Milestone Prototype
+
+Here are the features that we want to implement in our first prototype:
+
 Protoype is just gonna be the main dungeon level and battle screen. Later on, lets add menus, the hub etc.
 
- Mechanics (wichtigste Aspekte f. minim. Implementierung in den Prototypen)
-Basic Overworld Screen
+* 1 test level
+* 1 enemy (with 2 weapons to test out the battle mechanics) and if possible one boss
+* 1 test loadout for the player (first balancing experiments)
+
+Overworld screen
 
 * Player Controller with basic movement (WASD, Interact)
 * Player Controller with Point n Click movement (Mouse to Move)
 * Tiled implementation
 
-Basic Battle Screen
+Battle screen
 
 * Turn-based Event system
 * Targetting System (Refer to Battle Screen Aufbau)
 * Health Bars: Hidden HP Bars for enemy weapons
+
+
+Now with that being said let's jump into detailed information.
+
 
 # Screens
 In this section we will list our used screens and give a small explanation to each one of them. We also want to display in those descriptions what interaction is possible on those screens.

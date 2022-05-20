@@ -1,4 +1,4 @@
-# Game Design & Protocols
+# Game Design, Ressources & Protocols
 * [Game Design Document][GDD]
 * [Protokolle][protocols]
 * [Art Bible][artbible]

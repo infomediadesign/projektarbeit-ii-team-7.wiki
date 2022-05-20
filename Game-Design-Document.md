@@ -100,6 +100,8 @@ A modified version of the AAP Splendor128 [Origin] color palette is used. The co
 
 Rubberhose -> Better Readibility of Characters
 
+[Color Lookup Table](https://docs.google.com/document/d/1wY1GjclqYhZaZcqu69zcIJZfitqz8W-zKyoPHPTZrH4/edit?usp=sharing)
+
 
 
 

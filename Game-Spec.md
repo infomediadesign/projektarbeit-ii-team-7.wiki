@@ -1,6 +1,6 @@
 # Technical Specification of Game Code
 
-**This technical specification is purely for the initial prototype version of the game.** The final product may have more features than what is described here. Further features will be described in separate technical specification documents.
+**This technical specification is purely for the initial prototype version of the game.** The final product may have more features than what is described here. Further features will be described in separate technical specification documents. This specification aims primarily to describe the implementation of the code, methods of development, and scope of the project.
 
 We are building an RPG dungeon-crawler game with overworld, dungeon and battle mechanics. Overworld and dungeon should allow movement. Battle screen should have buttons which the player may navigate with either mouse or keyboard, and these buttons should react to actions. The player should be able to save their progress, and later load said save file to restore their progress. The player should be able to access their inventory and quest menus. Battle screen should respond to items in player's inventory.
 
@@ -21,11 +21,13 @@ The game code will be responsible for using engine's rendering and low-level cap
 
 # Goals
 
-1. The game MUST be a fully functioning RPG, and it MUST allow further features to be added onto it in the future
+1. The game MUST be a fully functioning RPG, and its code MUST allow further features to be added onto it in the future
 2. Protagonist MUST be able to move, enter dungeons and fight enemies within dungeons
 3. Protagonist SHOULD be able to interact with NPCs and interactable entities
 4. Protagonist SHOULD be able to receive quests upon reaching a trigger, such as selecting the correct option in a dialogue
 5. Protagonist SHOULD be able to see dialogues, and make rudimentary choices within dialogues
+6. The code of the game MUST be written with principles of data-oriented-design.
+7. The code of the game MUST have no major bugs or issues (such as hardlocks, softlocks or features being unavailable due to glitches)
 
 # Out of scope
 

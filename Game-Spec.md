@@ -28,6 +28,7 @@ The game code will be responsible for using engine's rendering and low-level cap
 5. Protagonist SHOULD be able to see dialogues, and make rudimentary choices within dialogues
 6. The code of the game MUST be written with principles of data-oriented-design.
 7. The code of the game MUST have no major bugs or issues (such as hardlocks, softlocks or features being unavailable due to glitches)
+8. The code of the game MUST be easily readable, well-formatted and well-structured (`clang-format` SHOULD be used)
 
 # Out of scope
 

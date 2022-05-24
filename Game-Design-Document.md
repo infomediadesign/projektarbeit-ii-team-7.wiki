@@ -13,7 +13,8 @@
 
 2.3 Target Audience
 
-2.4 Game Flow Summary – How does the player move through the game. Both through framing interface and the game itself.
+2.4 Game Flow Summary – 
+[p] How does the player move through the game. Both through framing interface and the game itself. [/p]
 
 2.5 Look and Feel – What is the basic look and feel of the game? What is the visual style?
 

@@ -1,0 +1,1 @@
+Erste Version des Lastenhefts für "Assemblia", begonnen am 24.05.2022.

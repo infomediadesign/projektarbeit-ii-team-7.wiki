@@ -150,7 +150,6 @@ private:
 
 public:
   QuestItem() {
-    this->base = new Item();
     this->base.unique = true;
     this->base.sellable = false;
   }

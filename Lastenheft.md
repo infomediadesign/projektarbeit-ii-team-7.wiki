@@ -54,6 +54,7 @@ Das Produkt ist nur für PC entwickelt und nicht auf andere Plattformen übertra
 ## 2. Nicht-funktionale Anforderungen
 --> erst später
 ## 3. Externe Schnittstellen
+-n/a-
 ## 4. Einschränkende Faktoren 
 ## 5. Anforderungen an Performance
 ## 6. Qualitätsanforderungen

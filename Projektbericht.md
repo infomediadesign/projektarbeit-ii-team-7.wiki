@@ -9,7 +9,8 @@
 # Nutzeranalyse
 # Lastenheft
 ## ▪ "Assemblia" | Team 7
-## ▪ Version 0.5 / 25.05.22 / Team 7 / Erste Verson nach ANSI/IEEE 830
+## ▪ Versionshistorie
+0.5 / 25.05.22 / Team 7 / Erste Verson nach ANSI/IEEE 830
 ## 1. Einleitung
 ### 1. Zweck 
 Dieses Lastenheft dient zur Spezifikation der, durch den Auftraggeber gestellten, Anforderungen an die Software.

@@ -1,13 +1,13 @@
-#Management Summary
-#Vision Statement
-#Vorgehensmodell
-#Ausgangslage
-##Produktfunktionalitäts-Anforderungen
-##Weitere Anforderungen
-#Konzept
-#Marktanalyse
-#Nutzeranalyse
-#Lastenheft
+# Management Summary
+# Vision Statement
+# Vorgehensmodell
+# Ausgangslage
+## Produktfunktionalitäts-Anforderungen
+## Weitere Anforderungen
+# Konzept
+# Marktanalyse
+# Nutzeranalyse
+# Lastenheft
 ## ▪ "Assemblia" | Team 7
 ## ▪ Version 0.5 / 25.05.22 / Team 7 / Erste Verson nach ANSI/IEEE 830
 ## 1. Einleitung
@@ -78,9 +78,9 @@ Benutzerfreundlichkeit: Sehr Wichtig
 Zuverlässigkeit: Sehr Wichtig
 ### 7. Sonstige Anforderungen
 -n/a-
-#Aufwandsschätzung
-#Angebot
-#Vertrag
-#Pflichtenfeld
-#Software & Systementwurf
-#eER-Diagramme
+# Aufwandsschätzung
+# Angebot
+# Vertrag
+# Pflichtenfeld
+# Software & Systementwurf
+# eER-Diagramme

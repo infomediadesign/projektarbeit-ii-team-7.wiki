@@ -36,14 +36,19 @@ Videospiele sind heutzutage eine der am weitesten verbreiteten Formen von Entert
 ### 2. Produktfunktionen
 Bewegung:
 Der Spieler kann den Protagonisten im Spiel durch die Overworld und Dungeons frei bewegen. Limitiert wird die Bewegung nur durch die Geograhie der Levels.
+
 Inventarsystem:
 Der Spieler kann zu jeglicher Zeit durch Knopfdruck ein Inventar öffnen und dort die Items einsehen, welche momentan im Besitz sind. Items sind nach Kategorien sortiert und können durch Mausklick oder Tastendruck ausgewählt werden.
+
 Waffen ausrüsten:
 Der Spieler kann verschiedene Waffen an verschiedenen Körperteilen des Protagonisten anbringen oder entfernen.
+
 Kampfsystem:
 Der Spieler soll verschiedene Gegner in einem rundenbasierten Kampfsystem bekämpfen können. 
+
 Dialogsystem:
 Der Spieler kommuniziert im Spiel über ein Dialogfeld mit verschiedenene NPCs.
+
 ## 3. Benutzermerkmale
 Spieler:
 Unsere Zielgruppe sind Männer und Frauen im Alter von 12-27 Jahren. Die Person ist schon mit den grundlegenden Funktionen von Videospielen vertraut und investiert pro Woche zumindest etwas Zeit in digitale Spiele. 

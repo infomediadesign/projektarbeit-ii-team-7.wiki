@@ -17,16 +17,20 @@ Dieses Lastenheft dient zur Spezifikation der, durch den Auftraggeber gestellten
 Bei der zu entwickelnden Software handelt es sich um ein 2D-Rollenspiel im Singleplayer. 
 
 Der Spieler soll einer vordefinierten Geschichte durch verschiedene Level folgen. Dabei wird er mit unterschiedlichen Gegnern konfrontiert die in einem rundenbasierten Kampfsystem bekämpft werden. Sowohl der Spieler als auch die Gegner sollen im Besitz mehrerer Waffen sein, die an unterschiedlichen Körperteilen ausgerüstet werden können.
+
 ### 3. Erläuterungen zu Begriffen und / oder Abkürzungen
-Dungeon: Ein spezielles Level, in dem Gegner und jeweils ein Endgegner vorhanden sind. 
-Item: Ein Objekt in der Spielwelt, welches vom Spieler eingesammelt und auf verschiedene Arten benutzt werden kann.
-Miniflow: Eine minimale 2D Game Engine welche speziell für Assemblia entwickelt wurde.
-NPC: Non-Playable Character. Eine Figur im Spiel, die nicht vom Spieler kontrolliert werden kann.
-Overworld: Das hauptsächliche Level des Spiels, von welchem aus alle anderen Level (Dungeons) zugänglich sind.
-Protagonist: Eine einzigartige Figur im Spiel, welche vom Spieler kontrolliert wird.
-Spieler: Die menschliche Person, welche das Produkt nutzt.
-TPS: Ticks Per Second; Bezeichnet die Anzahl von Updates die der Code von Assemblia in einer Sekunde durchläuft.
+
+- Dungeon: Ein spezielles Level, in dem Gegner und jeweils ein Endgegner vorhanden sind. 
+- Item: Ein Objekt in der Spielwelt, welches vom Spieler eingesammelt und auf verschiedene Arten benutzt werden kann.
+- Miniflow: Eine minimale 2D Game Engine welche speziell für Assemblia entwickelt wurde.
+- NPC: Non-Playable Character. Eine Figur im Spiel, die nicht vom Spieler kontrolliert werden kann.
+- Overworld: Das hauptsächliche Level des Spiels, von welchem aus alle anderen Level (Dungeons) zugänglich sind.
+- Protagonist: Eine einzigartige Figur im Spiel, welche vom Spieler kontrolliert wird.
+- Spieler: Die menschliche Person, welche das Produkt nutzt.
+- TPS: Ticks Per Second; Bezeichnet die Anzahl von Updates die der Code von Assemblia in einer Sekunde durchläuft.
+
 ### 4. Verweise auf sonstige Ressourcen oder Quellen
+
 Link zu Vulkan-Spezifikationen: https://www.khronos.org/registry/vulkan/specs/1.3-extensions/html/vkspec.html ///Namen, Patente, Standards
 ### 5. Übersicht
 Dieses Lastenheft folgt der ANSI/IEEE 830 Norm und beschreibt daher im nächsten Abschnitt zuerst das Softwareprodukt an sich näher. Dabei soll auf Produktperspektive und -funktionen, Benutzermerkmale, Einschränkungen auf der Entwicklerseite, und Annahmen, bzw. Abhängigkeiten, eingegangen werden. Im dritten und letzten Abschnitt werden die spezifischen Anforderungen an das Produkt behandelt, u.a. funktionale sowie nicht-funktionale Anforderungen, externe Schnittstellen, sowie die aus unserem Design resultierenden Einschränkungen. Außerdem beinhaltet sind Anforderungen an Perfomance und Qualität.

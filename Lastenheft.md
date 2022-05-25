@@ -55,14 +55,13 @@ Der Spieler kommuniziert im Spiel über ein Dialogfeld mit verschiedenene NPCs.
 
 ## 3. Benutzermerkmale
 Spieler:
-Unsere Zielgruppe sind Männer und Frauen im Alter von 12-27 Jahren. Die Person ist schon mit den grundlegenden Funktionen von Videospielen vertraut und investiert pro Woche zumindest etwas Zeit in digitale Spiele. 
+Unsere Zielgruppe sind Männer und Frauen im Alter von 13-27 Jahren. Die Person ist schon mit den grundlegenden Funktionen von Videospielen vertraut und investiert pro Woche zumindest etwas Zeit in digitale Spiele. 
 
 Administatoren?
 
 Support?
 
 Community Manager?
-
 ### 4. Einschränkungen
 Das Produkt ist nur für PC entwickelt und nicht auf andere Plattformen übertragbar. Der Grafikstil (Pixelart) und die 2D-Perspektive sind vom Auftraggeber vorgegeben.
 ### 5. Annahmen und Abhängigkeiten
@@ -84,7 +83,7 @@ Effizienz: Sehr Wichtig
 
 Korrektheit: Sehr Wichtig
 
-Kompatibilität: Weniger Wichtig
+Kompatibilität: Wichtig
 
 Portierbarkeit: Weniger Wichtig
 

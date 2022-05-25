@@ -70,11 +70,17 @@ Der Artstyle muss in Pixelart gehalten werden, das Kampfsystem muss rundenbasier
 Wir als Team stellen sehr hohe Anforderungen an unsere Performance, weshalb wir uns auch für daten-orientiertes Design entschieden haben. Der wünschenswerte minimale Standards liegt bei uns bei 300 FPS und 64 TPS.
 ### 6. Qualitätsanforderungen
 Robustheit: Sehr Wichtig
+
 Effizienz: Sehr Wichtig
+
 Korrektheit: Sehr Wichtig
+
 Kompatibilität: Weniger Wichtig
+
 Portierbarkeit: Weniger Wichtig
+
 Benutzerfreundlichkeit: Sehr Wichtig
+
 Zuverlässigkeit: Sehr Wichtig
 ### 7. Sonstige Anforderungen
 -n/a-

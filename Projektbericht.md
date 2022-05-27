@@ -17,7 +17,7 @@ Dieses Lastenheft dient zur Spezifikation der, durch den Auftraggeber gestellten
 ### 2. Umfang
 Bei der zu entwickelnden Software handelt es sich um ein 2D-Rollenspiel im Singleplayer. 
 
-Der Spieler soll einer vordefinierten Geschichte durch verschiedene Level folgen. Dabei wird er mit unterschiedlichen Gegnern konfrontiert die in einem rundenbasierten Kampfsystem bekämpft werden. Sowohl der Spieler als auch die Gegner sollen im Besitz mehrerer Waffen sein, die an unterschiedlichen Körperteilen ausgerüstet werden können.
+Der Spieler soll einer vordefinierten Geschichte durch verschiedene Level folgen. Die Handlung wird durch Quests und im Gespräch mit NPCs erfahren. Dabei wird der Spieler mit unterschiedlichen Gegnern konfrontiert, die in einem rundenbasierten Kampfsystem bekämpft werden. Sowohl der Spieler als auch die Gegner sollen im Besitz mehrerer Waffen sein, die an unterschiedlichen Körperteilen ausgerüstet werden können.
 
 ### 3. Erläuterungen zu Begriffen und / oder Abkürzungen
 

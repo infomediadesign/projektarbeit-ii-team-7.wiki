@@ -76,7 +76,16 @@ Das Produkt ist nur für PC entwickelt und nicht auf andere Plattformen übertra
 Das System ist in sich selbst abgeschlossen und hat keinerlei externe Schnittstellen.### 4. Einschränkende Faktoren
 Der Artstyle muss in Pixelart gehalten werden, das Kampfsystem muss rundenbasiert sein. Ansonsten wurde den Designern keine weiteren Vorschriften gemacht. 
 ### 5. Anforderungen an Performance
-Wir als Team stellen sehr hohe Anforderungen an unsere Performance, weshalb wir uns auch für daten-orientiertes Design entschieden haben. Der wünschenswerte minimale Standards liegt bei uns bei 300 FPS und 64 TPS.
+Wir als Team stellen sehr hohe Anforderungen an unsere Performance, weshalb wir uns auch für daten-orientiertes Design entschieden haben. Der wünschenswerte minimale Standard liegt bei 300 FPS und 64TPS auf einem PC mit folgenden Spezifikationen:
+- Vulkan-kompatible GPU, unterstützt mindestens Vulkan 1.1
+
+- 384MB V-RAM
+
+- 512MB RAM
+
+- CPU mit 4 logical cores
+
+- Genug Speicherplatz für das endgültige Produkt und Speicherstände
 ### 6. Qualitätsanforderungen
 Robustheit: Sehr Wichtig
 

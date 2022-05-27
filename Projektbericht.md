@@ -56,13 +56,7 @@ Der Spieler kommuniziert im Spiel über ein Dialogfeld mit verschiedenene NPCs.
 
 ## 3. Benutzermerkmale
 Spieler:
-Unsere Zielgruppe sind Männer und Frauen im Alter von 13-27 Jahren. Die Person ist schon mit den grundlegenden Funktionen von Videospielen vertraut und investiert pro Woche zumindest etwas Zeit in digitale Spiele. 
-
-Administatoren?
-
-Support?
-
-Community Manager?
+Unsere Zielgruppe sind Männer und Frauen im Alter von 13-27 Jahren. Die Person ist schon mit den grundlegenden Funktionen von Videospielen vertraut und investiert pro Woche zumindest etwas Zeit in digitale Spiele. Spieler können das Programm nur ausführen, aber nicht selbst modifizieren oder Dateien bearbeiten.
 ### 4. Einschränkungen
 Das Produkt ist nur für PC entwickelt und nicht auf andere Plattformen übertragbar. Der Grafikstil (Pixelart) und die 2D-Perspektive sind vom Auftraggeber vorgegeben.
 ### 5. Annahmen und Abhängigkeiten
@@ -101,7 +95,7 @@ Benutzerfreundlichkeit: Sehr Wichtig
 
 Zuverlässigkeit: Sehr Wichtig
 ### 7. Sonstige Anforderungen
--n/a-
+Unserem Team ist es sehr wichtig neben den bereits genannten Anforderungen die Accessibility unseres Produkts möglichst hoch zu gestalten. Konkret bedeutet dies beispielsweise eine Steuerung, welche auch nur per Maus funktional ist, farbenblindfreundliche Color-Palettes, und deutlich lesbare Schriftgrößen und -arten.
 # Aufwandsschätzung
 # Angebot
 # Vertrag

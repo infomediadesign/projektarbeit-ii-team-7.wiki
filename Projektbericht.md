@@ -32,7 +32,7 @@ Der Spieler soll einer vordefinierten Geschichte durch verschiedene Level folgen
 
 ### 4. Verweise auf sonstige Ressourcen oder Quellen
 
-Link zu Vulkan-Spezifikationen: https://www.khronos.org/registry/vulkan/specs/1.3-extensions/html/vkspec.html ///Namen, Patente, Standards
+Link zu Vulkan-Spezifikationen: https://www.khronos.org/registry/vulkan/specs/1.3-extensions/html/vkspec.html
 ### 5. Übersicht
 Dieses Lastenheft folgt der ANSI/IEEE 830 Norm und beschreibt daher im nächsten Abschnitt zuerst das Softwareprodukt an sich näher. Dabei soll auf Produktperspektive und -funktionen, Benutzermerkmale, Einschränkungen auf der Entwicklerseite, und Annahmen, bzw. Abhängigkeiten, eingegangen werden. Im dritten und letzten Abschnitt werden die spezifischen Anforderungen an das Produkt behandelt, u.a. funktionale sowie nicht-funktionale Anforderungen, externe Schnittstellen, sowie die aus unserem Design resultierenden Einschränkungen. Außerdem beinhaltet sind Anforderungen an Perfomance und Qualität.
 ## 2. Allgemeine Beschreibung des Softwareprodukts

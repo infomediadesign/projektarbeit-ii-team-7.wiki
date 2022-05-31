@@ -85,7 +85,8 @@ Unser Spiel soll eine möglichst hohe und optimierte Performance aufweisen.
 Benutzbarkeit:
 Das System soll keine Verbindungen zum Internet benötigen.
 ### 3. Externe Schnittstellen
-Das System ist in sich selbst abgeschlossen und hat keinerlei externe Schnittstellen.### 4. Einschränkende Faktoren
+Das System ist in sich selbst abgeschlossen und hat keinerlei externe Schnittstellen.
+### 4. Einschränkende Faktoren
 Der Artstyle muss in Pixelart gehalten werden, das Kampfsystem muss rundenbasiert sein. Ansonsten wurde den Designern keine weiteren Vorschriften gemacht. 
 ### 5. Anforderungen an Performance
 Wir als Team stellen sehr hohe Anforderungen an unsere Performance, weshalb wir uns auch für daten-orientiertes Design entschieden haben. Der wünschenswerte minimale Standard liegt bei 300 FPS und 64TPS auf einem PC mit folgenden Spezifikationen:

@@ -1,12 +1,21 @@
 # Management Summary
+Im Rahmen der Projektarbeit II des Studiums „Virtuelle Realitäten“ an der SRH Hochschule Heidelberg soll ein 2D Dungeon Crawler mit Rollenspielelementen entwickelt werden. Das folgende Dokument dokumentiert die Planung und Entwicklung dieses Spiels. Enthalten sind das Pflichten- und Lastenheft, eine Aufwandsschätzung, einen Vertrag, das Konzept, eine Erläuterung der Ausgangslage sowie eine Markt- und Nutzeranalyse.
+Gefordert war ein Spiel in der 2D Perspektive. Für die visuelle Präsentation mussten Pixelgrafiken verwendet werden. Zudem wurde ein funktionsfähiges, rundenbasiertes Kampfsystem zu implementieren. 
 # Vision Statement
+Unser Spiel, genannt „Assemblia“ ist ein konfliktreiches, rundenbasiertes 2D-Rollenspiel im Stil von Dragon Quest mit einem Anvisierungs- und Lootsystem ähnlich zu dem von The Surge.
 # Vorgehensmodell
+Nach einigem Überlegen beschlossen wir, ein inkrementelles System für das Entwickeln der Software verwenden werden Das inkrementelle Modell ist eine Abwandlung des sog. V-Modells. Dabei handelt es sich um eine kontinuierliche Implementierung von eigenständigen Features, die aufeinander aufbauen. Bevor ein Feature dem Programm endgültig hinzugefügt wird, wird es jeweils auf volle Funktionalität getestet und garantiert somit eine sehr fehlerrobuste Methode, eine Software zu entwickeln. 
+Wir entschieden uns für dieses Modell vor allem aus zwei Gründen: Unser Plan für Features, welche unser Spiel haben sollte, war schon früh sehr eindeutig. Wir sind uns sehr bewusst, was unser Spiel benötigt und was nicht. Das Inkrementelle Modell eignet sich hierfür besonders, da wir bereits eine klare Vorstellung hatten, welche Features zuerst entwickelt werden sollten, und welche erst später hinzugefügt werden können. Dies führt uns auch zum zweiten Grund: Ein Prototyp unseres Spiels wird schon relativ bald benötigt. Mit dem inkrementellen Modell können wir uns auf das Entwickeln der entscheidenden Features fokussieren, und so einen guten Prototyp früh entwickeln.
+Zudem gefiel uns, dass wir mit dieser Methode die Fehlermenge möglichst klein halten können. Da jedes Feature getestet und vom Team abgesegnet werden muss, eignet es sich wunderbar dafür sowohl technische Fehler, als auch Fehler seitens des Designs, früh zu erkennen und zu beheben. Mit dem inkrementellen Modell haben wir ebenfalls eine gewisse Flexibilität, was spätere Features angeht. Sollten wir frühzeitig mit Produkt fertig sein, wäre es leicht machbar noch weitere Funktionalitäten hinzuzufügen. Andersherum wäre es genauso gut möglich, überflüssige Features wegfallen zu lassen, sollte die Entwicklungszeit knapp werden.
+Ein agiles Modell zogen wir zwar in Betracht, verwarfen es aber aus verschiedenen Gründen. Zum einen war unser Projekt, wie schon erwähnt, bereits früh gut definiert. Zudem trat unser Team mit verschiedenen Mitarbeitern von Firmen wie Ubisoft, die uns alle vor einem agilen Modell warnten. Es sei leicht, den Fokus zu verlieren, eine Idee, die theoretisch gut klingt, aber in der Praxis meist fehlschlägt.
 # Ausgangslage
 ## Produktfunktionalitäts-Anforderungen
 ## Weitere Anforderungen
 # Konzept
 # Marktanalyse
 # Nutzeranalyse
+Es wurde sich dafür entschieden, Personas zu erstellen, um die Zielgruppe auf einfach verständliche, aber umfassende Weise, darstellen zu können. Folgende Verhaltenskategorien wurden dabei gewählt: Als erstes die Zeit, die die Person am Computer verbringt. Da das Spiel nur für den PC entwickelt wird, ist es selbstverständlich relevant, wie viel Zeit die Zielgruppe damit verbringt. Die Kategorie „Casual/Involved“ sondert zwischen Spielertypen ab, die sich nur oberflächlich mit den Spielen beschäftigen, die sie spielen, und Menschen , die sehr involviert in ihre jeweiligen Spiele sind. Des Weiteren wurde es als wichtig erachtet, das allgemeine Interesse an Indiespielen im Gegensatz zu AAA-Spielen abzubilden. Ebenfalls von Bedeutung waren für unser Team die Unterteilung in Handlungs- bzw. Gameplay-Interessierte, sowie eine Absonderung von Spielern, welche sich sehr viel Zeit für Spiele nehmen, gegenüber schnellen Spielern.
+https://docs.google.com/document/d/196mt4xQxUOc_iUpN8d9QNBUwScE8510_6S9HDmr2xjs/edit?usp=sharing
 # Lastenheft
 ## ▪ "Assemblia" | Team 7
 ## ▪ Versionshistorie
@@ -63,9 +72,18 @@ Das Produkt ist nur für PC entwickelt und nicht auf andere Plattformen übertra
 -n/a-
 ## 3. Spezifische Anforderungen
 ### 1. Funktionale Anforderungen
---> erst später
+•	Spieler kann Protagonist steuern
+•	Einstellungen vornehmen
+•	Inventarmechanik
+•	Kampf gegen KI-Gegner
+•	Unterhaltungen mit NPCs
 ### 2. Nicht-funktionale Anforderungen
---> erst später
+Accessibility:
+Unserem Team ist es sehr wichtig neben den bereits genannten Anforderungen die Accessibility unseres Produkts so gut wie möglich zu optimieren. 
+Performance:
+Unser Spiel soll eine möglichst hohe und optimierte Performance aufweisen.
+Benutzbarkeit:
+Das System soll keine Verbindungen zum Internet benötigen.
 ### 3. Externe Schnittstellen
 Das System ist in sich selbst abgeschlossen und hat keinerlei externe Schnittstellen.### 4. Einschränkende Faktoren
 Der Artstyle muss in Pixelart gehalten werden, das Kampfsystem muss rundenbasiert sein. Ansonsten wurde den Designern keine weiteren Vorschriften gemacht. 
@@ -95,7 +113,7 @@ Benutzerfreundlichkeit: Sehr Wichtig
 
 Zuverlässigkeit: Sehr Wichtig
 ### 7. Sonstige Anforderungen
-Unserem Team ist es sehr wichtig neben den bereits genannten Anforderungen die Accessibility unseres Produkts möglichst hoch zu gestalten. Konkret bedeutet dies beispielsweise eine Steuerung, welche auch nur per Maus funktional ist, farbenblindfreundliche Color-Palettes, und deutlich lesbare Schriftgrößen und -arten.
+-n/a-
 # Aufwandsschätzung
 # Angebot
 # Vertrag

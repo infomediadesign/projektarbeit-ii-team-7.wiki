@@ -74,33 +74,37 @@
 animations, abilities, relevance to the story and relationship to other characters
 
 
-Back Story:
+### Back Story:
+
 Assemblia is an imperial city in a toy world. The whole story takes place during a kind of medieval time. The buildings look rather old. There is an emperor and knights, smiths, guards etc. Everything a medieval kingdom includes. It’s inhabitants are all toys. Despite being a toy the all life a normal live. And they also perform medieval jobs such as black smith, sewer but also farmer. 
 Assemblia has been an imperial city for a very long time. No one can remember the time before Assemblia became this big. It kinda has always been there. It has been ruled by the same dynasties over the whole time. Though the last emperor died of young age. His son and successor, a fifteen-year-old boy, acts out the will of his head minister and mentor. He is basically doing whatever pleases the cruel old minister and can be seen as a puppet. 
 The emperors of this town have ruled it with justice and strictness but yet also with kindness and heart. The now new emperor or rather the minister “advising” him prefers another way of ruling. He suppresses all of the citizens especially the poor ones who suffer the most under his reign. He constructs a big army, collects high taxes and does not allow any word of misfortune. Everyone that tries to rise up an fight the evil doings of the cruel ruler get met with an iron fist that sends them right into jail where they get stripped of their battery without a trial. 
 Though in the shadows of this town a small group of people gathered and formed some sort of resistance. Unseen by the enslaving eyes of the emperor they launched an attack but failed. Now they are on the run. Hiding. Being hunted. Decimated in numbers they now try their best to help the people of Assemblia without drawing any attention to them. 
 But the people of Assemblia are in fear. They don’t want to be seen as an ally to those “terrorists” as the minister calls them. They cower in front of the crown and try to not show any kind of disobedience. 
-Intro:
+
+### Intro:
 Our main character wakes up in a tavern. He feels strange as the dream he is in feels weird. He then realizes that he is in the body of a toy. Excitement kicks in as he believes this to be a very cool dream. He rushes out onto the streets and gets amazed by the sheer amount of toys. They are everywhere. One looks so different compared to another. Though it all looks like a normal life. He stumbles around in the streets. When all of the sudden everyone runs off the street an onto the side. He joins them. A group of toy knights approach on their giant plastic horses. As they are about to pass by a child runs onto the street and in front of the horses. The poor girl lost her toy bear on the streets and wanted to return it. A soldier gets off his horse and picks up the kids toy. “You dropped this little child” He holds the bear to the girl but before he could reach it he holds the toy up high and tears it into pieces. “Too bad” he mocks her. The child starts crying and hits the guard on his leg. The guard gets angry and kicks the girl away. “Don’t you touch me peasant” The main character rushes forward and confronts the guard “Hey! She is just a child” As he comes closer the guard punches him to the ground. In that moment he realizes that this pain feels way to real to be a dream he is actually trapped in a toy body. As he comes back to his senses he sees the guards walking towards him. “Get him” the first one said. As they approach all of the sudden a group of toys emerge an start fighting the guards. It’s pure chaos. One of them tosses two weapons to you “Defend yourself” she screams. You grab the weapons and see a wounded guard coming towards you ready for battle. 
 
 
 
-Plot:
+### Plot:
 After the intro the main character joins forces with the resistance movement on their quest to overthrow the king. He gets sent onto missions to defeat important allies to the crown. They get intel on the new target and then have to enter an area where they have to fight henchmans of the target or common bandits etc. After getting deeper into the dungeon they eventually find the target. After a small talk they enter combat. After defeating the target they then return to the base. 
 
-Game World
+### Game World
 look and feel
 The world itself is a toy world. So everything looks rather colorful, funny and playful. We wanted to create a fun environment for a interesting and sometimes even serious story. But we also ignite a certain feel of fantasy as we have living toys in a medieval town. Especially the time in which the story takes place reminds a lot about common fantasy role play games. 
 
-Areas
+### Areas
 Slum
 The slum is a rather inanimate place. The buildings look rather damaged and abandoned. The roads are mainly sand and sometimes you have small pieces of paved ground. The buildings are mainly made out of sandstone, clay and sometimes boulders. Though the people have used wood to fix some holes or to implement doors to their housings. The place is not very lively. The most populated part of that area is the bazar. 
 The are consists out of 5 sub areas. At first there is the entrance. The entrance area connects the wealthier part of the town to the slums. There you can see pipes of the sewerage and the area itself looks sort of dead. 
 Then the bazar. The bazar is probably the most populated area of the slums. There you have different kind of stands. People walking around selling stuff, talking about this and that. But as soon as a member of the slum gang appears they all make way, try to avoid eye contact or even hide. 
 After that comes the main living area. There you can see a lot of houses. Some of them are damaged but still intact. Most of the slum population live here in small houses. But you can also see some bars amongst the buildings. 
 After leaving that area you enter the abandoned part of the slums. Collapsed houses and ruins as far as you can see. There is only a small amount of still intact walls and foundations. Nothing really happened there. The people just moved along as the slum gang was searching for stuff and as this area is the closest to their main base they searched there a lot. 
-After that is that just mentioned base of the slum gang. There sits <<no name yet>> with all his treasures and his members. It’s a rather wealthy building at least compared to the normal houses. It is big and could remind one of a small fortress. There are goods and food lying around basically everywhere. 
-Characters
+After that is that just mentioned base of the slum gang. There sits <<no name yet>> with all his treasures and his members. It’s a rather wealthy building at least compared to the normal houses. It is big and could remind one of a small fortress. There are goods and food lying around basically everywhere.
+ 
+### Characters
+
 Main character <<no name>>
 Our main character is a human trapped in a toys body. He does not know how they ended up in here. They first enjoyed their stay but now want to find a way to leave this place. On their first day they ended up fighting the royal guards because they wanted to protect a small girl. As he did not want to go to prison or even get their battery removed on the spot they decided to fight back. After that the resistance movement took them in as they are now a hunted outlaw. They sensed that this town is an awful and injustice place. They don’t know how to break the spell and they really want to but because of their own moral they decide to help out and maybe find out how to get out of this world along the way. 
 Personality:

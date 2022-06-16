@@ -97,8 +97,11 @@ look and feel:
 The world itself is a toy world. So everything looks rather colorful, funny and playful. We wanted to create a fun environment for a interesting and sometimes even serious story. But we also ignite a certain feel of fantasy as we have living toys in a medieval town. Especially the time in which the story takes place reminds a lot about common fantasy role play games. 
 
 ### Areas
-Slum
-The slum is a rather inanimate place. The buildings look rather damaged and abandoned. The roads are mainly sand and sometimes you have small pieces of paved ground. The buildings are mainly made out of sandstone, clay and sometimes boulders. Though the people have used wood to fix some holes or to implement doors to their housings. The place is not very lively. The most populated part of that area is the bazar. 
+Slums
+
+***
+
+The slums is a rather inanimate place. The buildings look rather damaged and abandoned. The roads are mainly sand and sometimes you have small pieces of paved ground. The buildings are mainly made out of sandstone, clay and sometimes boulders. Though the people have used wood to fix some holes or to implement doors to their housings. The place is not very lively. The most populated part of that area is the bazar. 
 The are consists out of 5 sub areas. At first there is the entrance. The entrance area connects the wealthier part of the town to the slums. There you can see pipes of the sewerage and the area itself looks sort of dead. 
 Then the bazar. The bazar is probably the most populated area of the slums. There you have different kind of stands. People walking around selling stuff, talking about this and that. But as soon as a member of the slum gang appears they all make way, try to avoid eye contact or even hide. 
 After that comes the main living area. There you can see a lot of houses. Some of them are damaged but still intact. Most of the slum population live here in small houses. But you can also see some bars amongst the buildings. 
@@ -115,11 +118,20 @@ Main character (Player)
 
 Our main character is a human trapped in a toys body. He does not know how they ended up in here. They first enjoyed their stay but now want to find a way to leave this place. On their first day they ended up fighting the royal guards because they wanted to protect a small girl. As he did not want to go to prison or even get their battery removed on the spot they decided to fight back. After that the resistance movement took them in as they are now a hunted outlaw. They sensed that this town is an awful and injustice place. They don’t know how to break the spell and they really want to but because of their own moral they decide to help out and maybe find out how to get out of this world along the way. 
 Personality:
+
+***
+
 Our main character is a rather shy but funny character. They always try to lighten up the mood a bit what gets them into some smaller problems with their mentor every now and then. They also have a strong feeling of righteousness. They want the good to prevail in life and always try to be as helpful as they can be. They feel like injustice needs to be punished in a way fitting the crime. They also try to care for their friends the best they can might also sacrifice themselves to save a friend. 
 Plot progression: 
+
+***
+
 After they meet Zancrow they find out that there is a way to leave this place. By destroying the night crystal. The night crystal is a magical object of unknown origin. Some say it’s a tear of the moon itself. But this crystal is more than just jewelry. It has a strange mystical purple shine. As Zancrow told you that you remember something. Before you woke up in that strange toy place you saw a bright purple shine in your sleep. He did so too. The magic of the crystal pulled you into this world to save this town or even this world. From what or even whom you don’t know. But with that now gained knowledge you have a way to leave this place. 
 Relationships:
-<<mentor name>> - They share a close bond that started from a student teacher relationship into a true and close friendship. At first <m> was rather cold to them as she thought they would die pretty quickly. Though after defeating the slum gang leader she got interested in them and began to truly care for them. Despite getting mad about their funny but also stupid comments she likes to complete missions with them. 
+
+***
+
+Layla: They share a close bond that started from a student teacher relationship into a true and close friendship. At first <m> was rather cold to them as she thought they would die pretty quickly. Though after defeating the slum gang leader she got interested in them and began to truly care for them. Despite getting mad about their funny but also stupid comments she likes to complete missions with them. 
 
 Layla (Mentor)
 
@@ -129,18 +141,35 @@ Layla (Mentor)
 
 This our main characters mentor. She is a leading force in the resistance army. She takes care of the recruits but mainly goes onto solo-missions to defeat the evil ministers. On our main characters first day she encouraged them to fight for themselves and is one of the last people that is truly good in this lost place. Later on in the game you find out that she is the leader of the rebels. But due to safety no one knows about that. 
 Personality:
+
+***
+
 She is very disciplinant and wants her missions to be as smooth and her actions as precise as they can be. But she also has a hot temper and can get furious very quickly (especially because of a certain main character). She wants the bad to be punished and she can get very cold when things get serious. 
 Appearance:
+
+***
+
 She mainly appears before every new dungeon to give instructions to our main character. However it is planned that she might go onto one mission together with our main character where they try to hunt down the brother of the head minister and master of coin. 
 Relationship: 
-main character – she is the mentor of our main character. And she thinks they are a pain in the ass. Though she likes them a lot even though she does not want to admit it. After being cold in the beginning she cares for them and does not want them to get killed but also trusts them and their abilities deeply. At first she only sees them as a soldier for the cause but then they become friends. 
-Zancrow – as he is the former co-leader of the resistance and her ex she hates him deeply after he betrayed the resistance after their failed attempt to take down the emperor. 
+
+***
+
+main character: she is the mentor of our main character. And she thinks they are a pain in the ass. Though she likes them a lot even though she does not want to admit it. After being cold in the beginning she cares for them and does not want them to get killed but also trusts them and their abilities deeply. At first she only sees them as a soldier for the cause but then they become friends. 
+
+Zancrow: as he is the former co-leader of the resistance and her ex she hates him deeply after he betrayed the resistance after their failed attempt to take down the emperor. 
 
 Zancrow
+
+***
+
 Zancrow is another human trapped inside the body of a toy. He was sent here 10 years before our main character was. He was a member and co leader of the resistance. One day he did some research because he also wants to get out of this world and back into his own real body. He found out that by destroying the night crystal this world will come to an end and he will get back to his human form. Though come to an end really means that this world will get completely destroyed. After they stood in front of the emperor he told <<mentor>> about his plan. She could not believe her ears as he mentioned the destruction of this world. They lost the fight and fled. He then quit the resistance to work alone. He wants to achieve his goal no matter the costs and the resistance would no longer help him but he also thinks they are too weak to even help him. 
 He now is a known outlaw in the city who works for nothing but himself. He is a true terror as he roams the town and steals the citizens energy, disabling them in the process. The city guards and the resistance tried to get him but he always escapes. 
 His new goal is to use this energy to wake an elder dragon. He hopes that this dragon will lay havoc on the town and destroy everything in its way. Including the emperor and the night crystal. Though he believes that he might be able to tame the beast by working for it as a servant and supplying it with energy. 
+
 Personality
+
+***
+
 Zancrow has a split personality. He is focused on his goal and completely reckless on his path. He has gone completely mad over the time because of the amount of toys he killed by stealing their energy. He jokes around a lot but has a vicious tone in his voice. One might think the only thing he craves for is terror and fear. 
 
 Tumbalf
@@ -151,6 +180,9 @@ Tumbalf
 Tumbalf is the leader of the slum-gang. He collects what he likes to call "taxes" from everyone living in his own kingdom and repays them with protection from thieves. Well thats at least what he justifies his actions with. He and his gang have terrorized the slums for many years now. And since he got announced and equipped by the emperor as the protector of the slums he has been an unstopable force. No one tries to disobey his commands out of sheer fear. Though it hasn't always been like that. Tumbalf grew up in the slums or mainly the sewer region. He and his mother were nothing but poor and were scraping for anything they could get their hands on. After his mother died due to the horrible surcumstances he swore to himself to do everything in his power to never be poor again. He made himself a name as a thief and racket and gathered allies because of his rapid success. After some time he announced his group to be THE slum gang and challenged all of the established thief guilds by that. Though due to unknown circumstances he defeated the odds and with them all the big guilds claming control of the whole slums. Though his ambitions left some scars on the area around him. 
 
 Personality
+
+***
+
 Tumbalf is a greedy toy. Though not for money. He wants power. He feels insecure about his past and uses his power to create the complete oposite image of his past-self. He is very aware that with his doings he is hurting a lot of people. Though he does not care the slightest as nobody cared when he was in their position. Crowned as king of the slums he raises his head high. He is also very sarcastically evil and covers all his actions as actions of kindness as he claims to only want to do the best for the citizens of his own little kingdom. 
 
 

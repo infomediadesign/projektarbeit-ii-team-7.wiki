@@ -169,6 +169,7 @@ Tumbalf
 ***
 
 ![Tumbalf](https://user-images.githubusercontent.com/74707311/174075832-69645eb0-beb0-4fcb-836f-65d85c4044e6.png)
+
 Tumbalf is the leader of the slum-gang. He collects what he likes to call "taxes" from everyone living in his own kingdom and repays them with protection from thieves. Well thats at least what he justifies his actions with. He and his gang have terrorized the slums for many years now. And since he got announced and equipped by the emperor as the protector of the slums he has been an unstopable force. No one tries to disobey his commands out of sheer fear. Though it hasn't always been like that. Tumbalf grew up in the slums or mainly the sewer region. He and his mother were nothing but poor and were scraping for anything they could get their hands on. After his mother died due to the horrible surcumstances he swore to himself to do everything in his power to never be poor again. He made himself a name as a thief and racket and gathered allies because of his rapid success. After some time he announced his group to be THE slum gang and challenged all of the established thief guilds by that. Though due to unknown circumstances he defeated the odds and with them all the big guilds claming control of the whole slums. Though his ambitions left some scars on the area around him. 
 
 Personality

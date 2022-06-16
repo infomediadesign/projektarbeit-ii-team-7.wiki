@@ -73,6 +73,8 @@
 4.3 Characters. Each character should include the back story, personality, appearance,
 animations, abilities, relevance to the story and relationship to other characters
 
+### The dramarturgy in short
+Assemblia is a city ruled by a cruel emperor and his ministers. Together with the rebellion army you try to stop them from causing even more harm and try to free the people of Assemblia. 
 
 ### Back Story:
 
@@ -91,7 +93,7 @@ Our main character wakes up in a tavern. He feels strange as the dream he is in 
 After the intro the main character joins forces with the resistance movement on their quest to overthrow the king. He gets sent onto missions to defeat important allies to the crown. They get intel on the new target and then have to enter an area where they have to fight henchmans of the target or common bandits etc. After getting deeper into the dungeon they eventually find the target. After a small talk they enter combat. After defeating the target they then return to the base. 
 
 ### Game World
-look and feel
+look and feel: 
 The world itself is a toy world. So everything looks rather colorful, funny and playful. We wanted to create a fun environment for a interesting and sometimes even serious story. But we also ignite a certain feel of fantasy as we have living toys in a medieval town. Especially the time in which the story takes place reminds a lot about common fantasy role play games. 
 
 ### Areas

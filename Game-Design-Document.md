@@ -107,7 +107,10 @@ After that is that just mentioned base of the slum gang. There sits <<no name ye
  
 ### Characters
 
-Main character <no name>
+Main character (Player)
+
+***
+
 ![MainChar](https://user-images.githubusercontent.com/74707311/174075200-7f5c0d65-38d3-42af-a465-a3c143ee00d8.png)
 
 Our main character is a human trapped in a toys body. He does not know how they ended up in here. They first enjoyed their stay but now want to find a way to leave this place. On their first day they ended up fighting the royal guards because they wanted to protect a small girl. As he did not want to go to prison or even get their battery removed on the spot they decided to fight back. After that the resistance movement took them in as they are now a hunted outlaw. They sensed that this town is an awful and injustice place. They don’t know how to break the spell and they really want to but because of their own moral they decide to help out and maybe find out how to get out of this world along the way. 
@@ -118,7 +121,10 @@ After they meet Zancrow they find out that there is a way to leave this place. B
 Relationships:
 <<mentor name>> - They share a close bond that started from a student teacher relationship into a true and close friendship. At first <m> was rather cold to them as she thought they would die pretty quickly. Though after defeating the slum gang leader she got interested in them and began to truly care for them. Despite getting mad about their funny but also stupid comments she likes to complete missions with them. 
 
-Mentor <Layla>
+Layla (Mentor)
+
+***
+
 ![Mentor](https://user-images.githubusercontent.com/74707311/174075528-05bed4f4-b0c0-4a0f-84d9-7e3e9e88f19f.png)
 
 This our main characters mentor. She is a leading force in the resistance army. She takes care of the recruits but mainly goes onto solo-missions to defeat the evil ministers. On our main characters first day she encouraged them to fight for themselves and is one of the last people that is truly good in this lost place. Later on in the game you find out that she is the leader of the rebels. But due to safety no one knows about that. 
@@ -138,6 +144,9 @@ Personality
 Zancrow has a split personality. He is focused on his goal and completely reckless on his path. He has gone completely mad over the time because of the amount of toys he killed by stealing their energy. He jokes around a lot but has a vicious tone in his voice. One might think the only thing he craves for is terror and fear. 
 
 Tumbalf
+
+***
+
 ![Tumbalf](https://user-images.githubusercontent.com/74707311/174075832-69645eb0-beb0-4fcb-836f-65d85c4044e6.png)
 Tumbalf is the leader of the slum-gang. He collects what he likes to call "taxes" from everyone living in his own kingdom and repays them with protection from thieves. Well thats at least what he justifies his actions with. He and his gang have terrorized the slums for many years now. And since he got announced and equipped by the emperor as the protector of the slums he has been an unstopable force. No one tries to disobey his commands out of sheer fear. Though it hasn't always been like that. Tumbalf grew up in the slums or mainly the sewer region. He and his mother were nothing but poor and were scraping for anything they could get their hands on. After his mother died due to the horrible surcumstances he swore to himself to do everything in his power to never be poor again. He made himself a name as a thief and racket and gathered allies because of his rapid success. After some time he announced his group to be THE slum gang and challenged all of the established thief guilds by that. Though due to unknown circumstances he defeated the odds and with them all the big guilds claming control of the whole slums. Though his ambitions left some scars on the area around him. 
 

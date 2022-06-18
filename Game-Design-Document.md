@@ -27,7 +27,9 @@
 3.1 Gameplay
 
 3.1.1 Game Progression
+
 **Geradführung an Herausforderungen**
+
 3.1.2 Mission/Challenge Structure
 
 3.1.3 Puzzle Structure

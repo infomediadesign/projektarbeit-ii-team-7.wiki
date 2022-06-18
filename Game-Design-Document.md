@@ -87,7 +87,12 @@ Though in the shadows of this town a small group of people gathered and formed s
 But the people of Assemblia are in fear. They don’t want to be seen as an ally to those “terrorists” as the minister calls them. They cower in front of the crown and try to not show any kind of disobedience. 
 
 ### Intro:
+
+This part of the game will be shown as a cutscene.
+
 Our main character wakes up in a tavern. He feels strange as the dream he is in feels weird. He then realizes that he is in the body of a toy. Excitement kicks in as he believes this to be a very cool dream. He rushes out onto the streets and gets amazed by the sheer amount of toys. They are everywhere. One looks so different compared to another. Though it all looks like a normal life. He stumbles around in the streets. When all of the sudden everyone runs off the street an onto the side. He joins them. A group of toy knights approach on their giant plastic horses. As they are about to pass by a child runs onto the street and in front of the horses. The poor girl lost her toy bear on the streets and wanted to return it. A soldier gets off his horse and picks up the kids toy. “You dropped this little child” He holds the bear to the girl but before he could reach it he holds the toy up high and tears it into pieces. “Too bad” he mocks her. The child starts crying and hits the guard on his leg. The guard gets angry and kicks the girl away. “Don’t you touch me peasant” The main character rushes forward and confronts the guard “Hey! She is just a child” As he comes closer the guard punches him to the ground. In that moment he realizes that this pain feels way to real to be a dream he is actually trapped in a toy body. As he comes back to his senses he sees the guards walking towards him. “Get him” the first one said. As they approach all of the sudden a group of toys emerge an start fighting the guards. It’s pure chaos. One of them tosses two weapons to you “Defend yourself” she screams. You grab the weapons and see a wounded guard coming towards you ready for battle. 
+
+The cutscene ends here and the player enters the first fight, what is also the tutorial fight of the game.
 
 
 

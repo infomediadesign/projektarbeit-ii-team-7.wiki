@@ -1,15 +1,15 @@
 <p> </p>
 <p> </p>
 
-# 1. Title Page
+# 1. Title [Page]
 
 1.1. Game Name – Perhaps also add a subtitle or high concept sentence.
 
 ***
 
-# 2. Game Overview
+[# 2. Game Overview
 
-2.1 Game Concept
+2.1 Game Concept]
 
 2.2 Genre
 

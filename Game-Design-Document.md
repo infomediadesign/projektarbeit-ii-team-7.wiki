@@ -30,8 +30,7 @@
 
 ![CoreMechanics](https://user-images.githubusercontent.com/100327335/174484832-c15d0d0e-02c1-4d18-885f-7d61276fab6e.png)
 
-
-![CoreDamage](https://user-images.githubusercontent.com/100327335/174484321-5ebd23eb-523e-40db-8100-49fa48c64923.png)
+![CoreDamage](https://user-images.githubusercontent.com/100327335/174493971-a0dc031d-a300-40e2-8f6a-6731749834f8.png)
 
 ### Battle Screen
 

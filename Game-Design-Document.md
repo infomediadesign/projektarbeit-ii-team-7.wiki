@@ -28,7 +28,8 @@
 
 3.1.1 Core Gameplay Mechanic
 
-![CoreMechanics](https://user-images.githubusercontent.com/100327335/174483992-c907a3ff-60dd-4543-b291-15c07c65a857.png)
+![CoreMechanics](https://user-images.githubusercontent.com/100327335/174484832-c15d0d0e-02c1-4d18-885f-7d61276fab6e.png)
+
 
 ![CoreDamage](https://user-images.githubusercontent.com/100327335/174484321-5ebd23eb-523e-40db-8100-49fa48c64923.png)
 

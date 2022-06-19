@@ -58,6 +58,14 @@ After a player chose their weapon they want to attack with, they will now have t
 
 3.2.1 Game Progression
 
+Our game progresssion can be measured by the amount of bosses the player has defeated. There is an existing blacklist with high priority targets. We currently are having three levels planned with up to potential five. 
+
+The progression for the three levels goes as follows. At first the player has to defeat Tumbalf the king of the slums. He is the only target that's not a minister. 
+Up next is the brother of the head-minister and master of coin. However on that quest the player won't face him in the end but instead will have to defeat Zancrow. The outlaw of the story.
+The last enemy is the emperor himself. He is the hardest enemy of the game.
+
+The progression also is recognizeable due to the increasing difficulty.
+
 3.2.2 Introduktion to Challenges
 
 3.2.3 Mission/Challenge Structure

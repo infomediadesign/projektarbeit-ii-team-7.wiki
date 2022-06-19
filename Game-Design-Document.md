@@ -145,8 +145,11 @@ The cutscene ends here and the player enters the first fight, which also serves 
 
 
 
-### Plot:
+### Plot/Plotprogession:
 After the intro, the main character joins forces with the resistance movement on their quest to overthrow the king. He gets sent onto missions to defeat important allies to the crown. They get information on the new targets and then have to enter an area where they have to fight henchmen of the target or common bandits etc. After getting deeper into the dungeon they will eventually find the target. After a small talk they enter combat. After defeating the target they then return to the base. 
+This cycle continues until the player reaches the final boss, the emperor.
+
+This flow gets slightly broken by the fact, that the player does not have to defeat the mission target but instead the outlaw who gets in their way wanting to eliminate them.
 
 ### Game World
 Look and feel: 

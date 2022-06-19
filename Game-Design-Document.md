@@ -106,7 +106,7 @@ After a player chose their weapon they want to attack with, they will now have t
 animations, abilities, relevance to the story and relationship to other characters
 
 ### The dramarturgy in short
-Assemblia is a city ruled by a cruel emperor and his ministers. Together with the rebellion army you try to stop them from causing even more harm and try to free the people of Assemblia. 
+Our hero must hunt down the evil toys on the blacklist in order to face the emperor. On their journey they want to gather information about how to leave this world and return to their human form
 
 ### Back Story:
 

@@ -54,39 +54,38 @@ After a player chose their weapon they want to attack with, they will now have t
 
 ![ChooseTarget](https://user-images.githubusercontent.com/74707311/167312121-06bb626d-4ad3-4b4e-939a-73c93b7798b0.jpg)
 
-3.1.2 Game Progression
+3.2.1 Game Progression
 
-**Geradführung an Herausforderungen**
+3.2.2 Introduktion to Challenges
+3.2.3 Mission/Challenge Structure
 
-3.1.3 Mission/Challenge Structure
+3.2.4 Puzzle Structure
 
-3.1.4 Puzzle Structure
-
-3.1.5 Objectives – What are the objectives of the game?
+3.2.5 Objectives – What are the objectives of the game?
 
 3.1.6 Play Flow – How does the game flow for the game player
 
-3.2. Mechanics – What are the rules to the game, both implicit and explicit. This is the model of the universe that the game works under. Think of it as a simulation of a world, how do all the pieces interact? This actually can be a very large section.
+3.3. Mechanics – What are the rules to the game, both implicit and explicit. This is the model of the universe that the game works under. Think of it as a simulation of a world, how do all the pieces interact? This actually can be a very large section.
 
-3.2.1 Physics – How does the physical universe work?
+3.3.1 Physics – How does the physical universe work?
 
-3.2.2 Movement in the game
+3.3.2 Movement in the game
 
-3.2.3 Objects – how to pick them up and move them
+3.3.3 Objects – how to pick them up and move them
 
-3.2.4 Actions including whatever switches and buttons are used, interacting with objects, and what means of communication are used
+3.3.4 Actions including whatever switches and buttons are used, interacting with objects, and what means of communication are used
 
-3.2.5 Combat – If there is combat or even conflict, how is this specifically modeled?
+3.3.5 Combat – If there is combat or even conflict, how is this specifically modeled?
 
-3.2.6 Economy – What is the economy of the game? How does it work?
+3.3.6 Economy – What is the economy of the game? How does it work?
 
-3.2.7 Screen Flow — A graphical description of how each screen is related to every other and a description of the purpose of each  screen.
+3.3.7 Screen Flow — A graphical description of how each screen is related to every other and a description of the purpose of each  screen.
 
-3.3 Game Options – What are the options and how do they affect game play and mechanics?
+3.4 Game Options – What are the options and how do they affect game play and mechanics?
 
-3.4 Replaying and Saving
+3.5 Replaying and Saving
 
-3.5 Cheats and Easter Eggs
+3.6 Cheats and Easter Eggs
 
 ***
 

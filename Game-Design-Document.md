@@ -25,6 +25,7 @@
 # 3. Gameplay and Mechanics
 
 3.1 Gameplay
+
 3.1.1 Core Gameplay Mechanic
 ![CoreMechanics](https://user-images.githubusercontent.com/100327335/174483992-c907a3ff-60dd-4543-b291-15c07c65a857.png)
 

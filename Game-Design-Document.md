@@ -56,6 +56,9 @@ After a player chose their weapon they want to attack with, they will now have t
 
 ![ChooseTarget](https://user-images.githubusercontent.com/74707311/167312121-06bb626d-4ad3-4b4e-939a-73c93b7798b0.jpg)
 
+3.1.2 Loot
+Other body parts are looted from defeated enemies. Consumables like healing kits and body part repair kits are looted from chests found in the levels. These chests are usually not found on the main route. Some are found in hidden areas, to encourage players to explore the level. Others a guarded by enemies.
+
 3.2.1 Game Progression
 
 Our game progresssion can be measured by the amount of bosses the player has defeated. There is an existing blacklist with high priority targets. We currently are having three levels planned with up to potential five. 

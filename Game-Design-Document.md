@@ -132,7 +132,7 @@ The first obstacle in the slum Level are the guards that guard the bazaar entran
 animations, abilities, relevance to the story and relationship to other characters
 
 ### The dramarturgy in short
-Assemblia is a city ruled by a cruel emperor and his ministers. Together with the rebellion army you try to stop them from causing even more harm, with the ultimate goal being to free the people of Assemblia. 
+The player has to gather equipment to defeat the evil ministers to face the cruel emperor to free the citizens of Assemblia from his horrible reign. On his journey he is looking for answers to how he might escape this world and return into his human body. 
 
 ### Back Story:
 

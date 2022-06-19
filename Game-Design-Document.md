@@ -30,6 +30,9 @@
 
 ![CoreMechanics](https://user-images.githubusercontent.com/100327335/174484832-c15d0d0e-02c1-4d18-885f-7d61276fab6e.png)
 
+The Core gameplay mechanic of Assemblia is the changing of body parts. Each enemy and the main character have 5 exchangeable body parts and one core. During combat the body parts are used to attack either a body part of the enemy or their core. Body parts that get damaged enough will get blown of the enemy. The more body parts get destroyed; the more damage receives the core of the enemy. 
+After each fight the player must replace at least one of their own body parts with on of the body parts that got dropped by the enemy.
+
 ![CoreDamage](https://user-images.githubusercontent.com/100327335/174493971-a0dc031d-a300-40e2-8f6a-6731749834f8.png)
 
 ### Battle Screen

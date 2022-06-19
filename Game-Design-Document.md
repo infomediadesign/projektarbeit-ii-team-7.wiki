@@ -157,7 +157,7 @@ Our main character is a human trapped in a toy's body. He does not know how he e
 
 Personality:
 
-Our main character is a rather shy but funny character. They always try to lighten up the mood a bit, which gets them into some smaller problems with their mentor every now and then. They also have a strong feeling of righteousness. They want the good to prevail in life, and always try to be as helpful as they can be. They feel like injustice needs to be punished in a way fitting the crime. They also try to care for their friends the best they can, and might also sacrifice themself to save a friend. 
+Our main character is a rather shy but funny character. They always try to lighten up the mood a bit, which gets them into some smaller problems with their mentor every now and then. They also have a strong feeling of righteousness. They want the good to prevail in life, and always try to be as helpful as they can be. They feel like injustice needs to be punished in a way fitting the crime. They also try to care for their friends the best they can, and might also sacrifice themselves to save a friend. 
 
 Plot progression: 
 
@@ -265,28 +265,29 @@ Welcome to our Game Design Document of our little game called Assemblia. In here
 
 ## Game Overview
 
-Assemblia is a conflictual, turnbased 2D-roleplay dungeon crawler game à la Dragon Quest with the targeting- and lootingsystem from The Surge.
+Assemblia is a conflict-rich, turnbased 2D-roleplay dungeon crawler game à la Dragon Quest with the targeting- and loot system from The Surge.
 
-Our goal was it to create a unique RPG fighting system combined with an interesting story. A very important aspect of the game is to make it accesible for everyone. We also wanted to build a framework that lets future developers easily add/remove content to/from the existing game. 
+Our goal was it to create a unique RPG fighting system, combined with an interesting story. A very important aspect of the game is to make it accesible for everyone. We also wanted to build a framework that lets future developers easily add/remove content to/from the existing game. 
 
 Quick Story explanation
 
-Assemblia is a toy city where its residents are all toys. The city is supressed by the mean and evil toy-emperor and his cruel ministers. Our main character gets caught up in the circumstances and tries to change the world and overthrow the current regime. 
+Assemblia is a toy city with all of its residents being toys. The city is supressed by the mean and evil toy-emperor and his cruel ministers. Our main character gets caught up in the circumstances and tries to change the world by overthrowing the current regime. 
 
 Target audience
 
-We wanted to create a very broad target audience. However we define our target audience as those kind of people that like games that were an inspiration during the process of creating our game. So everyone that likes games like Dragon Quest, Pokemon and Pokemon Mystery Dungeon, <insert more games> or just Dungeon Crawlers in general. As we also have an interesting story we might also tried to get story game lovers among our audience. However we do not inted to keep up with story based games and rather try to focus on an intersting battle system. 
+We wanted to appeal to a very broad target audience. However, we define our target audience as those kind of people that also adore games that served as an inspiration during the process of creating our game. Concretely, everyone that likes games like Dragon Quest, Pokemon, and Pokemon Mystery Dungeon, <insert more games> or just Dungeon Crawlers in general. As we also have an interesting story, we might also try to get story game lovers among our audience. However, we do not inted to keep up with story based games and rather try to focus on an interesting battle system. 
 But as our setting is toys in a toy world with a serious story we mainly count teenagers up to young adults to our target audience. 
+ 
 
 Look and feel
 
-Our style and feeling goes into a sweet but also bouncy and crazy fantasy direction. We have living toys in a sorta medieval town where everything is quite colorful and playful. However the story gives our game a rather serious aspect and our battle system implements a strategic aspect. 
+Our style and feeling goes into a sweet, yet at the same time bouncy and crazy fantasy direction. We have living toys in a sort of medieval town, where everything is quite colorful and playful. However, the story gives our game a rather serious aspect, and our battle system implements a strategic aspect. 
  
 ## Milestone Prototype
 
-Here are the features that we want to implement in our first prototype:
+Here are the features we want to implement in our first prototype:
 
-Protoype is just gonna be the main dungeon level and battle screen. Later on, lets add menus, the hub etc.
+Protoype is just going to be the main dungeon level and battle screen. Later on, let's add menus, the hub etc.
 
 * 1 test level
 * 1 enemy (with 2 weapons to test out the battle mechanics) and if possible one boss
@@ -295,13 +296,13 @@ Protoype is just gonna be the main dungeon level and battle screen. Later on, le
 Overworld screen
 
 * Player Controller with basic movement (WASD, Interact)
-* Player Controller with Point n Click movement (Mouse to Move)
+* Player Controller with Point 'n Click movement (Mouse to Move)
 * Tiled implementation
 
 Battle screen
 
-* Turn-based Event system
-* Targetting System (Refer to Battle Screen Aufbau)
+* Turn-based event system
+* Targeting system (Refer to Battle Screen Aufbau)
 * Health Bars: Hidden HP Bars for enemy weapons
 
 
@@ -332,13 +333,13 @@ After starting the game the player ends up in the main menu (what a surprise!). 
 ![HomeMenu](https://user-images.githubusercontent.com/74707311/167311603-9d6a8ca2-892b-4415-9542-c9d3cca74767.jpg)
 
 Play
-The first menu allows to player to either continue playing or start over.
+The first menu allows to player to either continue playing or to start over.
 
 ![ContinueGame](https://user-images.githubusercontent.com/74707311/167311691-5645ac50-a3ac-40d9-8123-dd8f26863941.jpg)
 ![NewGame](https://user-images.githubusercontent.com/74707311/167311767-a332533f-f7ca-4ffd-be89-aac555e61910.jpg)
 
 Settings
-In the settings menu the player can change the volume and graphics of the of the game.  Each of these option is selected from the tabs at the top of the screen.
+In the settings menu, the player can change the volume and graphics of the game.  Each of these option is selected from the tabs at the top of the screen.
 While playing the game the player can open the pause menu, which can be used to exit a dungeon or save the game in the hub.
 
 ![PauseGame](https://user-images.githubusercontent.com/74707311/167311802-56e854e9-edc6-407f-8eae-dfa399e9b558.jpg)
@@ -351,7 +352,7 @@ This option rolls the credits and displays a fancy animation.
 
 ### Overworld
 
-In the Overworld-Screen the player moves around in a no-fighting area. It can be seen as a save zone. There he can interact with NPCs, recieves small pieces of the story and can buy items such as armor and consumeables. How ever weapons cannot be baught in this area.
+In the Overworld-Screen the player moves around in a no-fighting area. It can be seen as a save zone. There he can interact with NPCs, receives small pieces of the story through dialogue, and can buy items such as armor and consumeables. Weapons however cannot be bought in this area.
 
 ![Dungeon](https://user-images.githubusercontent.com/74707311/167311952-a4bdccdd-e322-4201-92f4-5d50ed00cea5.jpg)
 
@@ -362,28 +363,28 @@ This is what an interaction with a NPC might look like
 
 ### Dungeon
 
-The Dungeon-Screen is one of the two main interaction screens. There a player moves through a generated dungeon which consist out of multiple connected rooms, restricted by boarders. In those rooms the player can loot items and enter battles. Which means, he encounters other characters (enemies). A battle starts when the player model collides with one of the enemies.
+The Dungeon-Screen is one of the two main interaction screens. There a player moves through a generated dungeon which consist out of multiple connected rooms, restricted by borders. In those rooms the player can loot items and enter battles. Which means, he encounters other characters (enemies). A battle starts when the player model collides with one of the enemies.
 
 ![Dungeon](https://user-images.githubusercontent.com/74707311/167311952-a4bdccdd-e322-4201-92f4-5d50ed00cea5.jpg)
 
 ### Inventory
 
-In the Inventory-Screen consists out of two seperate screens.
+The Inventory-Screen consists out of two seperate screens.
 
 Items
-First the Item-Screen. There the player gets information about all items that they are currently carrying with them including their amount. In the Overworld a player can only find information about these items how ever in the dungeon the player can also consume items to boost his stats or heal themsleves and with that prepare themselves for an upcoming battle
+First the Item-Screen. There the player gets information about all items they are currently carrying with them, including the corresponding amount. In the Overworld a player can only find information about these items how ever in the dungeon. The player can also consume items to boost their stats or heal themselves and with that prepare themselves for an upcoming battle
 
 <pls insert the new pic>
 ![Items](https://user-images.githubusercontent.com/74707311/167312045-f61c9b65-2273-402d-8d9e-05eb41bf8816.jpg)
 
 Equipment
-The other screen is the Equipment-Screen. There the player can merely gather information about his current euqipment. There is no interaction planned in this screen.
+The other screen is the Equipment-Screen. There, the player can merely gather information about his current euqipment. There is no interaction planned in this screen.
 
 ![Equipment](https://user-images.githubusercontent.com/74707311/167312064-8faf34e8-fc98-4544-849b-d9eb88e45f32.jpg)
 
 ### Battle Screen
 
-At first this is what the transition between the dungeon screen and the battle screen might look like
+At first, this is what the transition between the dungeon screen and the battle screen might look like
 
 ![engage](https://user-images.githubusercontent.com/74707311/167312351-d866734c-d246-40c1-948f-955b26924521.gif)
 
@@ -393,7 +394,7 @@ At the beginning of each turn the player can choose between four different actio
 ![StartTurn](https://user-images.githubusercontent.com/74707311/167312082-ad2f8ce0-7027-4f2e-b49c-2e5e965c9bf6.jpg)
 
 Attack
-If the player decides to attack his enemy he can choose one of his equipped weapons to attack the enemy. This will cost the player a certain amount of action points. As long as a player has hit points they can continue to chain one move (attack or block) to another. However every weapon can be used once per turn (or with potential cooldowns)
+If the player decides to attack an enemy, they may choose one of the equipped weapons to attack the enemy. This will cost the player a certain amount of action points. As long as a player has hit points they can continue to chain one move (attack or block) to another. However, every weapon may be used only once per turn (or with potential cooldowns)
 
 ### Looting Screen
 This screen is used after winning a battle. There a player must choose one of the displayed weapons and swap it with one of their current weapons. They get information about both current and new weapons.
@@ -402,13 +403,13 @@ This screen is used after winning a battle. There a player must choose one of th
 ![LootScreen2](https://user-images.githubusercontent.com/74707311/167312273-3f5ac0f2-117d-448b-9fd3-0742637840e7.jpg)
 
 ### Game Over Screen
-If a player looses a battle he will be sent to our Game-Over Screen. There they can choose if they want to continue playing or exit the game.
+If a player looses a battle, he will be sent to our Game-Over Screen. There they can choose if they want to continue playing or exit the game.
 
 ![GameOver](https://user-images.githubusercontent.com/74707311/167312292-a24bc9e6-a63a-4088-8966-65ee29ad15f8.jpg)
 
 ## UI
 
-Now after getting a look into all our different kind of screens that will be shown in our game we will take a closer look at how our UI is set up.
+Now after getting a look into all our different kind of screens that will be shown in our game, we will take a closer look at how our UI is set up.
 In this section we will explain how the player interacts with the game via our smooth and comprehensible interface.
 For that we will again list our different screens and highlight how the interactions take place.
 
@@ -418,7 +419,7 @@ The Overworld offers a pretty simple interface. There you can only see the playe
 ![Overworld](https://user-images.githubusercontent.com/74707311/167311883-aa992dec-6332-400b-a1ce-725c89006153.jpg)
 
 ### Dungeon
-The Dungeon UI is pretty much the same as in the Overworld. However it has two more information that
+The Dungeon UI is pretty much the same as in the Overworld. However it has two more pieces of information that
 are displayed on the screen. The health bar and our Action Points bar. Both of them are located on the bottom right of the screen.
 
 
@@ -430,11 +431,11 @@ Below that is the interaciton-section. There the player can plan their attacks a
 ![NewBattleScreen](https://user-images.githubusercontent.com/74707311/167312625-d6d0ed1a-b51e-4ec8-a302-96fb3e0a7625.jpg)
 
 ### Inventory
-The inventory consist out of two screens. The item-screen and the equipment-screen. The item screen is splitted vertically. On the left a player can go through their items and gets information such as name and amount. They can also choose to consume an item by interacting with the button showed below. The right half is just used as a display of information.
+The inventory consist out of two screens. The item-screen and the equipment-screen. The item screen is split vertically. On the left a player can go through their items and get information such as name and amount. They can also choose to consume an item by interacting with the button shown below. The right half is just used as a display of information.
 
 ![Items](https://user-images.githubusercontent.com/74707311/167312045-f61c9b65-2273-402d-8d9e-05eb41bf8816.jpg)
 
-The equipment-screen however is just an information output with no interaction.
+The equipment screen, however, is just an information output with no interaction.
 
 ![Equipment](https://user-images.githubusercontent.com/74707311/167312064-8faf34e8-fc98-4544-849b-d9eb88e45f32.jpg)
 
@@ -443,7 +444,7 @@ The equipment-screen however is just an information output with no interaction.
 Here we will take a look at how the player interacts with the game and the different UIs
 
 ### Controls
-The entire game can be played with a controller, mouse and keyboard or just a keyboard.
+The entire game can be played with a controller, mouse and keyboard, or just a keyboard.
 
 ![controllerLayout1](https://user-images.githubusercontent.com/61063944/167401184-6367beaa-bea3-4fe2-9034-a777713b97f5.png)
 ![controllerLayout2](https://user-images.githubusercontent.com/61063944/167401187-0857604a-a8f9-4026-9059-8d7bf829a262.png)
@@ -451,7 +452,7 @@ The entire game can be played with a controller, mouse and keyboard or just a ke
 When using the second control scheme, players will navigate menus by clicking on the on-screen buttons.
 
 ### Movement
-The player character is controlled with eiter WASD or the arrow keys. Alternatively clicking can also be used. 
+The player character is controlled with eiter WASD or the arrow keys. Alternatively, clicking can also be used. 
 
 ### Interaction with menus
 The player interacts with menus either by pressing hotkeys or by clicking on buttons. Hotkeys for menus are always displayed in the GUI. The appearance of clicked buttons changes to give the player visual feedback. In the settings the Player can select one of two cursors.

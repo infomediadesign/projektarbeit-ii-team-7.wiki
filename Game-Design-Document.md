@@ -22,7 +22,7 @@
 
 2.6 Symmetry
 
-The Combat system of the game is symmetrical. Both the player and all enemies use the same system to target body parts. The Layout of the Slum level is asymmetrical.
+The Combat system of the game is symmetrical. Both the player and all enemies use the same system to target body parts. The enemies and the player can both loose body parts. The Layout of the Slum level is asymmetrical.
 
 
 ***

@@ -54,30 +54,7 @@ After a player chose their weapon they want to attack with, they will now have t
 
 ![ChooseTarget](https://user-images.githubusercontent.com/74707311/167312121-06bb626d-4ad3-4b4e-939a-73c93b7798b0.jpg)
 
-As stated before the player can continue to perform actions as long as he still has action points. He can also start the attack phase by confirming their current attack queue. Therefore the player will now be sent back to the Start of turn screen.
-
-Defend
-If a player wishes to defend one of his body parts he can spend hitpoints to do so. Up above you can how this screen will work.
-
-![Defend](https://user-images.githubusercontent.com/74707311/167312161-de37f2dd-82ae-41a2-b61c-970dec8f8b87.jpg)
-
-Action Confirmation
-This screen will be used, when a player confirm their chain of actions.There is no interaction. It is just grafical output
-
-![ActionConfirmation](https://user-images.githubusercontent.com/74707311/167312202-915ccbb7-2977-4979-bcfe-6d0c135c2526.jpg)
-
-Use Item
-In this screen a player can use items. Their effects will benefit the player in the battle. For example he can heal himself but also his body parts.
-
-![UseItem](https://user-images.githubusercontent.com/74707311/167312221-7fd3bf07-eae1-419e-8ac5-7afc0e5b7986.jpg)
-
-Enemy turn
-For the enemy attack screen the player will just get a visual output of the damage dealt to theirself and their body parts.
-
-![EnemyTurn](https://user-images.githubusercontent.com/74707311/167312246-58c812e1-2bbd-46a0-8f07-9b5cc11340eb.jpg)
-
 3.1.2 Game Progression
-
 
 **Geradführung an Herausforderungen**
 

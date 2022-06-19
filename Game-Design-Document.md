@@ -79,7 +79,9 @@ The first difficult is on the middle of the main road and can be avoided.
 
 There are multiple small streets on the side, that allow the player to explore the level. These areas are filled with loot and a few enemies. Here the player learns that Loot is mostly found while exploring side areas. Some chests are guarded by enemies.
 
-3.2.3 Mission/Challenge Structure
+3.2.3 Obstacles within Levels
+
+The first obstacle in the slum Level are the guards that guard the bazaar entrance. The Guards are much stronger than the enemies the player fought until this point like animals and thieves. After this point these guards are mostly found on the main road while the side streets are filled with weaker enemies.
 
 3.2.4 Puzzle Structure
 

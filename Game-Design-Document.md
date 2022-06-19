@@ -16,7 +16,7 @@
 2.3 Target Audience
 
 2.4 Game Flow Summary 
-<p> How does the player move through the game. Both through framing interface and the game itself. </p>
+<p> How does the player move through the game? Both through framing interface and the game itself. </p>
 
 2.5 Look and Feel – What is the basic look and feel of the game? What is the visual style?
 
@@ -30,29 +30,29 @@
 
 ![CoreMechanics](https://user-images.githubusercontent.com/100327335/174484832-c15d0d0e-02c1-4d18-885f-7d61276fab6e.png)
 
-The Core gameplay mechanic of Assemblia is the changing of body parts. Each enemy and the main character have 5 exchangeable body parts and one core. During combat the body parts are used to attack either a body part of the enemy or their core. Body parts that get damaged enough will get blown of the enemy. The more body parts get destroyed; the more damage receives the core of the enemy. 
-After each fight the player must replace at least one of their own body parts with on of the body parts that got dropped by the enemy.
+The Core gameplay mechanic of Assemblia is the exchanging of body parts. Each enemy and the main character have 5 exchangeable body parts and one core. During combat, the body parts are used to attack either an enemy's body part or their core. After taking a certain amount of damage, body parts will get blown off the enemy. The more body parts get destroyed, the more damage the core of the enemy receives. 
+After each fight the player must replace at least one of their own body parts with one of the body parts which got dropped by the enemy.
 
 ![CoreDamage](https://user-images.githubusercontent.com/100327335/174493971-a0dc031d-a300-40e2-8f6a-6731749834f8.png)
 
 ### Battle Screen
 
-At first this is what the transition between the dungeon screen and the battle screen might look like
+At first, this is what the transition between the dungeon screen and the battle screen might look like
 
 ![engage](https://user-images.githubusercontent.com/74707311/167312351-d866734c-d246-40c1-948f-955b26924521.gif)
 
 Start of own turn
-At the beginning of each turn the player can choose between four different actions.
+At the beginning of each turn, the player can choose between four different actions.
 
 ![StartTurn](https://user-images.githubusercontent.com/74707311/167312082-ad2f8ce0-7027-4f2e-b49c-2e5e965c9bf6.jpg)
 
 Attack
-If the player decides to attack his enemy he can choose one of his equipped weapons to attack the enemy. This will cost the player a certain amount of action points. As long as a player has hit points they can continue to chain one move (attack or block) to another. However every weapon can be used once per turn (or with potential cooldowns)
+Should the player decide to attack an enemy, they can choose one of their equipped weapons to attack said enemy. This will cost the player a certain amount of action points. As long as a player has hit points, they can continue to chain one move (attacking or blocking) to another. However, every weapon can only be used once per turn (or with potential cooldowns)
 
 ![Attack](https://user-images.githubusercontent.com/74707311/167312099-9b939f09-bf2c-4630-af5b-2106167bf40e.jpg)
 
 Choose target
-After a player chose their weapon they want to attack with, they will now have to choose a body part of the enemy they want to attack.
+After a player chose their weapon they want to attack with, they will now have to choose the body part of the enemy they want to attack.
 
 ![ChooseTarget](https://user-images.githubusercontent.com/74707311/167312121-06bb626d-4ad3-4b4e-939a-73c93b7798b0.jpg)
 
@@ -68,7 +68,7 @@ After a player chose their weapon they want to attack with, they will now have t
 
 3.1.6 Play Flow – How does the game flow for the game player
 
-3.3. Mechanics – What are the rules to the game, both implicit and explicit. This is the model of the universe that the game works under. Think of it as a simulation of a world, how do all the pieces interact? This actually can be a very large section.
+3.3. Mechanics – What are the rules to the game, both implicit and explicit. This is the model of the universe that the game works under. Think of it as a simulation of a world, how do all the pieces interact? This can actually be a very large section.
 
 3.3.1 Physics – How does the physical universe work?
 
@@ -106,44 +106,44 @@ After a player chose their weapon they want to attack with, they will now have t
 animations, abilities, relevance to the story and relationship to other characters
 
 ### The dramarturgy in short
-Our hero must hunt down the evil toys on the blacklist in order to face the emperor. On their journey they want to gather information about how to leave this world and return to their human form
+Assemblia is a city ruled by a cruel emperor and his ministers. Together with the rebellion army you try to stop them from causing even more harm, with the ultimate goal being to free the people of Assemblia. 
 
 ### Back Story:
 
-Assemblia is an imperial city in a toy world. The whole story takes place during a kind of medieval time. The buildings look rather old. There is an emperor and knights, smiths, guards etc. Everything a medieval kingdom includes. It’s inhabitants are all toys. Despite being a toy the all life a normal live. And they also perform medieval jobs such as black smith, sewer but also farmer. 
-Assemblia has been an imperial city for a very long time. No one can remember the time before Assemblia became this big. It kinda has always been there. It has been ruled by the same dynasties over the whole time. Though the last emperor died of young age. His son and successor, a fifteen-year-old boy, acts out the will of his head minister and mentor. He is basically doing whatever pleases the cruel old minister and can be seen as a puppet. 
-The emperors of this town have ruled it with justice and strictness but yet also with kindness and heart. The now new emperor or rather the minister “advising” him prefers another way of ruling. He suppresses all of the citizens especially the poor ones who suffer the most under his reign. He constructs a big army, collects high taxes and does not allow any word of misfortune. Everyone that tries to rise up an fight the evil doings of the cruel ruler get met with an iron fist that sends them right into jail where they get stripped of their battery without a trial. 
-Though in the shadows of this town a small group of people gathered and formed some sort of resistance. Unseen by the enslaving eyes of the emperor they launched an attack but failed. Now they are on the run. Hiding. Being hunted. Decimated in numbers they now try their best to help the people of Assemblia without drawing any attention to them. 
-But the people of Assemblia are in fear. They don’t want to be seen as an ally to those “terrorists” as the minister calls them. They cower in front of the crown and try to not show any kind of disobedience. 
+Assemblia is an imperial city in a toy world. The whole story takes place during an equivalent to medieval times. The buildings look rather old. There is an emperor and knights, smiths, guards etc, everything a medieval kingdom includes. Its inhabitants are all toys. Despite their existence as toys, they all live a normal life. They also work medieval jobs such as black smithing, sewing, as well as farming. 
+Assemblia has been an imperial city for a very long time. No one can remember the time before Assemblia became this big. It kind of has always been there. It has been ruled by the same dynasties since its inception. The most recent emperor died of young age. His son and successor, a fifteen-year-old boy, acts on the will of his head minister and mentor. He is basically doing whatever pleases the cruel old minister, and can be seen as a puppet. 
+The emperors of this town have ruled it with justice and strictness, yet also with kindness and heart. This new emperor, or rather the ministers “advising” him, prefers another way of ruling. He suppresses all of the citizens, especially the poor ones who suffer the most under his reign. He constructs a big army, collects high taxes and does not allow any word of misfortune. Everyone that tries to rise up and fight the evil doings of the cruel ruler gets met with an iron fist that sends them right to jail, where they'll be stripped of their life giving battery (as toys they are powered with batteries) without a trial. 
+But in the shadows of this town a small group of people gatheres and formes some sort of resistance. Unseen by the enslaving eyes of the emperor they launched an attack but failed. Now they are on the run. Hiding. Being hunted. Decimated in numbers, they now try their best to help the people of Assemblia without drawing any attention to them. 
+But the people of Assemblia are in fear. They don’t want to be seen as an ally to those “terrorists” as the minister calls them. They cower in front of the crown and try not to show any kind of disobedience. 
 
 ### Intro:
 
 This part of the game will be shown as a cutscene.
 
-Our main character wakes up in a tavern. He feels strange as the dream he is in feels weird. He then realizes that he is in the body of a toy. Excitement kicks in as he believes this to be a very cool dream. He rushes out onto the streets and gets amazed by the sheer amount of toys. They are everywhere. One looks so different compared to another. Though it all looks like a normal life. He stumbles around in the streets. When all of the sudden everyone runs off the street an onto the side. He joins them. A group of toy knights approach on their giant plastic horses. As they are about to pass by a child runs onto the street and in front of the horses. The poor girl lost her toy bear on the streets and wanted to return it. A soldier gets off his horse and picks up the kids toy. “You dropped this little child” He holds the bear to the girl but before he could reach it he holds the toy up high and tears it into pieces. “Too bad” he mocks her. The child starts crying and hits the guard on his leg. The guard gets angry and kicks the girl away. “Don’t you touch me peasant” The main character rushes forward and confronts the guard “Hey! She is just a child” As he comes closer the guard punches him to the ground. In that moment he realizes that this pain feels way to real to be a dream he is actually trapped in a toy body. As he comes back to his senses he sees the guards walking towards him. “Get him” the first one said. As they approach all of the sudden a group of toys emerge an start fighting the guards. It’s pure chaos. One of them tosses two weapons to you “Defend yourself” she screams. You grab the weapons and see a wounded guard coming towards you ready for battle. 
+Our main character wakes up in a tavern. He feels strange, thinking he is stuck inside a weird dream. He then realizes that he is in the body of a toy. Excitement kicks in as he believes this to be a very cool dream. He rushes out onto the streets and gets amazed by the sheer amount of toys. They are everywhere. One looks so different compared to another. It looks like they all live a normal life. He stumbles around in the streets, when all of a sudden everyone runs off the street onto the side. He joins them. A group of toy knights approach on their giant plastic horses. As they are about to pass by, a child runs onto the street and in front of the horses. The poor girl lost her toy bear on the streets and wants to retrieve it. A soldier gets off his horse and picks up the kids toy. “You dropped this, little child.” He holds the bear to the girl but before she can reach it he holds the toy up high and tears it into pieces. “Too bad.”, he mocks her. The child starts crying and hits the guard on his leg. The guard gets angry and kicks the girl away. “Don’t you touch me peasant.” The main character rushes forward and confronts the guard “Hey! She is just a child.” As he comes closer the guard punches him to the ground. In that moment he realizes that this pain feels much too real to be a dream. Is he actually trapped in a toy body? As he comes back to his senses he sees the guards walking toward him. “Get him!”, the first one shouts. As they approach a group of toys suddenly emerge and start to fight the guards. It’s pure chaos. One of them tosses two weapons to you “Defend yourself” she screams. You grab the weapons and see a wounded guard coming towards, you ready for battle. 
 
-The cutscene ends here and the player enters the first fight, what is also the tutorial fight of the game.
+The cutscene ends here and the player enters the first fight, which also serves as the tutorial fight of the game.
 
 
 
 ### Plot:
-After the intro the main character joins forces with the resistance movement on their quest to overthrow the king. He gets sent onto missions to defeat important allies to the crown. They get intel on the new target and then have to enter an area where they have to fight henchmans of the target or common bandits etc. After getting deeper into the dungeon they eventually find the target. After a small talk they enter combat. After defeating the target they then return to the base. 
+After the intro, the main character joins forces with the resistance movement on their quest to overthrow the king. He gets sent onto missions to defeat important allies to the crown. They get information on the new targets and then have to enter an area where they have to fight henchmen of the target or common bandits etc. After getting deeper into the dungeon they will eventually find the target. After a small talk they enter combat. After defeating the target they then return to the base. 
 
 ### Game World
-look and feel: 
-The world itself is a toy world. So everything looks rather colorful, funny and playful. We wanted to create a fun environment for a interesting and sometimes even serious story. But we also ignite a certain feel of fantasy as we have living toys in a medieval town. Especially the time in which the story takes place reminds a lot about common fantasy role play games. 
+Look and feel: 
+The world itself is a toy world. So everything looks rather colorful, funny and playful. We wanted to create a fun environment, for an interesting and sometimes even serious story. But we also play to a certain feel of fantasy as we have living toys in a medieval town. Especially the time in which the story takes place reminds one a lot about common fantasy role playing games. 
 
 ### Areas
 Slums
 
 ***
 
-The slums is a rather inanimate place. The buildings look rather damaged and abandoned. The roads are mainly sand and sometimes you have small pieces of paved ground. The buildings are mainly made out of sandstone, clay and sometimes boulders. Though the people have used wood to fix some holes or to implement doors to their housings. The place is not very lively. The most populated part of that area is the bazar. 
-The are consists out of 5 sub areas. At first there is the entrance. The entrance area connects the wealthier part of the town to the slums. There you can see pipes of the sewerage and the area itself looks sort of dead. 
-Then the bazar. The bazar is probably the most populated area of the slums. There you have different kind of stands. People walking around selling stuff, talking about this and that. But as soon as a member of the slum gang appears they all make way, try to avoid eye contact or even hide. 
-After that comes the main living area. There you can see a lot of houses. Some of them are damaged but still intact. Most of the slum population live here in small houses. But you can also see some bars amongst the buildings. 
-After leaving that area you enter the abandoned part of the slums. Collapsed houses and ruins as far as you can see. There is only a small amount of still intact walls and foundations. Nothing really happened there. The people just moved along as the slum gang was searching for stuff and as this area is the closest to their main base they searched there a lot. 
-After that is that just mentioned base of the slum gang. There sits <<no name yet>> with all his treasures and his members. It’s a rather wealthy building at least compared to the normal houses. It is big and could remind one of a small fortress. There are goods and food lying around basically everywhere.
+The slums are a rather inanimate place. The buildings are rather damaged and abandoned. The roads are mainly sand, sometimes you have small pieces of paved ground. The buildings are mainly made out of sandstone and clay, sometimes boulders. The people have used wood to fix some holes or to implement doors to their housings. The place is not very lively. The most populated part of the area is the bazar. 
+The area consists out of 5 sub areas. At first there is the entrance. The entrance area connects the wealthier part of the town to the slums. There you can see pipes of the sewers, the area itself looks sort of dead. 
+Next the bazar: The bazar is probably the most populated area of the slums. Located there are different kind of market stands. People walking around selling stuff, talking about this and that. But as soon as a member of the slum gang appears they all make way, try to avoid eye contact, or even hide. 
+After that comes the main living area. There you can see a lot of houses. Some of them are damaged, but still intact. Most of the slum population live here in small houses. You can also see a few bars among the buildings. 
+After leaving that area you enter the abandoned part of the slums. Collapsed houses and ruins as far as you can see. There is only a small amount of intact walls and foundations. Nothing really happens there. The people just moved away, as the slum gang was searching for stuff and considering this area is the closest to their main base, they searched there a lot. 
+After that is the just mentioned base of the slum gang. There sits <<no name yet>> with all his treasures and his members. It’s a rather wealthy building, at least compared to the normal houses. It is big and could remind one of a small fortress. There are goods and food lying around basically everywhere.
  
 ### Characters
 
@@ -153,15 +153,15 @@ Main character (Player)
 
 ![MainChar](https://user-images.githubusercontent.com/74707311/174075200-7f5c0d65-38d3-42af-a465-a3c143ee00d8.png)
 
-Our main character is a human trapped in a toys body. He does not know how they ended up in here. They first enjoyed their stay but now want to find a way to leave this place. On their first day they ended up fighting the royal guards because they wanted to protect a small girl. As he did not want to go to prison or even get their battery removed on the spot they decided to fight back. After that the resistance movement took them in as they are now a hunted outlaw. They sensed that this town is an awful and injustice place. They don’t know how to break the spell and they really want to but because of their own moral they decide to help out and maybe find out how to get out of this world along the way. 
+Our main character is a human trapped in a toy's body. He does not know how he ended up in there. They first enjoyed their stay, but now want to find a way to leave this place. On their first day, they ended up fighting the royal guards because they wanted to protect a small girl. As he did not want to go to prison or even get their battery removed on the spot they decided to fight back. After that the resistance movement took them in as they are now a hunted outlaw. They sensed that this town is an awful and injustice place. They don’t know how to break the spell, which they want more than anything, but because of their own morals they decide to help out and maybe they'll find out how to get out of this world along the way. 
 
 Personality:
 
-Our main character is a rather shy but funny character. They always try to lighten up the mood a bit what gets them into some smaller problems with their mentor every now and then. They also have a strong feeling of righteousness. They want the good to prevail in life and always try to be as helpful as they can be. They feel like injustice needs to be punished in a way fitting the crime. They also try to care for their friends the best they can might also sacrifice themselves to save a friend. 
+Our main character is a rather shy but funny character. They always try to lighten up the mood a bit, which gets them into some smaller problems with their mentor every now and then. They also have a strong feeling of righteousness. They want the good to prevail in life, and always try to be as helpful as they can be. They feel like injustice needs to be punished in a way fitting the crime. They also try to care for their friends the best they can, and might also sacrifice themself to save a friend. 
 
 Plot progression: 
 
-After they meet Zancrow they find out that there is a way to leave this place. By destroying the night crystal. The night crystal is a magical object of unknown origin. Some say it’s a tear of the moon itself. But this crystal is more than just jewelry. It has a strange mystical purple shine. As Zancrow told you that you remember something. Before you woke up in that strange toy place you saw a bright purple shine in your sleep. He did so too. The magic of the crystal pulled you into this world to save this town or even this world. From what or even whom you don’t know. But with that now gained knowledge you have a way to leave this place. 
+After they meet Zancrow, they find out that there is a way to leave this place: By destroying the night crystal, one may break the curse. The night crystal is a magical object of unknown origin. Some say it’s a tear of the moon itself. But this crystal is more than just jewelry. It has a strange mystical purple shine. As Zancrow tells the main character about that, they remember something. Before waking up in that strange toy place, they saw a bright purple shine in their sleep. Zancrow did so too. The magic of the crystal pulled you into this world to save this town or even this world. From what, or even whom you don’t know. But with that gained knowledge you have a way to leave this place now. 
 
 Relationships:
 
@@ -173,29 +173,29 @@ Layla (Mentor)
 
 ![Mentor](https://user-images.githubusercontent.com/74707311/174075528-05bed4f4-b0c0-4a0f-84d9-7e3e9e88f19f.png)
 
-This our main characters mentor. She is a leading force in the resistance army. She takes care of the recruits but mainly goes onto solo-missions to defeat the evil ministers. On our main characters first day she encouraged them to fight for themselves and is one of the last people that is truly good in this lost place. Later on in the game you find out that she is the leader of the rebels. But due to safety no one knows about that. 
+This our main character's mentor. She is a leading force in the resistance army. She takes care of the recruits but mainly goes onto solo-missions to defeat the evil ministers. On our main character's first day she encouraged them to fight for themself, and is one of the last people that is truly good in this lost place. Later on in the game you find out that she is the leader of the rebels. But due to safety no one knows about that. 
 
 Personality:
 
-She is very disciplinant and wants her missions to be as smooth and her actions as precise as they can be. But she also has a hot temper and can get furious very quickly (especially because of a certain main character). She wants the bad to be punished and she can get very cold when things get serious. 
+She is very disciplined and wants her missions to be as smooth and her actions as precise as they can be. But she also has a hot temper and can get furious very quickly (especially because of a certain main character). She wants evil to be punished and she can get very cold when things get serious. 
 
 Appearance:
 
-She mainly appears before every new dungeon to give instructions to our main character. However it is planned that she might go onto one mission together with our main character where they try to hunt down the brother of the head minister and master of coin. 
+She mainly appears before every new dungeon to give instructions to our main character. However it is planned that she might go onto one mission together with our main character, where they try to hunt down the brother of the head minister and master of coin. 
 
 Relationship: 
 
-main character: she is the mentor of our main character. And she thinks they are a pain in the ass. Though she likes them a lot even though she does not want to admit it. After being cold in the beginning she cares for them and does not want them to get killed but also trusts them and their abilities deeply. At first she only sees them as a soldier for the cause but then they become friends. 
+Main character: She is the mentor of our main character. And she thinks they are a pain in the ass. But inside, she likes them a lot, even though she does not want to admit it. After being cold in the beginning she cares for them and does not want them to get killed, but also trusts them and their abilities deeply. At first she only sees them as a soldier for the cause but then they become friends. 
 
-Zancrow: as he is the former co-leader of the resistance and her ex she hates him deeply after he betrayed the resistance after their failed attempt to take down the emperor. 
+Zancrow: as he is the former co-leader of the resistance and her ex she hates him deeply after he betrayed the resistance following their failed attempt to take down the emperor. 
 
 Zancrow
 
 ***
 
-Zancrow is another human trapped inside the body of a toy. He was sent here 10 years before our main character was. He was a member and co leader of the resistance. One day he did some research because he also wants to get out of this world and back into his own real body. He found out that by destroying the night crystal this world will come to an end and he will get back to his human form. Though come to an end really means that this world will get completely destroyed. After they stood in front of the emperor he told <<mentor>> about his plan. She could not believe her ears as he mentioned the destruction of this world. They lost the fight and fled. He then quit the resistance to work alone. He wants to achieve his goal no matter the costs and the resistance would no longer help him but he also thinks they are too weak to even help him. 
-He now is a known outlaw in the city who works for nothing but himself. He is a true terror as he roams the town and steals the citizens energy, disabling them in the process. The city guards and the resistance tried to get him but he always escapes. 
-His new goal is to use this energy to wake an elder dragon. He hopes that this dragon will lay havoc on the town and destroy everything in its way. Including the emperor and the night crystal. Though he believes that he might be able to tame the beast by working for it as a servant and supplying it with energy. 
+Zancrow is another human trapped inside the body of a toy. He was sent here 10 years before our main character was. He was a member and co leader of the resistance. One day he did some research because he also wants to get out of this world and back into his own real body. He found out that by destroying the night crystal this world will come to an end and he will get back to his human form. Though "come to an end" really means that this world will get completely destroyed. After they stood in front of the emperor he told <<mentor>> about his plan. She could not believe her ears as he mentioned the destruction of this world. They lost the fight and fled. He then quit the resistance to work alone. He wants to achieve his goal no matter the costs and the resistance would no longer help him, but he also thinks they are too weak to even help him. 
+He now is a known outlaw in the city who works for no one but himself. He is a true terror as he roams the town and steals the citizens energy, disabling them in the process. The city guards and the resistance tried to get him but he always escapes. 
+His new goal is to use this energy to wake an elder dragon. He hopes that this dragon will lay havoc on the town and destroy everything in its way. Including the emperor and the night crystal. He hopes that he might be able to tame the beast by working for it as a servant and supplying it with energy. 
 
 Personality
 
@@ -207,11 +207,11 @@ Tumbalf
 
 ![Tumbalf](https://user-images.githubusercontent.com/74707311/174075832-69645eb0-beb0-4fcb-836f-65d85c4044e6.png)
 
-Tumbalf is the leader of the slum-gang. He collects what he likes to call "taxes" from everyone living in his own kingdom and repays them with protection from thieves. Well thats at least what he justifies his actions with. He and his gang have terrorized the slums for many years now. And since he got announced and equipped by the emperor as the protector of the slums he has been an unstopable force. No one tries to disobey his commands out of sheer fear. Though it hasn't always been like that. Tumbalf grew up in the slums or mainly the sewer region. He and his mother were nothing but poor and were scraping for anything they could get their hands on. After his mother died due to the horrible surcumstances he swore to himself to do everything in his power to never be poor again. He made himself a name as a thief and racket and gathered allies because of his rapid success. After some time he announced his group to be THE slum gang and challenged all of the established thief guilds by that. Though due to unknown circumstances he defeated the odds and with them all the big guilds claming control of the whole slums. Though his ambitions left some scars on the area around him. 
+Tumbalf is the leader of the slum-gang. He collects what he likes to call "taxes" from everyone living in his own kingdom and repays them with protection from thieves. Well that's at least what he justifies his actions with. He and his gang have terrorized the slums for many years now. And since he got announced and equipped by the emperor as the protector of the slums he has been an unstopable force. No one tries to disobey his commands out of sheer fear. Though it hasn't always been like that. Tumbalf grew up in the slums or mainly the sewer region. He and his mother were nothing but poor and were scraping for anything they could get their hands on. After his mother died due to the horrible surcumstances he swore to himself to do everything in his power to never be poor again. He made himself a name as a thief and racket and gathered allies because of his rapid success. After some time he announced his group to be THE slum gang and challenged all of the established thief guilds with that. Due to unknown circumstances he defeated the odds and with them all the big guilds claming control of the whole slums. Though his ambitions left some scars on the area around him. 
 
 Personality
 
-Tumbalf is a greedy toy. Though not for money. He wants power. He feels insecure about his past and uses his power to create the complete oposite image of his past-self. He is very aware that with his doings he is hurting a lot of people. Though he does not care the slightest as nobody cared when he was in their position. Crowned as king of the slums he raises his head high. He is also very sarcastically evil and covers all his actions as actions of kindness as he claims to only want to do the best for the citizens of his own little kingdom. 
+Tumbalf is a greedy toy. Though not for money. He wants power. He feels insecure about his past and uses his power to create the complete oposite image of his past-self. He is very aware that with his doings he is hurting a lot of people. But he does not care the slightest, as nobody cared when he was in their position. Crowned as king of the slums he raises his head high. He is also very sarcastically evil and covers all his actions as actions of kindness as he claims to only want to do the best for the citizens of his own little kingdom. 
 
 
 ***

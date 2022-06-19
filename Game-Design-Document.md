@@ -57,6 +57,7 @@ After a player chose their weapon they want to attack with, they will now have t
 3.2.1 Game Progression
 
 3.2.2 Introduktion to Challenges
+
 3.2.3 Mission/Challenge Structure
 
 3.2.4 Puzzle Structure

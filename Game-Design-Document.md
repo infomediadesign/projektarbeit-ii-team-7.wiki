@@ -71,6 +71,14 @@ The progression also is recognizeable due to the increasing difficulty.
 
 3.2.2 Introduktion to Challenges
 
+Introducing the player to challenges
+After entering the slum in the first level the player encounters a simple first enemy. 
+The first difficult is on the middle of the main road and can be avoided.
+
+![image](https://user-images.githubusercontent.com/100327335/174500341-95efd76a-e7b4-49af-a0de-7ea9e7f37311.png)
+
+There are multiple small streets on the side, that allow the player to explore the level. These areas are filled with loot and a few enemies. Here the player learns that Loot is mostly found while exploring side areas. Some loot chests are guarded by enemies.
+
 3.2.3 Mission/Challenge Structure
 
 3.2.4 Puzzle Structure

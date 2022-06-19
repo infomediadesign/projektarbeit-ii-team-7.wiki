@@ -27,6 +27,9 @@
 3.1 Gameplay
 
 3.1.1 Core Gameplay Mechanic
+
+![CoreDamage](https://user-images.githubusercontent.com/100327335/174484321-5ebd23eb-523e-40db-8100-49fa48c64923.png)
+
 ![CoreMechanics](https://user-images.githubusercontent.com/100327335/174483992-c907a3ff-60dd-4543-b291-15c07c65a857.png)
 
 ### Battle Screen

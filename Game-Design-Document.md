@@ -20,6 +20,11 @@
 
 2.5 Look and Feel – What is the basic look and feel of the game? What is the visual style?
 
+2.6 Symmetry
+
+The Combat system of the game is symmetrical. Both the player and all enemies use the same system to target body parts. The Layout of the Slum level is asymmetrical.
+
+
 ***
 
 # 3. Gameplay and Mechanics

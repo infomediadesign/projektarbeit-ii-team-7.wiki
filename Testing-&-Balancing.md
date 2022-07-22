@@ -22,7 +22,9 @@
 
 ## Schedule
 
+<p>
 We split our testing phases up into three categories of tests: UX tests, surveys / questionnaires and functionality tests. Our UX tests are used to test the most important features, mainly the level design, combat system and later on the full game. Surveys and questionnaires are much more versatile since we can get feedback on virtually any component of the game such as the game’s art style and narrative, GUI and graphic design. We also chose to send out a larger demo of our first level to an online audience to gather more general insights than we could locally. Last but not least, Functionality tests don’t necessarily require an external tester but are important for the game’s overall quality. We hope to cover as much ground with the different testing methods.
+</p> 
 
 [[https://github.com/infomediadesign/projektarbeit-ii-team-7/blob/wiki-assets/wiki-images/balancing-and-testing/schedule.png]]
 
@@ -53,9 +55,11 @@ We split our testing phases up into three categories of tests: UX tests, surveys
 
 [[https://github.com/infomediadesign/projektarbeit-ii-team-7/blob/wiki-assets/wiki-images/balancing-and-testing/functionality-test.png]]
 
+<p> 
 Functionality tests are held once a feature has been implemented. The results are used to further iterate on the corresponding feature.
+</p>
 
-[Link to the test forms (https://docs.google.com/document/d/19oA3AD6IYC1Pyb2PQAx2NTsmk9XHRB7ZqzH4vJYhLCg/edit?usp=sharing)
+[Link to the test forms] (https://docs.google.com/document/d/19oA3AD6IYC1Pyb2PQAx2NTsmk9XHRB7ZqzH4vJYhLCg/edit?usp=sharing)
 
 ---
 
@@ -65,62 +69,71 @@ David Baier
 
 ## **Test Tree**
 
+<p>
 The test tree is used to display the variety of different elements of the game that have to be tested. It's used to get an overview to make sure that tests are developed for all features that require them. For each category questions are formulated that are used to design the tests. Each feature is then assigned to a type of test.
+</p>
 
 [[https://github.com/infomediadesign/projektarbeit-ii-team-7/blob/wiki-assets/wiki-images/balancing-and-testing/TestTree.png]]
 
 **Options**
 
 > Do the Settings do what they are supposed to do?
-Do the settings get saved when closing the game?
+
+> Do the settings get saved when closing the game?
 
 **User Interface**	
 
 > Do all the buttons on the Interface work?
-Are the hitboxes of the buttons correct?
+
+> Are the hitboxes of the buttons correct?
 
 **Weapons**	
 
 > Are all the stats of the weapons correct?
-Do the weapons deal the right amount of damage?
-Do weapons get correctly equipped after looting them?
-> 
+
+> Do the weapons deal the right amount of damage?
+
+> Do weapons get correctly equipped after looting them?
 
 **Gear**	
 
 > Are all the stats of the gear correct?
-Do Consumables work correctly?
-> 
+
+> Do Consumables work correctly?
 
 **Interactions**	
 
 > Do all the buttons work?
-What happens when multiple buttons are pressed at once?
-> 
+
+> What happens when multiple buttons are pressed at once?
 
 ---
 
 ## **Combinatorial tests**
 
+<p>
 We use combinatory tests to test how different components of the game interact with each other. These tests will usually be done by developers. These tests will be repeated every time a component that influences the test is changed.
+</p>
 
-[https://lh5.googleusercontent.com/ca0UCtJHzsdG1tTsgiX2YwzjAC7KI2FyFYZXb-GHeQqgefPR1uoW5iKoq67PUyX8bhQLtXsIjKXafvEFZkcdprB0BXDNt7j4h9zqqN5PBUXBolzNaX4AQpv77f5gz8mETzT2smckFCNDN_yh7b-BSOg](https://lh5.googleusercontent.com/ca0UCtJHzsdG1tTsgiX2YwzjAC7KI2FyFYZXb-GHeQqgefPR1uoW5iKoq67PUyX8bhQLtXsIjKXafvEFZkcdprB0BXDNt7j4h9zqqN5PBUXBolzNaX4AQpv77f5gz8mETzT2smckFCNDN_yh7b-BSOg)
+[[https://github.com/infomediadesign/projektarbeit-ii-team-7/blob/wiki-assets/wiki-images/balancing-and-testing/combinatorial-test.png]]
 
+<p> 
 The tester first loads the part of the game described in the preconditions and then repeats the instructions. If the game behaves as intended, no detailed description is required if not the tester describes the behaviour of the game as detailed as necessary. After this the box for the specific test is ticked and the tester proceeds to the next test.
+</p>
 
 The results of these tests are then discussed by the developers. Issues are ranked based on relevance and forwarded to the responsible developers.
-
-[https://lh3.googleusercontent.com/IEYQnwiLtrsQjH9-H7-rblOzzmjciDpQiz_HKf8FmIH6x2yZ9Zo-xkelxMnin70Bbj6SI66iWRE2X-k0YuS1gYkav-Ymxq1YEyHtV2oQ8eJ4wgqRMtJtgF2zhN-XzrLQjGoqhb-o5koo-6ShCktLtCU](https://lh3.googleusercontent.com/IEYQnwiLtrsQjH9-H7-rblOzzmjciDpQiz_HKf8FmIH6x2yZ9Zo-xkelxMnin70Bbj6SI66iWRE2X-k0YuS1gYkav-Ymxq1YEyHtV2oQ8eJ4wgqRMtJtgF2zhN-XzrLQjGoqhb-o5koo-6ShCktLtCU)
 
 ---
 
 ## **Test Flow Diagram**
-
+<p>
 While Combinatorial tests work great for features that react to a single player input, we use Flow diagrams to test features that receive different kinds of input like the combat system. During combat the player constantly makes choices, chooses the type of attack, targets a part of the enemy and uses consumables. The flow charts show all these choices and allow the tester to keep track of all possible paths and make sure that all are tested.
+</p>
+[[https://github.com/infomediadesign/projektarbeit-ii-team-7/blob/wiki-assets/wiki-images/balancing-and-testing/Flow-Chart-Combat.png]]
 
-[https://lh6.googleusercontent.com/OLrfk0AZlQUnnTiW_tOjQJZGjfQtKLq6yfRf66FRn-qBgZOXxKv3qGkZocjnIeMb1RDegO-VEetImWwXGDp-a37tdwMokR17jPPgsZ7-LuEymHz6nABuaG2ZjYLjMqSCqi6mlq0i6lUyEMjV6ldVhRY](https://lh6.googleusercontent.com/OLrfk0AZlQUnnTiW_tOjQJZGjfQtKLq6yfRf66FRn-qBgZOXxKv3qGkZocjnIeMb1RDegO-VEetImWwXGDp-a37tdwMokR17jPPgsZ7-LuEymHz6nABuaG2ZjYLjMqSCqi6mlq0i6lUyEMjV6ldVhRY)
-
+<p>
 One flow diagram for example is used to show how damage is calculated during combat encounters. The tester can use the diagram to follow along and calculate the damage and compare it to the damage dealt in game. The diagram is also used to test if the correct actions happen in the right order. If, for example, A defending limb only defends the targeted limb and not the core.
+</p>
 
 ---
 
@@ -132,16 +145,22 @@ David Sinzker
 
 In Assemblia, players build their loadouts by smashing together the different components of other toys to win. We’re dealing with a symmetrical combat system where both the player and the enemy are treated equally. Both combatants can attack their opponent’s body parts (limbs, gear, core) but they can also protect their own body parts. One more important factor is that players don’t get to keep their best loadout. After each battle, they’re required to exchange one of their weapons with one of those of the opponent. We’re hoping to lead players away from meta-gaming that may hurt the puzzle factor of the game’s battles.
 
-[https://lh5.googleusercontent.com/TopMpeCkAldBELHHRn3Mh2DIhQoY0OZph58q7bq4uu-gkZ4BqrvT7s_1uehGfWC8Z9diEUTHvi3mzhXzjxNBk6qGBWMmbRh1JfCL7xjEGzQDSBgzl59wA1EcyvnCyXo8QH8dxytHaN_PbYJ07TMI_3k](https://lh5.googleusercontent.com/TopMpeCkAldBELHHRn3Mh2DIhQoY0OZph58q7bq4uu-gkZ4BqrvT7s_1uehGfWC8Z9diEUTHvi3mzhXzjxNBk6qGBWMmbRh1JfCL7xjEGzQDSBgzl59wA1EcyvnCyXo8QH8dxytHaN_PbYJ07TMI_3k)
+[[https://github.com/infomediadesign/projektarbeit-ii-team-7/blob/wiki-assets/wiki-images/balancing-and-testing/battle-system.png]]
 
-1. Opponents take turns.
+**1. Opponents take turns.**
+<p>
 When the player has chosen their chain of actions, they execute them. Should the opponent still stand after the player’s turn, they will retaliate with their own chain of actions.
+</p>
 
-2. Actions require AP
+**2. Actions require AP**
+<p> 
 Every weapon the player picks up can do a single attack or defend another body part for a certain amount of AP.
+</p>
 
-3. Players loadout
+**3. Players loadout**
+<p> 
 Players can equip a single weapon to their left / right arms and a piece of supportive gear to their chest.
+</p>
 
 The combat system requires us to dive into combinatorial testing of the kinds of weapon loadouts the player can use since everything has to be as viable as possible. We have to test enemies against the kinds of loadouts the player can use and decide later on whether an enemy or an underperforming loadout needs to be adjusted. Lots of pushing around values.
 
@@ -149,14 +168,20 @@ The combat system requires us to dive into combinatorial testing of the kinds of
 
 ## **Damage Calculation**
 
-Attack on core:
+**Attack on core:**
+<p> 
 body_health - dmg * (1 - remaining resistance)
+</p>
 
-Attack on body part:
+**Attack on body part:**
+<p> 
 limb_health - dmg
+</p>
 
-Attack on guarded body part:
+**Attack on guarded body part:**
+<p> 
 limb_health - dmg * (1 - bodypart_def)
+</p>
 
 ---
 
@@ -164,7 +189,7 @@ limb_health - dmg * (1 - bodypart_def)
 
 Currently, we’ve set up a table to keep track of the types of enemies and weapons we’ll implement. Everything from health, fighting style, equipment to the internal IDs are saved here. We’re hoping the mammoth task of balancing loadouts against enemies can be assisted by keeping a clear overview on the relations between individual weapons.
 
-@[[Assemblia_Enemies](https://docs.google.com/spreadsheets/d/1PepGQy9o1_aWmNOo2NlvCH6PwLge5uDyCLbU2o7-xxU/edit#gid=0)](https://docs.google.com/spreadsheets/d/1PepGQy9o1_aWmNOo2NlvCH6PwLge5uDyCLbU2o7-xxU/edit#gid=0)
+[Assemblia_Enemies](https://docs.google.com/spreadsheets/d/1PepGQy9o1_aWmNOo2NlvCH6PwLge5uDyCLbU2o7-xxU/edit#gid=0)
 
 ---
 

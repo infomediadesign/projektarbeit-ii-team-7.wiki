@@ -1,5 +1,7 @@
 # TESTING & BALANCING
 
+[Link to the presentation](https://drive.google.com/file/d/1tEbfnP_WRYqKbqzflZHa-uRa0RXnXvHG/view?usp=sharing)
+
 - **Test Schedule**
     - Schedule
     - Which Tests:

@@ -213,21 +213,19 @@ For that we created surveys which we later handed out to testers. The testers co
 
 In the World Design section we mainly asked questions about whether or not we managed to implement the setting in our design but also about look and feel and level size.
 
-[https://lh4.googleusercontent.com/DhY1CpbxEYnFHMumDGthu6xDlDI6RuAhgU4XLirbGsxdFESndfb68y5-XDIgrkSKE-RrJudR-R7aiQ4kY6QBhiZnFD9hHvNZN2OX9R8qLAMk9hFfSQqm6PlLqvsO_mFhyt_BkCksDg89S09esvOGOCk](https://lh4.googleusercontent.com/DhY1CpbxEYnFHMumDGthu6xDlDI6RuAhgU4XLirbGsxdFESndfb68y5-XDIgrkSKE-RrJudR-R7aiQ4kY6QBhiZnFD9hHvNZN2OX9R8qLAMk9hFfSQqm6PlLqvsO_mFhyt_BkCksDg89S09esvOGOCk)
-
-[https://lh5.googleusercontent.com/7yE61fDv9gIWcsecUEgRC9L9f5sEz0BTKSWTGbxhldT1Pb0r6AtX-ryv7KWHKbXAerXvn57DMcCNxqe7qo-5MYI3_hiAl8CPmvgDQoyuhw7D6X0-E37FynD_K5NsoUGtBqurIhtdTlqATSjEUybrFKg](https://lh5.googleusercontent.com/7yE61fDv9gIWcsecUEgRC9L9f5sEz0BTKSWTGbxhldT1Pb0r6AtX-ryv7KWHKbXAerXvn57DMcCNxqe7qo-5MYI3_hiAl8CPmvgDQoyuhw7D6X0-E37FynD_K5NsoUGtBqurIhtdTlqATSjEUybrFKg)
+[[https://github.com/infomediadesign/projektarbeit-ii-team-7/blob/wiki-assets/wiki-images/balancing-and-testing/survey_img_01.PNG]]
 
 And in the Character Design section we took a look at our characters in an overall picture comparing them to one another but we also looked at our already finished characters by themselves, their design and animation but also if different designs for different occasions for the same character can be easily connected.
 
-[https://lh3.googleusercontent.com/DFMxJ9xKX6fHkH_NHjrxRMd0Xeui6ozSl_Ac5T0WXsBI-N9_mRuzM8kC_YX4a7YRFFUjZ2F1PNqKb_MCD_9pBVhWAPOSVo_Fhc50Asz1HJyhlHjBfyZfWTc5g7ms6z8jE-e4aOaI0rgi1WKyMfadSwg](https://lh3.googleusercontent.com/DFMxJ9xKX6fHkH_NHjrxRMd0Xeui6ozSl_Ac5T0WXsBI-N9_mRuzM8kC_YX4a7YRFFUjZ2F1PNqKb_MCD_9pBVhWAPOSVo_Fhc50Asz1HJyhlHjBfyZfWTc5g7ms6z8jE-e4aOaI0rgi1WKyMfadSwg)
+[[https://github.com/infomediadesign/projektarbeit-ii-team-7/blob/wiki-assets/wiki-images/balancing-and-testing/survey_img_02.PNG]]
 
 At the bottom of our survey we also decided to ask our participants to give us some textual feedback where we wanted to gather some suggestions for improvement.
 
-[https://lh3.googleusercontent.com/86BhkuuWvVk_M71csKAQI8iWEyS9tV16Uli_AVaYFf9SvZ5mjPPjJRro2LRKIDglT7I1LnPYLG-BCenZCBC3K7S4_1NGPkKuIHDtKHmTfBW-JCiMdQPQnKvxeVQoGQhxNfbxfEf3QJe9v_BrP3BZDZs](https://lh3.googleusercontent.com/86BhkuuWvVk_M71csKAQI8iWEyS9tV16Uli_AVaYFf9SvZ5mjPPjJRro2LRKIDglT7I1LnPYLG-BCenZCBC3K7S4_1NGPkKuIHDtKHmTfBW-JCiMdQPQnKvxeVQoGQhxNfbxfEf3QJe9v_BrP3BZDZs)
+[[https://github.com/infomediadesign/projektarbeit-ii-team-7/blob/wiki-assets/wiki-images/balancing-and-testing/survey_img_03.PNG]]
 
 For our “questions” we used statements. The testers then were asked to estimate how fitting our statement is according to the graphic displayed.
 
-[https://lh5.googleusercontent.com/Zd20m6rV6x9MIhHmKxdPkcHFge1_uH_Yf6kMhrrnRTKcaDUy6FNazOqSkpt-T_AVtAq57GSeD-isgOL1BTMEhZZ9I1AB_zXhDYhlE7gUApelLnnRECUducOLsWbddIjXdmgzBu0pKadBhMv5RcpEGXM](https://lh5.googleusercontent.com/Zd20m6rV6x9MIhHmKxdPkcHFge1_uH_Yf6kMhrrnRTKcaDUy6FNazOqSkpt-T_AVtAq57GSeD-isgOL1BTMEhZZ9I1AB_zXhDYhlE7gUApelLnnRECUducOLsWbddIjXdmgzBu0pKadBhMv5RcpEGXM)
+[[https://github.com/infomediadesign/projektarbeit-ii-team-7/blob/wiki-assets/wiki-images/balancing-and-testing/survey_img_04.PNG]]
 
 The participants were able to choose between option 1 to 5 with 1 being the statement does not apply to 5 being the statement does apply and 3 being a neutral answer.
 
@@ -241,7 +239,7 @@ We decided to use a modified version of the SUS-score evaluation. Every user res
 
 We chose to use a modified version of the SUS score because of it being a reliable and valid measure of perceived usability. On top of that we have a sorta percentile ranking system that lets us set ourselves a goal which rank we want to achieve.
 
-[https://lh6.googleusercontent.com/XvNr0KeAT-jlYME5mXpeIE8_GYHwoLZjJa1dXV5XuwNBTVP9gGC-4O5hdKSnrpXB4b2Py56LpDX2k7N_SoMJymzLnGow5fUQD9ioMbYX4-xgAEKaR0h76ouQIT9xc90nC25IT9LwYxjYui-nqoENltM](https://lh6.googleusercontent.com/XvNr0KeAT-jlYME5mXpeIE8_GYHwoLZjJa1dXV5XuwNBTVP9gGC-4O5hdKSnrpXB4b2Py56LpDX2k7N_SoMJymzLnGow5fUQD9ioMbYX4-xgAEKaR0h76ouQIT9xc90nC25IT9LwYxjYui-nqoENltM)
+[[https://github.com/infomediadesign/projektarbeit-ii-team-7/blob/wiki-assets/wiki-images/balancing-and-testing/survey_img_05.PNG]]
 
 Our goal was to at least achieve an above average score of over 68.
 
@@ -251,15 +249,15 @@ For our evaluation we simply used charts.
 
 Here are the results of our first survey:
 
-[https://lh5.googleusercontent.com/ZJrKm87fsl0be6zE3wYhvimuNAjPvxBNcaYKGKBOvY84krEO3g0SYf7Iycc6VCexmnhPXHIt-TgpCP6fF0Kbsg09QL3hwC55b59nub7URDFraX2liu0dnKtSdbv-7SMW_mof4DSt-tiSoEPXSH_hhto](https://lh5.googleusercontent.com/ZJrKm87fsl0be6zE3wYhvimuNAjPvxBNcaYKGKBOvY84krEO3g0SYf7Iycc6VCexmnhPXHIt-TgpCP6fF0Kbsg09QL3hwC55b59nub7URDFraX2liu0dnKtSdbv-7SMW_mof4DSt-tiSoEPXSH_hhto)
+[[https://github.com/infomediadesign/projektarbeit-ii-team-7/blob/wiki-assets/wiki-images/balancing-and-testing/survey_img_06.PNG]]
 
-[https://lh5.googleusercontent.com/-9VDsKQMAvbL8h_cSJI9HLmu1ims1e2S9tZAA_7gIzfThwsC4jErZ2__AiBQVvhcQSuFC7vR93TtTplahwj50J4WdqXUHVwFuAf37c8s5a55zAn-rzpBXcO7_6OQnZfniL5J0EN77sVmrwOarzKJtL4](https://lh5.googleusercontent.com/-9VDsKQMAvbL8h_cSJI9HLmu1ims1e2S9tZAA_7gIzfThwsC4jErZ2__AiBQVvhcQSuFC7vR93TtTplahwj50J4WdqXUHVwFuAf37c8s5a55zAn-rzpBXcO7_6OQnZfniL5J0EN77sVmrwOarzKJtL4)
+[[https://github.com/infomediadesign/projektarbeit-ii-team-7/blob/wiki-assets/wiki-images/balancing-and-testing/survey_img_07.PNG]]
 
-[https://lh3.googleusercontent.com/Z1KMLpy-tqjsljog317C4Ym9TbtrmBqky0W4WOg48y4fJkgCl3uphm7QESPr6rSvekT_nZTUkCFfFGjGmZw_U-ylzZlFiYcpB8M63gSKyLRjk8Q0kF1CPQK9OzabZl_9kiuGnouQ4DCEOwqcCWF3ozI](https://lh3.googleusercontent.com/Z1KMLpy-tqjsljog317C4Ym9TbtrmBqky0W4WOg48y4fJkgCl3uphm7QESPr6rSvekT_nZTUkCFfFGjGmZw_U-ylzZlFiYcpB8M63gSKyLRjk8Q0kF1CPQK9OzabZl_9kiuGnouQ4DCEOwqcCWF3ozI)
+[[https://github.com/infomediadesign/projektarbeit-ii-team-7/blob/wiki-assets/wiki-images/balancing-and-testing/survey_img_08.PNG]]
 
 And here is the evaluation:
 
-[https://lh5.googleusercontent.com/F4YPkZ8NZq5OSOjD4qKfaY1rl5YARWnO0geYuhO4swk6JFKOjauBnKVCJMjBlQ4Upg-jJiT9PKJhLx4Hn16M58bPw6LQDS8KXO0Gnij-tbV2FiCNAB3Bcl-wy4am8OXD2azZJBSgSge23IDobaMwxXE](https://lh5.googleusercontent.com/F4YPkZ8NZq5OSOjD4qKfaY1rl5YARWnO0geYuhO4swk6JFKOjauBnKVCJMjBlQ4Upg-jJiT9PKJhLx4Hn16M58bPw6LQDS8KXO0Gnij-tbV2FiCNAB3Bcl-wy4am8OXD2azZJBSgSge23IDobaMwxXE)
+[[https://github.com/infomediadesign/projektarbeit-ii-team-7/blob/wiki-assets/wiki-images/balancing-and-testing/survey_img_09.PNG]]
 
 With our first survey we achieved a SUS score of 77 which is above the average. According to the percentile ranking we would have achieved a B so there is still room for improvement.
 

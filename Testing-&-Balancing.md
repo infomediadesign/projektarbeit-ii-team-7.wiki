@@ -59,7 +59,7 @@ We split our testing phases up into three categories of tests: UX tests, surveys
 Functionality tests are held once a feature has been implemented. The results are used to further iterate on the corresponding feature.
 </p>
 
-[Link to the test forms] (https://docs.google.com/document/d/19oA3AD6IYC1Pyb2PQAx2NTsmk9XHRB7ZqzH4vJYhLCg/edit?usp=sharing)
+[Link to the test forms](https://docs.google.com/document/d/19oA3AD6IYC1Pyb2PQAx2NTsmk9XHRB7ZqzH4vJYhLCg/edit?usp=sharing)
 
 ---
 

@@ -10,12 +10,12 @@
     - Test Tree
     - Combinatorial Tests
     - Test Flow Diagrams
-- **Surveys / Questionnaires (+ as planned per schedule)**
-    - Insert survey evaluation here
 - **Discussion Turn-Based Combat**
     - Combat System & Basic Rules
     - Damage Calculation
     - Weapons, Gear & Items
+- **Surveys / Questionnaires (+ as planned per schedule)**
+    - Insert survey evaluation here
 
 
 # TEST SCHEDULE

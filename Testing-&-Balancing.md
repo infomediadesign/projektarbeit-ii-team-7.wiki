@@ -1,6 +1,4 @@
-# 
-
-# **TESTING & BALANCING**
+# TESTING & BALANCING
 
 - **Test Schedule**
     - Schedule
@@ -19,43 +17,45 @@
     - Damage Calculation
     - Weapons, Gear & Items
 
----
 
-# **TEST SCHEDULE**
+# TEST SCHEDULE
 
-## **Schedule**
+## Schedule
 
 We split our testing phases up into three categories of tests: UX tests, surveys / questionnaires and functionality tests. Our UX tests are used to test the most important features, mainly the level design, combat system and later on the full game. Surveys and questionnaires are much more versatile since we can get feedback on virtually any component of the game such as the game’s art style and narrative, GUI and graphic design. We also chose to send out a larger demo of our first level to an online audience to gather more general insights than we could locally. Last but not least, Functionality tests don’t necessarily require an external tester but are important for the game’s overall quality. We hope to cover as much ground with the different testing methods.
 
-[https://lh6.googleusercontent.com/mF2GwOLojEo4Y9IO9Sef9rKc0Oi9_LYUsu0xjcmagIL612fy0OuNOI7MGIYQ0CDoq2SkNz1V2KyhMv_W6bXkdvklOYJUPQpm-ftbNzQgFR_F9on00kS7CmioKHMtPW2rbcPKE233nrs-bWRxBHjMjYE](https://lh6.googleusercontent.com/mF2GwOLojEo4Y9IO9Sef9rKc0Oi9_LYUsu0xjcmagIL612fy0OuNOI7MGIYQ0CDoq2SkNz1V2KyhMv_W6bXkdvklOYJUPQpm-ftbNzQgFR_F9on00kS7CmioKHMtPW2rbcPKE233nrs-bWRxBHjMjYE)
+[[https://github.com/infomediadesign/projektarbeit-ii-team-7/blob/wiki-assets/wiki-images/balancing-and-testing/schedule.png]]
 
-## **UX Tests**
+## UX Tests
 
-Level Testing		-	19.07.
-Kampfsystem	-	01.08.
-Graphics,Animations & UI	-	09.08.
-All components	-	25.08.
+[[https://github.com/infomediadesign/projektarbeit-ii-team-7/blob/wiki-assets/wiki-images/balancing-and-testing/UX-test.png]]
+
+`19.07. Level Testing`
+`01.08. Kampfsystem`
+`09.08. Graphics,Animations & UI`
+`25.08. All components`
+
 *Will likely be postponed.
-
-[https://lh3.googleusercontent.com/15B9BGIvLSC4KkdykrSax_SlV5SlTemHpVxn71Fr-SNO5hPcFjA1IWD45kh6TlWZ-YNvHKQNY7tm3Plf_ijckAS7-9Oe49GzYRlDr0ct1j1FrxTO2yWxVCKlxRQK6Fw7twH-B9lMUGlOL0lKutF1r0k](https://lh3.googleusercontent.com/15B9BGIvLSC4KkdykrSax_SlV5SlTemHpVxn71Fr-SNO5hPcFjA1IWD45kh6TlWZ-YNvHKQNY7tm3Plf_ijckAS7-9Oe49GzYRlDr0ct1j1FrxTO2yWxVCKlxRQK6Fw7twH-B9lMUGlOL0lKutF1r0k)
 
 ---
 
 ## **Surveys / Questionnaires**
 
-Art Style		-	19.07.
-Graphics,Animations & GUI	-	09.08.
-Level Design		-	20.08.
+`19.07. Art Style`
+`09.08. Graphics,Animations & GUI`
+`20.08. Level Design`
 
-[[Link to Assemblia Art Survey](https://docs.google.com/forms/d/e/1FAIpQLSdXHKqUlPbcLtPU8dmJa1XhqEpu8na8ciEsBmJry0RIyAaKiw/viewform)](https://docs.google.com/forms/d/e/1FAIpQLSdXHKqUlPbcLtPU8dmJa1XhqEpu8na8ciEsBmJry0RIyAaKiw/viewform)
+[Link to Assemblia Art Survey](https://docs.google.com/forms/d/e/1FAIpQLSdXHKqUlPbcLtPU8dmJa1XhqEpu8na8ciEsBmJry0RIyAaKiw/viewform)
 
 ---
 
 ## **Functionality Tests**
 
+[[https://github.com/infomediadesign/projektarbeit-ii-team-7/blob/wiki-assets/wiki-images/balancing-and-testing/functionality-test.png]]
+
 Functionality tests are held once a feature has been implemented. The results are used to further iterate on the corresponding feature.
 
-[[Link to the test forms](https://docs.google.com/document/d/19oA3AD6IYC1Pyb2PQAx2NTsmk9XHRB7ZqzH4vJYhLCg/edit?usp=sharing)](https://docs.google.com/document/d/19oA3AD6IYC1Pyb2PQAx2NTsmk9XHRB7ZqzH4vJYhLCg/edit?usp=sharing)
+[Link to the test forms (https://docs.google.com/document/d/19oA3AD6IYC1Pyb2PQAx2NTsmk9XHRB7ZqzH4vJYhLCg/edit?usp=sharing)
 
 ---
 
@@ -67,19 +67,17 @@ David Baier
 
 The test tree is used to display the variety of different elements of the game that have to be tested. It's used to get an overview to make sure that tests are developed for all features that require them. For each category questions are formulated that are used to design the tests. Each feature is then assigned to a type of test.
 
-[https://lh3.googleusercontent.com/X8axfG6XaL4YgqxR6OCwnUDneVA2ztZgoCxkMVC_hjKZ7kqiV5iC2IXFsXwfWW1V9qKL0ldBEcbZmGmrFb2TtdZ_jJNr9FfmXcLYfLQM-FbMoeuuCL5ql-vbSwU5d2KKIHbNmHb-Z57wIjnsld79q3I](https://lh3.googleusercontent.com/X8axfG6XaL4YgqxR6OCwnUDneVA2ztZgoCxkMVC_hjKZ7kqiV5iC2IXFsXwfWW1V9qKL0ldBEcbZmGmrFb2TtdZ_jJNr9FfmXcLYfLQM-FbMoeuuCL5ql-vbSwU5d2KKIHbNmHb-Z57wIjnsld79q3I)
+[[https://github.com/infomediadesign/projektarbeit-ii-team-7/blob/wiki-assets/wiki-images/balancing-and-testing/TestTree.png]]
 
 **Options**
 
 > Do the Settings do what they are supposed to do?
 Do the settings get saved when closing the game?
-> 
 
 **User Interface**	
 
 > Do all the buttons on the Interface work?
 Are the hitboxes of the buttons correct?
-> 
 
 **Weapons**	
 

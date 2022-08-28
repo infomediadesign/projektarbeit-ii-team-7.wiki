@@ -65,6 +65,7 @@ After a player chose their weapon they want to attack with, they will now have t
 Other body parts are looted from defeated enemies. Consumables like healing kits and body part repair kits are looted from chests found in the levels. These chests are usually not found on the main route. Some are found in hidden areas, to encourage players to explore the level. Others a guarded by enemies.
 
 Consumables
+
 Simple Limb repair kit
 Restores 40 limb health.
 

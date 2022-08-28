@@ -64,6 +64,26 @@ After a player chose their weapon they want to attack with, they will now have t
 3.1.2 Loot
 Other body parts are looted from defeated enemies. Consumables like healing kits and body part repair kits are looted from chests found in the levels. These chests are usually not found on the main route. Some are found in hidden areas, to encourage players to explore the level. Others a guarded by enemies.
 
+Consumables
+Simple Limb repair kit
+Restores 40 limb health.
+
+Limb repair kit
+Restores 90 limb health.
+
+Simple Healing potion
+Restores 20 health.
+
+Healing potion
+Restores 45 health.
+
+Resistance booster
+Reduces the amount of damage limbs take by 20% for the next 8 rounds.
+
+MirFälltDafürKeinNameEin
+Reduces the amount of damage limbs take by 60% for the next 3 rounds, after 3 rounds your limb take 50% more damage.
+
+
 3.2.1 Game Progression
 
 Our game progresssion can be measured by the amount of bosses the player has defeated. There is an existing blacklist with high priority targets. We currently are having three levels planned with up to potential five. 

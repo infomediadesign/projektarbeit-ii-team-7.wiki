@@ -66,22 +66,22 @@ Other body parts are looted from defeated enemies. Consumables like healing kits
 
 Consumables
 
-Simple Limb repair kit
+Simple Limb repair kit:
 Restores 40 limb health.
 
-Limb repair kit
+Limb repair kit:
 Restores 90 limb health.
 
-Simple Healing potion
+Simple Healing potion:
 Restores 20 health.
 
-Healing potion
+Healing potion:
 Restores 45 health.
 
-Resistance booster
+Resistance booster:
 Reduces the amount of damage limbs take by 20% for the next 8 rounds.
 
-MirFälltDafürKeinNameEin
+MirFälltDafürKeinNameEin:
 Reduces the amount of damage limbs take by 60% for the next 3 rounds, after 3 rounds your limb take 50% more damage.
 
 

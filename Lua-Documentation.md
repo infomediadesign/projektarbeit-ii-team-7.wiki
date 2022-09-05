@@ -29,6 +29,66 @@ No, I say hello!
 
 # Libraries
 
+## game
+
+### setstage
+
+### bind
+
+### getstage
+
+### player
+
+## event
+
+### run
+
+### handler
+
+## platform
+
+### time
+
+### timesec
+
+### timeusec
+
+### sleep
+
+### usleep
+
+### nsleep
+
+## ent
+
+### create
+
+### clear
+
+### remove
+
+## util
+
+### lerp
+
+### kibibytes
+
+### mebibytes
+
+### gibibytes
+
+### kbytes
+
+### mbytes
+
+### gbytes
+
+### radians
+
+### degrees
+
+### meters
+
 # Events
 ## init
 

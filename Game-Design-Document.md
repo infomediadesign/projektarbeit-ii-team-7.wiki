@@ -174,10 +174,11 @@ The cutscene ends here and the player enters the first fight, which also serves 
 
 
 ### Plot/Plotprogession:
-After the intro, the main character joins forces with the resistance movement on their quest to overthrow the king. He gets sent onto missions to defeat important allies to the crown. They get information on the new targets and then have to enter an area where they have to fight henchmen of the target or common bandits etc. After getting deeper into the dungeon they will eventually find the target. After a small talk they enter combat. After defeating the target they then return to the base. 
-This cycle continues until the player reaches the final boss, the emperor.
+After the intro, the main character joins forces with the resistance movement on their quest to overthrow the king. He gets sent onto missions to defeat important allies to the crown. They get information on the new targets and then have to enter an area where they have to fight henchmen of the target or common bandits etc. After getting deeper into the dungeon they will eventually find the target. Before they enter the fight there will a small conversation. Having sucessfully defeated the target they then return to the base. 
 
-This flow gets slightly broken by the fact, that the player does not have to defeat the mission target but instead the outlaw who gets in their way wanting to eliminate them.
+This cycle was meant to continue until the player reaches the final boss, the emperor though we had to cut that short and only implemented one dungeon with one boss who therefore is our endboss of the game even though the story is not finished.
+
+We also planned that this flow gets slightly broken by the fact, that on the second or third mission the player does not have to defeat the mission target themselve but instead the outlaw who gets in their way wanting to eliminate them.
 
 ### Game World
 Look and feel: 
@@ -186,14 +187,15 @@ The world itself is a toy world. So everything looks rather colorful, funny and 
 ### Areas
 Slums
 
+As this is our only dungeon we divided the slums into four levels. The entrance, the bazar, the abandoned part and Tumbalf's base. 
+
 ***
 
-The slums are a rather inanimate place. The buildings are rather damaged and abandoned. The roads are mainly sand, sometimes you have small pieces of paved ground. The buildings are mainly made out of sandstone and clay, sometimes boulders. The people have used wood to fix some holes or to implement doors to their housings. The place is not very lively. The most populated part of the area is the bazar. 
-The area consists out of 5 sub areas. At first there is the entrance. The entrance area connects the wealthier part of the town to the slums. There you can see pipes of the sewers, the area itself looks sort of dead. 
-Next the bazar: The bazar is probably the most populated area of the slums. Located there are different kind of market stands. People walking around selling stuff, talking about this and that. But as soon as a member of the slum gang appears they all make way, try to avoid eye contact, or even hide. 
-After that comes the main living area. There you can see a lot of houses. Some of them are damaged, but still intact. Most of the slum population live here in small houses. You can also see a few bars among the buildings. 
-After leaving that area you enter the abandoned part of the slums. Collapsed houses and ruins as far as you can see. There is only a small amount of intact walls and foundations. Nothing really happens there. The people just moved away, as the slum gang was searching for stuff and considering this area is the closest to their main base, they searched there a lot. 
-After that is the just mentioned base of the slum gang. There sits <<no name yet>> with all his treasures and his members. It’s a rather wealthy building, at least compared to the normal houses. It is big and could remind one of a small fortress. There are goods and food lying around basically everywhere.
+The slums are a rather inanimate place. The buildings are rather damaged and abandoned. The roads are mainly sand, sometimes you have small pieces of paved ground. The buildings are mainly made out of sandstone and clay, sometimes boulders. The people have used wood to fix some holes or to implement doors to their housings. The place is very lively however it doesn't seem so as all the residents hide themselves in order to flee any possible trouble with the gang members.
+The area consists out of 4 sub areas. At first there is the entrance. The entrance area connects the wealthier part of the town to the slums. There you can see pipes of the sewers, the area itself looks sort of dead. Mostly the poorest toys call this place their home as they don't want to struggle around with all those bandits and gang members.
+Next the bazar: The bazar is probably the most populated area of the slums. Located there are different kind of market stands. People walking around selling stuff, talking about this and that however they also make way for all the guards that are running around freeing the roads to not even closely get in their way. Due to the turmoil the main character has caused by entering the bazar not that sneakily the gang members are more present than ever which also leads to way less encouters with residents or merchants.
+After leaving that area you enter a mixed area as it changes while the player progresses in the level. At first there are normal houses what are considered as a living area for more toys but after that follows the abandoned part of the slums. Collapsed houses and ruins as far as you can see. There is only a small amount of intact walls and foundations. Nothing really happens there. The people just moved away, as the slum gang was searching for stuff and considering this area is the closest to their main base, they searched there a lot. 
+After that is the just mentioned base of the slum gang. There sits Tumbalf with all his treasures and his members. It’s a rather wealthy building, at least compared to the normal houses. Though there are still cracks in the walls and floor giving it the damaged slum feeling. In general there are many dark and narrow corridors that give ob a cold, claustrophobic vibe. The small light on the wall also add to the moody vibe. There are also a lot of detailed carpets laying around that were a gift from the emperor to please Tumbalf. In midts of all those damaged houses this place seems like a gigantic fortress. There are barrels standing around filled with treasures collected by his henchman.
  
 ### Characters
 

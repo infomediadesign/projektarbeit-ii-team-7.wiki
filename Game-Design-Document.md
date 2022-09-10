@@ -192,10 +192,19 @@ As this is our only dungeon we divided the slums into four levels. The entrance,
 ***
 
 The slums are a rather inanimate place. The buildings are rather damaged and abandoned. The roads are mainly sand, sometimes you have small pieces of paved ground. The buildings are mainly made out of sandstone and clay, sometimes boulders. The people have used wood to fix some holes or to implement doors to their housings. The place is very lively however it doesn't seem so as all the residents hide themselves in order to flee any possible trouble with the gang members.
-The area consists out of 4 sub areas. At first there is the entrance. The entrance area connects the wealthier part of the town to the slums. There you can see pipes of the sewers, the area itself looks sort of dead. Mostly the poorest toys call this place their home as they don't want to struggle around with all those bandits and gang members.
-Next the bazar: The bazar is probably the most populated area of the slums. Located there are different kind of market stands. People walking around selling stuff, talking about this and that however they also make way for all the guards that are running around freeing the roads to not even closely get in their way. Due to the turmoil the main character has caused by entering the bazar not that sneakily the gang members are more present than ever which also leads to way less encouters with residents or merchants.
-After leaving that area you enter a mixed area as it changes while the player progresses in the level. At first there are normal houses what are considered as a living area for more toys but after that follows the abandoned part of the slums. Collapsed houses and ruins as far as you can see. There is only a small amount of intact walls and foundations. Nothing really happens there. The people just moved away, as the slum gang was searching for stuff and considering this area is the closest to their main base, they searched there a lot. 
-After that is the just mentioned base of the slum gang. There sits Tumbalf with all his treasures and his members. It’s a rather wealthy building, at least compared to the normal houses. Though there are still cracks in the walls and floor giving it the damaged slum feeling. In general there are many dark and narrow corridors that give ob a cold, claustrophobic vibe. The small light on the wall also add to the moody vibe. There are also a lot of detailed carpets laying around that were a gift from the emperor to please Tumbalf. In midts of all those damaged houses this place seems like a gigantic fortress. There are barrels standing around filled with treasures collected by his henchman.
+The area consists out of 4 sub areas. 
+At first there is the entrance. 
+![Entrance](https://user-images.githubusercontent.com/74707311/189503686-62cc3a8b-8c01-4ecc-a118-0de6001c6383.PNG)
+The entrance area connects the wealthier part of the town to the slums. There you can see pipes of the sewers, the area itself looks sort of dead. Mostly the poorest toys call this place their home as they don't want to struggle around with all those bandits and gang members.
+Next the bazar: 
+![BasarSnip](https://user-images.githubusercontent.com/74707311/189503658-2b108e47-5741-42be-ab13-0c0c92595638.PNG)
+The bazar is probably the most populated area of the slums. Located there are different kind of market stands. People walking around selling stuff, talking about this and that however they also make way for all the guards that are running around freeing the roads to not even closely get in their way. Due to the turmoil the main character has caused by entering the bazar not that sneakily the gang members are more present than ever which also leads to way less encouters with residents or merchants.
+After leaving that area you enter the abandoned part of the slums.
+![AbandonedSnip](https://user-images.githubusercontent.com/74707311/189503678-c19782d3-28dc-4427-9cc4-f760c3d1b99c.png)
+It's a mixed area as it changes while the player progresses in the level. At first there are normal houses what are considered as a living area for more toys but after that follows the abandoned part of the slums. Collapsed houses and ruins as far as you can see. There is only a small amount of intact walls and foundations. Nothing really happens there. The people just moved away, as the slum gang was searching for stuff and considering this area is the closest to their main base, they searched there a lot. 
+After that is the just mentioned base of the slum gang. 
+![TumbalfBaseSnip](https://user-images.githubusercontent.com/74707311/189503702-2b3f0aa0-8a68-45bb-9672-69d171c31d80.PNG)
+There sits Tumbalf with all his treasures and his members. It’s a rather wealthy building, at least compared to the normal houses. Though there are still cracks in the walls and floor giving it the damaged slum feeling. In general there are many dark and narrow corridors that give ob a cold, claustrophobic vibe. The small light on the wall also add to the moody vibe. There are also a lot of detailed carpets laying around that were a gift from the emperor to please Tumbalf. In midts of all those damaged houses this place seems like a gigantic fortress. There are barrels standing around filled with treasures collected by his henchman.
  
 ### Characters
 
@@ -213,7 +222,9 @@ Our main character is a rather shy but funny character. They always try to light
 
 Plot progression: 
 
-After they meet Zancrow, they find out that there is a way to leave this place: By destroying the night crystal, one may break the curse. The night crystal is a magical object of unknown origin. Some say it’s a tear of the moon itself. But this crystal is more than just jewelry. It has a strange mystical purple shine. As Zancrow tells the main character about that, they remember something. Before waking up in that strange toy place, they saw a bright purple shine in their sleep. Zancrow did so too. The magic of the crystal pulled you into this world to save this town or even this world. From what, or even whom you don’t know. But with that gained knowledge you have a way to leave this place now. 
+This part was also planned to be implemented into the game in further dungeons. However it got cut out. 
+
+After they meet Zancrow, they find out that there is a way to leave this place: By destroying the night crystal, one may break the curse. The night crystal is a magical object of unknown origin. Some say it’s a tear of the moon itself. But this crystal is more than just jewelry. It has a strange mystical purple shine. As Zancrow tells the main character about that, they remember something. Before waking up in that strange toy place, they saw a bright purple flash of light in their dream. Zancrow did so too. The magic of the crystal pulled you into this world to save this town or even this world. From what, or even whom you don’t know. But with that gained knowledge you have a way to leave this place now. 
 
 Relationships:
 
@@ -233,37 +244,51 @@ She is very disciplined and wants her missions to be as smooth and her actions a
 
 Appearance:
 
-She mainly appears before every new dungeon to give instructions to our main character. However it is planned that she might go onto one mission together with our main character, where they try to hunt down the brother of the head minister and master of coin. 
+She mainly appears before the dungeon by text to give instructions to our main character. However it was planned that she might go onto one mission together with our main character, where they try to hunt down the brother of the head minister and master of coin. 
 
 Relationship: 
 
 Main character: She is the mentor of our main character. And she thinks they are a pain in the ass. But inside, she likes them a lot, even though she does not want to admit it. After being cold in the beginning she cares for them and does not want them to get killed, but also trusts them and their abilities deeply. At first she only sees them as a soldier for the cause but then they become friends. 
 
-Zancrow: as he is the former co-leader of the resistance and her ex she hates him deeply after he betrayed the resistance following their failed attempt to take down the emperor. 
+(Zancrow: as he is the former co-leader of the resistance and her ex she hates him deeply after he betrayed the resistance following their failed attempt to take down the emperor.) 
 
-Zancrow
-
-***
-
-Zancrow is another human trapped inside the body of a toy. He was sent here 10 years before our main character was. He was a member and co leader of the resistance. One day he did some research because he also wants to get out of this world and back into his own real body. He found out that by destroying the night crystal this world will come to an end and he will get back to his human form. Though "come to an end" really means that this world will get completely destroyed. After they stood in front of the emperor he told <<mentor>> about his plan. She could not believe her ears as he mentioned the destruction of this world. They lost the fight and fled. He then quit the resistance to work alone. He wants to achieve his goal no matter the costs and the resistance would no longer help him, but he also thinks they are too weak to even help him. 
-He now is a known outlaw in the city who works for no one but himself. He is a true terror as he roams the town and steals the citizens energy, disabling them in the process. The city guards and the resistance tried to get him but he always escapes. 
-His new goal is to use this energy to wake an elder dragon. He hopes that this dragon will lay havoc on the town and destroy everything in its way. Including the emperor and the night crystal. He hopes that he might be able to tame the beast by working for it as a servant and supplying it with energy. 
-
-Personality
-
-Zancrow has a split personality. He is focused on his goal and completely reckless on his path. He has gone completely mad over the time because of the amount of toys he killed by stealing their energy. He jokes around a lot but has a vicious tone in his voice. One might think the only thing he craves for is terror and fear. 
 
 Tumbalf
 
 ***
 
-![Tumbalf](https://user-images.githubusercontent.com/74707311/174075832-69645eb0-beb0-4fcb-836f-65d85c4044e6.png)
+![tumbalf-export](https://user-images.githubusercontent.com/74707311/189503789-7a6fe62a-1f2b-4bcc-a5ce-a6180e777d84.gif)
 
-Tumbalf is the leader of the slum-gang. He collects what he likes to call "taxes" from everyone living in his own kingdom and repays them with protection from thieves. Well that's at least what he justifies his actions with. He and his gang have terrorized the slums for many years now. And since he got announced and equipped by the emperor as the protector of the slums he has been an unstopable force. No one tries to disobey his commands out of sheer fear. Though it hasn't always been like that. Tumbalf grew up in the slums or mainly the sewer region. He and his mother were nothing but poor and were scraping for anything they could get their hands on. After his mother died due to the horrible surcumstances he swore to himself to do everything in his power to never be poor again. He made himself a name as a thief and racket and gathered allies because of his rapid success. After some time he announced his group to be THE slum gang and challenged all of the established thief guilds with that. Due to unknown circumstances he defeated the odds and with them all the big guilds claming control of the whole slums. Though his ambitions left some scars on the area around him. 
+Tumbalf is the leader of the slum-gang. He collects what he likes to call "taxes" from everyone living in his own kingdom and repays them with protection from thieves. Well that's at least what he justifies his actions with. He and his gang have terrorized the slums for many years now. And since he got announced and equipped by the emperor as the protector of the slums he has been an unstopable force. No one tries to disobey his commands out of sheer fear. Though it hasn't always been like that. Tumbalf grew up in the slums or mainly the sewer region. He and his mother were nothing but poor and were scraping for anything they could get their hands on. They lived a hard life yet his mother made sure to provide him with as much as she could including her love. After his mother died due to the horrible surcumstances Tumbalf changed completely. He swore to himself to do everything in his power to never be poor again. He wanted the complete opposite. Power, control. He made himself a name as a thief and racket and gathered allies because of his rapid success. After some time he announced his group to be THE slum gang and challenged all of the established thief guilds with that. Due to unknown circumstances he defeated the odds and with them all the big guilds claming control of the whole slums. Though his ambitions left some scars on the area around him as he's the reason for the current state of the abandoned part of the slums. 
+
+Personality:
+
+Tumbalf is a greedy toy. He can never have enough what is simply because he gets controlled by fear. The fear of his past, the scars it left. His world fell apart for him that day and his ambitions to never let something like that such a miserable life happen again made him create his own kingdom. All his evil doings he justifies with the protection he claims to offer. However he does not care about the residents of the slums just like nobody cared for him and his dying mother. He sees in everyone an enemy except those who surrender themselves to him to join his cause. Another exception is the emperor as he clutters him with gifts and new shiny weapons. The way he talks is sorta self-righteous as in he claims that what he's doing is for the good of the people. However he knows that all his acts of tornment are nothing but cruel and suppressive. When faced with defeat he gets scared as he does not want to become worthless again and losing bascially means exactly that to him therefore he will fight till death. 
+
+Appearance:
+
+Tumbalf only appears in his base as he is the main boss of the dungeon. 
+
+The following characters have little to no impact on the story.
+
+Sewer rat
+
+![rattata1](https://user-images.githubusercontent.com/74707311/189505052-1fe4bb0b-3752-44f5-bd18-2925561ef779.png)
+
+
+Zancrow
+
+He was planned to a sorta unhinged anti-hero character however we did not manage to implement him because of a lack of time.
+
+***
+
+Zancrow is another human trapped inside the body of a toy. He was sent here 10 years before our main character was. He was a member and co leader of the resistance. One day he did some research because he also wants to get out of this world and back into his own real body. He found out that by destroying the night crystal this world will come to an end and he will get back to his human form. Though "come to an end" really means that this world will get completely destroyed. After they stood in front of the emperor he told Layla about his plan. She could not believe her ears as he mentioned the destruction of this world. They lost the fight and fled. He then quit the resistance to work alone. He wants to achieve his goal no matter the costs and the resistance would no longer help him, but he also thinks they are too weak to even help him. 
+He now is a known outlaw in the city who works for no one but himself. He is a true terror as he roams the town and steals the citizens energy, disabling them in the process. The city guards and the resistance tried to get him but he always escapes. 
+His new goal is to use this energy to wake an elder dragon. He hopes that this dragon will lay havoc on the town and destroy everything in its way. Including the emperor and the night crystal. He hopes that he might be able to tame the beast by working for it as a servant and supplying it with energy. 
 
 Personality
 
-Tumbalf is a greedy toy. Though not for money. He wants power. He feels insecure about his past and uses his power to create the complete oposite image of his past-self. He is very aware that with his doings he is hurting a lot of people. But he does not care the slightest, as nobody cared when he was in their position. Crowned as king of the slums he raises his head high. He is also very sarcastically evil and covers all his actions as actions of kindness as he claims to only want to do the best for the citizens of his own little kingdom. 
+Zancrow has a split personality. He is focused on his goal and completely reckless and somewhat wicked on his path. He has gone completely mad over time because of the amount of toys he killed by stealing their energy. He jokes around a lot but has a vicious tone in his voice. One might think the only thing he craves for is terror and fear. However there is also this voice in his head that just wants him to go home. Killing all those innocents for his cause made him numb as he realized that when he fulfills his plan they would die nontheless.  
 
 
 ***

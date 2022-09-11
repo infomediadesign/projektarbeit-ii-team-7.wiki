@@ -214,7 +214,7 @@ Main character (Player)
 
 ![MainChar](https://user-images.githubusercontent.com/74707311/174075200-7f5c0d65-38d3-42af-a465-a3c143ee00d8.png)
 
-Our main character is a human trapped in a toy's body. He does not know how he ended up in there. They first enjoyed their stay, but now want to find a way to leave this place. On their first day, they ended up fighting the royal guards because they wanted to protect a small girl. As he did not want to go to prison or even get their battery removed on the spot they decided to fight back. After that the resistance movement took them in as they are now a hunted outlaw. They sensed that this town is an awful and injustice place. They don’t know how to break the spell, which they want more than anything, but because of their own morals they decide to help out and maybe they'll find out how to get out of this world along the way. 
+Our main character is a human trapped in a toy's body. He does not know how he ended up in there. They first enjoyed their stay, but now want to find a way to leave this place. On their first day, they ended up fighting the royal guards because they wanted to protect a small girl. As he did not want to go to prison or even get their battery removed on the spot they decided to fight back. After that the resistance movement took them in as they are now a hunted outlaw. They sensed that this town is an awful and injustice place. They don’t know how to break the spell, which they want more than anything, but because of their own morals they decide to help out and maybe they'll find out how to get out of this world along the way. As he can switch his loadout he has no preset weapons. 
 
 Personality:
 
@@ -259,7 +259,7 @@ Tumbalf
 
 ![tumbalf-export](https://user-images.githubusercontent.com/74707311/189503789-7a6fe62a-1f2b-4bcc-a5ce-a6180e777d84.gif)
 
-Tumbalf is the leader of the slum-gang. He collects what he likes to call "taxes" from everyone living in his own kingdom and repays them with protection from thieves. Well that's at least what he justifies his actions with. He and his gang have terrorized the slums for many years now. And since he got announced and equipped by the emperor as the protector of the slums he has been an unstopable force. No one tries to disobey his commands out of sheer fear. Though it hasn't always been like that. Tumbalf grew up in the slums or mainly the sewer region. He and his mother were nothing but poor and were scraping for anything they could get their hands on. They lived a hard life yet his mother made sure to provide him with as much as she could including her love. After his mother died due to the horrible surcumstances Tumbalf changed completely. He swore to himself to do everything in his power to never be poor again. He wanted the complete opposite. Power, control. He made himself a name as a thief and racket and gathered allies because of his rapid success. After some time he announced his group to be THE slum gang and challenged all of the established thief guilds with that. Due to unknown circumstances he defeated the odds and with them all the big guilds claming control of the whole slums. Though his ambitions left some scars on the area around him as he's the reason for the current state of the abandoned part of the slums. 
+Tumbalf is a big crocodile like toy. He looks rather muscular and threatening in his design. Even without taking a look at his weapons he's got a mean look on his face. On top he's got a spike collar and a mouthguard that make him look tough and evil. His weapons are a devastating morning star in his hand and a giant cannon on his back that scream of them being high damage threats. He is the leader of the slum-gang. He collects what he likes to call "taxes" from everyone living in his own kingdom and repays them with protection from thieves. Well that's at least what he justifies his actions with. He and his gang have terrorized the slums for many years now. And since he got announced and equipped by the emperor as the protector of the slums he has been an unstopable force. No one tries to disobey his commands out of sheer fear. Though it hasn't always been like that. Tumbalf grew up in the slums or mainly the sewer region. He and his mother were nothing but poor and were scraping for anything they could get their hands on. They lived a hard life yet his mother made sure to provide him with as much as she could including her love. After his mother died due to the horrible surcumstances Tumbalf changed completely. He swore to himself to do everything in his power to never be poor again. He wanted the complete opposite. Power, control. He made himself a name as a thief and racket and gathered allies because of his rapid success. After some time he announced his group to be THE slum gang and challenged all of the established thief guilds with that. Due to unknown circumstances he defeated the odds and with them all the big guilds claming control of the whole slums. Though his ambitions left some scars on the area around him as he's the reason for the current state of the abandoned part of the slums. 
 
 Personality:
 
@@ -275,6 +275,47 @@ Sewer rat
 
 ![rattata1](https://user-images.githubusercontent.com/74707311/189505052-1fe4bb0b-3752-44f5-bd18-2925561ef779.png)
 
+***
+
+The sewer rat is one of the first mobs the player encounters. It is a plush toy with a wind-up key in it's back. On top it has button eyes where one fell off that got replaced giving it a sorta damaged look. It is meant to be an easy yet annoying mob as it blindly attacks the player. It's only goal is to get food giving it a rather animalistic behaviour. It does not care about possessions. 
+
+Appearance 
+
+This mob only appears in the entrance level of the dungeon as there the sewers are located. It crawls around in the alleys.
+
+Gunbird
+
+![gunbird-export](https://user-images.githubusercontent.com/74707311/189505324-31648c1e-09b9-4169-853e-e44c2d007c74.gif)
+
+***
+
+The gunbird is a lower henchman of Tumbal. It's a giant plastic ball with a birds head. The most significant part about it are its weapons. The gunbird wields four toy pistols that are in its hovering hands. As a lower member it has little to no information and only wants to stop the player from venturing furter towards the base. 
+
+Appearance
+
+The mob appears in the bazar level and parts of the abandoned level. It protects the main road but also alleys. 
+
+Bandit
+
+![ShieldBonk_Tikki](https://user-images.githubusercontent.com/74707311/189505524-dfb48f23-d7e4-4318-af4a-638008439ac6.gif)
+
+***
+
+The bandit is like his name already describes a robber that roams the roads to get his hands on everything of value. It's a mouse on two legs made of plush. It wears a big sombrero and his weapons show that he created his current equipment out of stolen weapons as it seems completely random. He has huge tiki shield and a cheese sword on top of that. He lures around the main road trying to attack merchants or travelers that want to visit the bazar to sell their goods or buy curiosities and luxurious products for small coin. 
+
+Appearance
+
+He appears aside from the slum gang base everywhere around the map luring near the main road. However wherever there is a higher guard presence this mob appears less as they fear the gang members. 
+
+Gang guard
+
+![guard_battlescreen](https://user-images.githubusercontent.com/74707311/189506792-34738b1a-8c90-431b-bcdd-8d0c1b3b9996.gif)
+
+The guard is a higher gang member. It's a rubber duck with feet and broad eyebrows that make it look a bit judgingly mad. It's main weapon is one half of a human kids scissor. As a higher gang member the guard has a stricter tone towards the player and also seems more aware of the situation. The main job is to keep everyone at bay. Nobody is allowed to pass them without facing consequences. For normal residents that means "special taxes" however for the main character it means a fight. 
+
+Appearances
+
+It appears in both the abandoned level but mainly in the gang base. It covers the main roads toward the fortress. 
 
 Zancrow
 

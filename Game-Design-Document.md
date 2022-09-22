@@ -5,22 +5,22 @@
 
 Welcome to our Game Design Document of our little game called Assemblia. In here we will display all the features, know-abouts and background information about our game. But before we head into the details, let's take a look at what kind of game we are creating:
 
-### Game Overview
+# 1 Game Overview
 
 Assemblia is a conflict-rich, turn-based 2D-roleplay dungeon crawler game à la Dragon Quest with the targeting- and loot system from The Surge.
 
 Our goal was it to create a unique RPG fighting system, combined with an interesting story. A very important aspect of the game is to make it accessible for everyone. We also wanted to build a framework that lets future developers easily add/remove content to/from the existing game.
 
-### Story Overview
+### 1.1 Story Overview
 Assemblia is a toy city with all of its residents being toys. The city is supressed by the mean and evil toy-emperor and his cruel ministers. Our main character gets caught up in the circumstances and tries to change the world by overthrowing the current regime.
 
-### Target audience
+### 1.2 Target audience
 We wanted to appeal to a very broad target audience. However, we define our target audience as those kind of people that also adore games that served as an inspiration during the process of creating our game. Concretely, everyone that likes games like Dragon Quest, Pokemon, and Pokemon Mystery Dungeon, <insert more games> or just Dungeon Crawlers in general. As we also have an interesting story, we might also try to get story game lovers among our audience. However, we do not inted to keep up with story based games and rather try to focus on an interesting battle system. But as our setting is toys in a toy world with a serious story we mainly count teenagers up to young adults to our target audience.
 
-### Look and feel
+### 1.3 Look and feel
 Our style and feeling goes into a sweet, yet at the same time bouncy and crazy fantasy direction. We have living toys in a sort of medieval town, where everything is quite colorful and playful. However, the story gives our game a rather serious aspect, and our battle system implements a strategic aspect.
 
-### Prototype Milestones
+### 1.4 Prototype Milestones
 Here are the features we want to implement in our first prototype:
 Protoype is just going to be the main dungeon level and battle screen. Later on, let's add menus, the hub etc.
 
@@ -39,23 +39,23 @@ Protoype is just going to be the main dungeon level and battle screen. Later on,
 - Targeting system (Refer to Battle Screen Aufbau)
 - Health Bars: Hidden HP Bars for enemy weapons
 
-### Accessibility
+### 1.5 Accessibility
 The entire game is playable with one hand. The game uses contrast and clear shape language to communicate the action to the player. Its important that the visual style, the UX and the general gameplay are readable for people with color blindness. 
 
 Now, with that being said let's jump into detailed information.
 
-### Symmetry
+### 1.6 Symmetry
 
 The Combat system of the game is symmetrical. Both the player and all enemies use the same system to target body parts. The enemies and the player can both loose body parts. The Layout of the Slum level is asymmetrical.
 
-# Gameplay and Mechanics
+# 2 Gameplay and Mechanics
 
-## Gameplay
+## 2.1 Gameplay
 
 The Core gameplay mechanic of Assemblia is the exchanging of body parts. Each enemy and the main character have 5 exchangeable body parts and one core. During combat, the body parts are used to attack either an enemy's body part or their core. After taking a certain amount of damage, body parts will get blown off the enemy. The more body parts get destroyed, the more damage the core of the enemy receives.
 After each fight the player must replace at least one of their own body parts with one of the body parts which got dropped by the enemy.
 
-### Core Gameplay Mechanic
+### 2.1.1 Core Gameplay Mechanic
 
 ![https://user-images.githubusercontent.com/100327335/174484832-c15d0d0e-02c1-4d18-885f-7d61276fab6e.png](https://user-images.githubusercontent.com/100327335/174484832-c15d0d0e-02c1-4d18-885f-7d61276fab6e.png)
 
@@ -64,7 +64,7 @@ After each fight the player must replace at least one of their own body parts wi
 
 ![https://user-images.githubusercontent.com/100327335/174493971-a0dc031d-a300-40e2-8f6a-6731749834f8.png](https://user-images.githubusercontent.com/100327335/174493971-a0dc031d-a300-40e2-8f6a-6731749834f8.png)
 
-### Turn-based combat
+### 2.1.2 Turn-based combat
 ![https://user-images.githubusercontent.com/74707311/167312351-d866734c-d246-40c1-948f-955b26924521.gif](https://user-images.githubusercontent.com/74707311/167312351-d866734c-d246-40c1-948f-955b26924521.gif)
 
 #### Start of own turn
@@ -113,7 +113,7 @@ Other body parts are looted from defeated enemies. Consumables like healing kits
 
 IMG VICTORY
 
-## Game Progression
+## 2.2 Game Progression
 
 Our game progresssion can be measured by the amount of bosses the player has defeated. There is an existing blacklist with high priority targets. We currently are having three levels planned with up to potential five.
 
@@ -123,7 +123,7 @@ The last enemy is the emperor himself. He is the hardest enemy of the game.
 
 The progression also is recognizeable due to the increasing difficulty.
 
-### Introduction to Challenges
+### 2.2.1 Introduction to Challenges
 
 Introducing the player to challenges
 After entering the slum in the first level the player encounters a simple first enemy.
@@ -133,23 +133,23 @@ The first difficult is on the middle of the main road and can be avoided.
 
 There are multiple small streets on the side, that allow the player to explore the level. These areas are filled with loot and a few enemies. Here the player learns that Loot is mostly found while exploring side areas. Some chests are guarded by enemies.
 
-### Obstacles within Levels
+### 2.2.2 Obstacles within Levels
 
 The first obstacle in the slum Level are the guards that guard the bazaar entrance. The Guards are much stronger than the enemies the player fought until this point like animals and thieves. After this point these guards are mostly found on the main road while the side streets are filled with weaker enemies.
 
-## Mechanics
+## 2.3 Mechanics
 
 What are the rules to the game, both implicit and explicit. This is the model of the universe that the game works under. Think of it as a simulation of a world, how do all the pieces interact? This can actually be a very large section.
 
-# Story, Setting and Character
+# 3 Story, Setting and Character
 
-## Story and Narrative
+## 3.1 Story and Narrative
 
-### Overall Story
+### 3.1.1 Overall Story
 
 The player has to gather equipment to defeat the evil ministers to face the cruel emperor to free the citizens of Assemblia from his horrible reign. On his journey he is looking for answers to how he might escape this world and return into his human body.
 
-### Intro:
+### 3.1.2 Intro:
 
 ---
 
@@ -161,7 +161,7 @@ The cutscene ends here and the player enters the first fight, which also serves 
 
 Instead we implemented a small conversation between the Mentor and the player character, where the Mentor explains the first mission of the game. This will be shown as a dialogue only without grafical output.
 
-### Plot/Plotprogession:
+### 3.1.3 Plot/Plotprogession:
 
 ---
 
@@ -171,7 +171,7 @@ This cycle was meant to continue until the player reaches the final boss, the em
 
 We also planned that this flow gets slightly broken by the fact, that on the second or third mission the player does not have to defeat the mission target themselve but instead the outlaw who gets in their way wanting to eliminate them.
 
-### Backstory
+### 3.1.4 Backstory
 
 Assemblia is an imperial city in a toy world. The whole story takes place during an equivalent to medieval times. The buildings look rather old. There is an emperor and knights, smiths, guards etc, everything a medieval kingdom includes. Its inhabitants are all toys. Despite their existence as toys, they all live a normal life. They also work medieval jobs such as black smithing, sewing, as well as farming.
 Assemblia has been an imperial city for a very long time. No one can remember the time before Assemblia became this big. It kind of has always been there. It has been ruled by the same dynasties since its inception. The most recent emperor died of young age. His son and successor, a fifteen-year-old boy, acts on the will of his head minister and mentor. He is basically doing whatever pleases the cruel old minister, and can be seen as a puppet.
@@ -179,13 +179,13 @@ The emperors of this town have ruled it with justice and strictness, yet also wi
 But in the shadows of this town a small group of people gatheres and formes some sort of resistance. Unseen by the enslaving eyes of the emperor they launched an attack but failed. Now they are on the run. Hiding. Being hunted. Decimated in numbers, they now try their best to help the people of Assemblia without drawing any attention to them.
 But the people of Assemblia are in fear. They don’t want to be seen as an ally to those “terrorists” as the minister calls them. They cower in front of the crown and try not to show any kind of disobedience.
 
-## Game World
+## 3.2 Game World
 
-### General look and feel of world
+### 3.2.1 General look and feel of world
 
 The world itself is a toy world. So everything looks rather colorful, funny and playful. We wanted to create a fun environment, for an interesting and sometimes even serious story. But we also play to a certain feel of fantasy as we have living toys in a medieval town. Especially the time in which the story takes place reminds one a lot about common fantasy role playing games.
 
-### Areas
+### 3.2.2 Areas
 
 **World one: Slums**
 
@@ -218,7 +218,7 @@ After leaving that area you enter a mixed area as it changes while the player pr
 
 After that is the just mentioned base of the slum gang. There sits Tumbalf with all his treasures and his members. It’s a rather wealthy building, at least compared to the normal houses. Though there are still cracks in the walls and floor giving it the damaged slum feeling. In general there are many dark and narrow corridors that give ob a cold, claustrophobic vibe. The small light on the wall also add to the moody vibe. There are also a lot of detailed carpets laying around that were a gift from the emperor to please Tumbalf. In midts of all those damaged houses this place seems like a gigantic fortress. There are barrels standing around filled with treasures collected by his henchman.
 
-## Characters
+## 3.3 Characters
 
 Main character (Player)
 
@@ -340,44 +340,35 @@ Personality
 
 Zancrow has a split personality. He is focused on his goal and completely reckless and somewhat wicked on his path. He has gone completely mad over time because of the amount of toys he killed by stealing their energy. He jokes around a lot but has a vicious tone in his voice. One might think the only thing he craves for is terror and fear. However there is also this voice in his head that just wants him to go home. Killing all those innocents for his cause made him numb as he realized that when he fulfills his plan they would die nontheless.  
 
-# 5. Levels
+# 4 Interface
 
-5.1 Levels. Each level should include a synopsis, the required introductory material (and how it is provided), the objectives, and the details of what happens in the level. Depending on the game, this may include the physical description of the map, the critical path that the player needs to take, and what encounters are important or incidental.
-
-5.2 Training Level
-
----
-
-# 6. Interface
-
-## 6.1 Visual System.
+## 4.1 Visual System.
 
 In this section we will list our used screens and give a small explanation to each one of them.
 
 
-
-## GUI
+## 4.2 GUI
 
 Now after getting a look into all our different kind of screens that will be shown in our game, we will take a closer look at how our UI is set up.
 In this section we will explain how the player interacts with the game via our smooth and comprehensible interface.
 For that we will again list our different screens and highlight how the interactions take place.
 
-### Overworld
+### 4.2.1 Overworld
 
 The Overworld offers a pretty simple interface. There you can only see the player in the middle of the screen and buttom prompts to the upper right corner of the screen. They tell the player how they can interact with models in the game but also enter other screens like the inventory.
 
 ![https://user-images.githubusercontent.com/74707311/167311883-aa992dec-6332-400b-a1ce-725c89006153.jpg](https://user-images.githubusercontent.com/74707311/167311883-aa992dec-6332-400b-a1ce-725c89006153.jpg)
 
-### Dungeon
+### 4.2.2 Dungeon
 
 The Dungeon UI is pretty much the same as in the Overworld. However it has two more pieces of information that
 are displayed on the screen. The health bar and our Action Points bar. Both of them are located on the bottom right of the screen.
 
-### Battle
+### 4.2.3 Battle
 
 Our Battle Screen UI is our other main UI. There the player can interact with the game to proceed in battle. For this we split our screen into two halfs. A "display-section" and a "interaction-section". The display-section has only one purpose. To display the graphics according to the interactions taken by the users input. It is located on the upper half of the screen. Below that is the interaciton-section. There the player can plan their attacks and defences by using the displayed buttons.
 
-### Inventory
+### 4.2.4 Inventory
 
 The inventory consist out of two screens. The item-screen and the equipment-screen. The item screen is split vertically. On the left a player can go through their items and get information such as name and amount. They can also choose to consume an item by interacting with the button shown below. The right half is just used as a display of information.
 
@@ -387,13 +378,13 @@ The equipment screen, however, is just an information output with no interaction
 
 ![https://user-images.githubusercontent.com/74707311/167312064-8faf34e8-fc98-4544-849b-d9eb88e45f32.jpg](https://user-images.githubusercontent.com/74707311/167312064-8faf34e8-fc98-4544-849b-d9eb88e45f32.jpg)
 
-## 6.2 Control System
+## 4.3 Control System
 
 When using the second control scheme, players will navigate menus by clicking on the on-screen buttons.
 
 The player character is controlled with eiter WASD or the arrow keys. Alternatively, clicking can also be used.
 
-### Interaction with menus
+### 4.3.1 Interaction with menus
 
 The player interacts with menus either by pressing hotkeys or by clicking on buttons. Hotkeys for menus are always displayed in the GUI. The appearance of clicked buttons changes to give the player visual feedback. In the settings the Player can select one of two cursors.
 
@@ -401,11 +392,11 @@ The player interacts with menus either by pressing hotkeys or by clicking on but
 
 How does the game player control the game? What are the specific Commands?
 
-## Controls and player movement
+## 4.4 Controls and player movement
 
 Here we will take a look at how the player interacts with the game and the different UIs
 
-### Controls
+### 4.4.1 Controls
 
 The entire game can be played with a controller, mouse and keyboard, or just a keyboard.
 
@@ -413,41 +404,11 @@ The entire game can be played with a controller, mouse and keyboard, or just a k
 
 ![https://user-images.githubusercontent.com/61063944/167401187-0857604a-a8f9-4026-9059-8d7bf829a262.png](https://user-images.githubusercontent.com/61063944/167401187-0857604a-a8f9-4026-9059-8d7bf829a262.png)
 
-### Movement
-
-## 6.3 Audio, music, sound effects
-
-## 6.4 Help System
-
 ---
 
-# 7. Artificial Intelligence
+# 5 Game Art
 
-## 7.1 Opponent and Enemy AI
-
-The active opponent that plays against the game player and therefore requires strategic decision making
-
-## 7.2 Non – combat and Friendly Characters
-
-## 7.3 Support AI
-
-Player and Collision Detection, Pathfinding
-
----
-
-# 8. Technical
-
-## 8.1 Target Hardware
-
-## 8.2 Development hardware and software, including Game Engine
-
-## 8.3 Network requirements
-
----
-
-# 9. Game Art
-
-### Art Style
+## 5.1 Art Style
 
 Before discussing the art style in the following paragraph we are giving a short summary of our setting.
 
@@ -457,7 +418,7 @@ The entire game's pixel art style is generally informed by Earthbound, Pokemon M
 
 While interactibles and characters are vibrantly coloured and of defined silhouette, the backgrounds are generally more pastel-colored and washed out. By just making sure there is enough contrast between fore- and background elements (boundaries) we can hopefully minimize readability issues for people with colour blindness.
 
-### Characters
+### 5.1.1 Characters
 
 To clarify: The guidelines in the following paragraph also apply to weapon and item design.
 
@@ -475,13 +436,13 @@ Animations are supposed to be bouncy and easily readable. For simplicity sake, t
 
 ![https://user-images.githubusercontent.com/61063944/167319980-50dc7cbe-9277-4322-b826-aedaba1be3c2.png](https://user-images.githubusercontent.com/61063944/167319980-50dc7cbe-9277-4322-b826-aedaba1be3c2.png)
 
-### Environments
+### 5.1.2 Environments
 
 Despite the large, detail-inviting resolution of 32x32px per tile, environments should be kept simple. Contrast is again of importance as we separate the different elements of a scene into certain value ranges, with unpassable sections of the level being of darker value.
 
 ![https://user-images.githubusercontent.com/61063944/167319909-7a63daca-631f-4f6f-a838-13065e4d403e.png](https://user-images.githubusercontent.com/61063944/167319909-7a63daca-631f-4f6f-a838-13065e4d403e.png)
 
-### GUI
+### 5.1.3 GUI
 
 Graphical User Interface elements are separated, both stylistically and logically into two groups: Interactable and non-interactable.
 
@@ -497,7 +458,7 @@ The GUI needs to be navigatable with either a mouse or a controller (keyboard or
 
 - yet to be prioritized and implemented
 
-### Palette
+### 5.1.4 Palette
 
 A modified version of the AAP Splendor128 [Origin] color palette is used. The colours were modified to be more saturated. As to how specifically the colours are used for characters or environments, refer to the corresponding chapter.
 

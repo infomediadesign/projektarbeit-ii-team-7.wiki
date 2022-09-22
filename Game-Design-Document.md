@@ -111,7 +111,7 @@ If the player looses a battle, they're sent to our Game-Over Screen. There they 
 
 Other body parts are looted from defeated enemies. Consumables like healing kits and body part repair kits are looted from chests found in the levels. These chests are usually not found on the main route. Some are found in hidden areas, to encourage players to explore the level. Others a guarded by enemies.
 
-IMG VICTORY
+[IMG VICTORY](https://github.com/infomediadesign/projektarbeit-ii-team-7/blob/master/assets/ui/victory_GUI.png)
 
 ## 2.2 Game Progression
 

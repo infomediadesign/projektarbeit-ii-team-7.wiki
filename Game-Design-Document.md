@@ -44,34 +44,18 @@ The entire game is playable with one hand. The game uses contrast and clear shap
 
 Now, with that being said let's jump into detailed information.
 
-# 2. Game Overview
-
-## 2.1 Game Concept
-
-## 2.2 Genre
-
-## 2.3 Target Audience
-
-## 2.4 Game Flow Summary
-
-How does the player move through the game? Both through framing interface and the game itself.
-
-## 2.5 Look and Feel
-
-What is the basic look and feel of the game? What is the visual style?
-
-## 2.6 Symmetry
+### Symmetry
 
 The Combat system of the game is symmetrical. Both the player and all enemies use the same system to target body parts. The enemies and the player can both loose body parts. The Layout of the Slum level is asymmetrical.
 
-# 3. Gameplay and Mechanics
+# Gameplay and Mechanics
 
-## 3.1 Gameplay
+## Gameplay
 
 The Core gameplay mechanic of Assemblia is the exchanging of body parts. Each enemy and the main character have 5 exchangeable body parts and one core. During combat, the body parts are used to attack either an enemy's body part or their core. After taking a certain amount of damage, body parts will get blown off the enemy. The more body parts get destroyed, the more damage the core of the enemy receives.
 After each fight the player must replace at least one of their own body parts with one of the body parts which got dropped by the enemy.
 
-### 3.1.1 Core Gameplay Mechanic
+### Core Gameplay Mechanic
 
 ![https://user-images.githubusercontent.com/100327335/174484832-c15d0d0e-02c1-4d18-885f-7d61276fab6e.png](https://user-images.githubusercontent.com/100327335/174484832-c15d0d0e-02c1-4d18-885f-7d61276fab6e.png)
 
@@ -80,7 +64,7 @@ After each fight the player must replace at least one of their own body parts wi
 
 ![https://user-images.githubusercontent.com/100327335/174493971-a0dc031d-a300-40e2-8f6a-6731749834f8.png](https://user-images.githubusercontent.com/100327335/174493971-a0dc031d-a300-40e2-8f6a-6731749834f8.png)
 
-### 3.1.2 Turn-based combat
+### Turn-based combat
 ![https://user-images.githubusercontent.com/74707311/167312351-d866734c-d246-40c1-948f-955b26924521.gif](https://user-images.githubusercontent.com/74707311/167312351-d866734c-d246-40c1-948f-955b26924521.gif)
 
 #### Start of own turn
@@ -129,7 +113,7 @@ Other body parts are looted from defeated enemies. Consumables like healing kits
 
 IMG VICTORY
 
-## 3.2 Game Progression
+## Game Progression
 
 Our game progresssion can be measured by the amount of bosses the player has defeated. There is an existing blacklist with high priority targets. We currently are having three levels planned with up to potential five.
 
@@ -139,7 +123,7 @@ The last enemy is the emperor himself. He is the hardest enemy of the game.
 
 The progression also is recognizeable due to the increasing difficulty.
 
-### 3.2.1 Introduction to Challenges
+### Introduction to Challenges
 
 Introducing the player to challenges
 After entering the slum in the first level the player encounters a simple first enemy.
@@ -149,63 +133,17 @@ The first difficult is on the middle of the main road and can be avoided.
 
 There are multiple small streets on the side, that allow the player to explore the level. These areas are filled with loot and a few enemies. Here the player learns that Loot is mostly found while exploring side areas. Some chests are guarded by enemies.
 
-### 3.2.2 Obstacles within Levels
+### Obstacles within Levels
 
 The first obstacle in the slum Level are the guards that guard the bazaar entrance. The Guards are much stronger than the enemies the player fought until this point like animals and thieves. After this point these guards are mostly found on the main road while the side streets are filled with weaker enemies.
 
-### 3.2.3 Puzzle Structure
-
-### 3.2.4 Objectives
-
-What are the objectives of the game?
-
-### 3.1.5 Play Flow
-
-How does the game flow for the game player
-
-## 3.3. Mechanics
+## Mechanics
 
 What are the rules to the game, both implicit and explicit. This is the model of the universe that the game works under. Think of it as a simulation of a world, how do all the pieces interact? This can actually be a very large section.
 
-### 3.3.1 Physics
+# Story, Setting and Character
 
-How does the physical universe work?
-
-### 3.3.2 Movement in the game
-
-### 3.3.3 Objects
-
-how to pick them up and move them
-
-### 3.3.4 Actions
-
-including whatever switches and buttons are used, interacting with objects, and what means of communication are used
-
-### 3.3.5 Combat (NEW BATTLE SCREEN)
-
-If there is combat or even conflict, how is this specifically modeled?
-
-### 3.3.6 Economy
-
-What is the economy of the game? How does it work?
-
-### 3.3.7 Screen Flow
-
-A graphical description of how each screen is related to every other and a description of the purpose of each screen.
-
-## 3.4 Game Options
-
-What are the options and how do they affect game play and mechanics?
-
-### 3.5 Replaying and Saving
-
-### 3.6 Cheats and Easter Eggs
-
----
-
-# 4. Story, Setting and Character
-
-## 4.1  Story and Narrative
+## Story and Narrative
 
 ### Overall Story
 
@@ -215,11 +153,13 @@ The player has to gather equipment to defeat the evil ministers to face the crue
 
 ---
 
-This part of the game will be shown as a cutscene.
+This part of the game was meant to be shown as a cutscene. As we changed our priorities this does not take place in our game.
 
 Our main character wakes up in a tavern. He feels strange, thinking he is stuck inside a weird dream. He then realizes that he is in the body of a toy. Excitement kicks in as he believes this to be a very cool dream. He rushes out onto the streets and gets amazed by the sheer amount of toys. They are everywhere. One looks so different compared to another. It looks like they all live a normal life. He stumbles around in the streets, when all of a sudden everyone runs off the street onto the side. He joins them. A group of toy knights approach on their giant plastic horses. As they are about to pass by, a child runs onto the street and in front of the horses. The poor girl lost her toy bear on the streets and wants to retrieve it. A soldier gets off his horse and picks up the kids toy. “You dropped this, little child.” He holds the bear to the girl but before she can reach it he holds the toy up high and tears it into pieces. “Too bad.”, he mocks her. The child starts crying and hits the guard on his leg. The guard gets angry and kicks the girl away. “Don’t you touch me peasant.” The main character rushes forward and confronts the guard “Hey! She is just a child.” As he comes closer the guard punches him to the ground. In that moment he realizes that this pain feels much too real to be a dream. Is he actually trapped in a toy body? As he comes back to his senses he sees the guards walking toward him. “Get him!”, the first one shouts. As they approach a group of toys suddenly emerge and start to fight the guards. It’s pure chaos. One of them tosses two weapons to you “Defend yourself” she screams. You grab the weapons and see a wounded guard coming towards, you ready for battle.
 
 The cutscene ends here and the player enters the first fight, which also serves as the tutorial fight of the game.
+
+Instead we implemented a small conversation between the Mentor and the player character, where the Mentor explains the first mission of the game. This will be shown as a dialogue only without grafical output.
 
 ### Plot/Plotprogession:
 
@@ -239,13 +179,13 @@ The emperors of this town have ruled it with justice and strictness, yet also wi
 But in the shadows of this town a small group of people gatheres and formes some sort of resistance. Unseen by the enslaving eyes of the emperor they launched an attack but failed. Now they are on the run. Hiding. Being hunted. Decimated in numbers, they now try their best to help the people of Assemblia without drawing any attention to them.
 But the people of Assemblia are in fear. They don’t want to be seen as an ally to those “terrorists” as the minister calls them. They cower in front of the crown and try not to show any kind of disobedience.
 
-## 4.2 Game World
+## Game World
 
-### 4.2.1 General look and feel of world
+### General look and feel of world
 
 The world itself is a toy world. So everything looks rather colorful, funny and playful. We wanted to create a fun environment, for an interesting and sometimes even serious story. But we also play to a certain feel of fantasy as we have living toys in a medieval town. Especially the time in which the story takes place reminds one a lot about common fantasy role playing games.
 
-### 4.2.2 Areas
+### Areas
 
 **World one: Slums**
 
@@ -278,9 +218,7 @@ After leaving that area you enter a mixed area as it changes while the player pr
 
 After that is the just mentioned base of the slum gang. There sits Tumbalf with all his treasures and his members. It’s a rather wealthy building, at least compared to the normal houses. Though there are still cracks in the walls and floor giving it the damaged slum feeling. In general there are many dark and narrow corridors that give ob a cold, claustrophobic vibe. The small light on the wall also add to the moody vibe. There are also a lot of detailed carpets laying around that were a gift from the emperor to please Tumbalf. In midts of all those damaged houses this place seems like a gigantic fortress. There are barrels standing around filled with treasures collected by his henchman.
 
-## 4.3 Characters
-
-### Characters
+## Characters
 
 Main character (Player)
 

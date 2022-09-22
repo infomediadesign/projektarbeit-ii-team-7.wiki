@@ -263,19 +263,14 @@ The entrance area connects the wealthier part of the town to the slums. The play
 
 The bazaar is probably the most populated area of the slums. People are walking around to sell their stuff or gossip. But as soon as a member of the slum gang appears they all make way, try to avoid eye contact or even hide.
 
-**1-3: Crowded Living Quarters**
+
+**1-3: Ruins**
 
 ---
-
-After that comes the main living area. There you can see a lot of houses. Some of them are damaged, but still intact. Most of the slum population live here in small houses. You can also see a few bars among the buildings.
-
-**1-4: Ruins**
-
----
-
+After that comes a short part of a sorta main living area. There you can see a lot of houses. Some of them are damaged, but still intact. Most of the slum population live here in small houses. You can also see a few bars among the buildings.
 Leaving the living area you enter the abandoned part of the slums. Collapsed houses and ruins as far as you can see. There is only a small amount of intact walls and foundations. Nothing really happens there. The people just moved away, as the slum gang was searching for stuff and considering this area is the closest to their main base, they searched there a lot. (The Bandits are lazy dumbasses)
 
-**1-5: Tumbalf’s Base**
+**1-4: Tumbalf’s Base**
 
 ---
 

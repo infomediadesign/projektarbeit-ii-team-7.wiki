@@ -364,11 +364,7 @@ The Overworld offers a pretty simple interface. There you can only see the playe
 The Dungeon UI is pretty much the same as in the Overworld. However it has two more pieces of information that
 are displayed on the screen. The health bar and our Action Points bar. Both of them are located on the bottom right of the screen.
 
-### 4.2.3 Battle
-
-Our Battle Screen UI is our other main UI. There the player can interact with the game to proceed in battle. For this we split our screen into two halfs. A "display-section" and a "interaction-section". The display-section has only one purpose. To display the graphics according to the interactions taken by the users input. It is located on the upper half of the screen. Below that is the interaciton-section. There the player can plan their attacks and defences by using the displayed buttons.
-
-### 4.2.4 Inventory
+### 4.2.3 Inventory
 
 The inventory consist out of two screens. The item-screen and the equipment-screen. The item screen is split vertically. On the left a player can go through their items and get information such as name and amount. They can also choose to consume an item by interacting with the button shown below. The right half is just used as a display of information.
 
